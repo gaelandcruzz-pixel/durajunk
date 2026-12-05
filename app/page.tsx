@@ -1,10 +1,13 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import QuoteForm from './components/QuoteForm'
+import YouTubeShort from './components/YouTubeShort'
+import { JOB_VIDEOS, YOUTUBE_CHANNEL } from './data/videos'
 import {
   Sofa, Refrigerator, Warehouse, Home as HomeIcon, Package,
   Archive, Layers, HardHat, Briefcase,
-  Star, Phone, Shield, Clock, Leaf, MapPin, CheckCircle2,
+  Star, Phone, Shield, Clock, Leaf, MapPin, CheckCircle2, CirclePlay,
 } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -479,6 +482,52 @@ export default function Home() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Watch us work (YouTube Shorts) ────────────────────── */}
+      <section id="videos" className="px-4 sm:px-6 py-24 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-14">
+            <p className="text-yellow-600 font-bold text-xs uppercase tracking-widest mb-3">On Video</p>
+            <h2 className="text-3xl md:text-4xl font-bold">Watch Us Work</h2>
+            <p className="text-gray-500 mt-3 max-w-xl mx-auto">
+              Real jobs filmed by our crew — backyard cleanouts, structure teardowns and debris removal across Brampton and Toronto.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
+            {JOB_VIDEOS.map((v) => (
+              <div key={v.id}>
+                <YouTubeShort id={v.id} title={v.title} />
+                <Link href={`/jobs/${v.slug}`} className="block mt-3 font-bold text-sm leading-snug hover:text-yellow-600 transition-colors">
+                  {v.title}
+                </Link>
+                <p className="flex items-center gap-1 text-xs text-gray-500 mt-1">
+                  <MapPin className="w-3 h-3" />
+                  {v.city}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-12">
+            <Link
+              href="/jobs"
+              className="inline-flex items-center justify-center gap-2 bg-black text-white px-8 py-3.5 rounded-xl font-bold text-sm hover:bg-zinc-800 transition-colors w-full sm:w-auto"
+            >
+              See All Jobs
+            </Link>
+            <a
+              href={YOUTUBE_CHANNEL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-xl font-bold text-sm hover:border-yellow-400 hover:bg-yellow-50 transition-all w-full sm:w-auto"
+            >
+              <CirclePlay className="w-4 h-4" />
+              Watch on YouTube
+            </a>
           </div>
         </div>
       </section>

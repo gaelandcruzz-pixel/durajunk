@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { JOB_VIDEOS } from './data/videos'
 
 const BASE = 'https://durajunk.ca'
 
@@ -17,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/service-areas/milton`,            priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/service-areas/etobicoke`,         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/service-areas/north-york`,        priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/jobs`,                            priority: 0.8, changeFrequency: 'weekly'  },
+    ...JOB_VIDEOS.map((v) => ({ url: `${BASE}/jobs/${v.slug}`, priority: 0.7, changeFrequency: 'monthly' as const })),
     { url: `${BASE}/blog`,                                                          priority: 0.7, changeFrequency: 'weekly'  },
     { url: `${BASE}/blog/how-much-does-junk-removal-cost-brampton`,                priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/blog/5-signs-time-to-hire-junk-removal`,                       priority: 0.7, changeFrequency: 'monthly' },

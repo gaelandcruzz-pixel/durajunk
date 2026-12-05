@@ -48,6 +48,13 @@ export default function AboutPage() {
           </div>
         </div>
 
+        <p className="text-gray-600 mb-12">
+          Want to see how we work? Watch real jobs on our{' '}
+          <a href="/jobs" className="font-bold text-yellow-600 hover:text-yellow-700">jobs page</a>{' '}
+          or on{' '}
+          <a href="https://www.youtube.com/@gaelandcruz" target="_blank" rel="noopener noreferrer" className="font-bold text-yellow-600 hover:text-yellow-700">YouTube</a>.
+        </p>
+
         <div className="bg-black text-white rounded-2xl p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Clear It Out?</h2>
           <p className="text-gray-300 mb-6">Call or text us for a fast, free quote.</p>

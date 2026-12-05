@@ -145,6 +145,14 @@ export default function RootLayout({
               </a>
               <p className="text-gray-300 text-sm mt-2">Call or text for a free quote.</p>
               <p className="text-gray-300 text-sm mt-1">Mon – Sun · 7am – 8pm</p>
+              <a
+                href="https://www.youtube.com/@gaelandcruz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4"
+              >
+                Watch our jobs on YouTube
+              </a>
             </div>
           </div>
 

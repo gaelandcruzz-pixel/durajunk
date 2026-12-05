@@ -7,6 +7,7 @@ const LINKS = [
   { label: 'Home',         href: '/' },
   { label: 'Services',     href: '/services' },
   { label: 'Gallery',      href: '/#gallery' },
+  { label: 'Videos',       href: '/jobs' },
   { label: 'Testimonials', href: '/#testimonials' },
   { label: 'Blog',         href: '/blog' },
   { label: 'Areas',        href: '/service-areas' },
