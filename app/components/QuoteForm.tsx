@@ -13,16 +13,20 @@ export default function QuoteForm() {
     const form = e.currentTarget
     const data = Object.fromEntries(new FormData(form))
 
-    const res = await fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    })
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      })
 
-    if (res.ok) {
-      setStatus('success')
-      form.reset()
-    } else {
+      if (res.ok) {
+        setStatus('success')
+        form.reset()
+      } else {
+        setStatus('error')
+      }
+    } catch {
       setStatus('error')
     }
   }
@@ -31,7 +35,7 @@ export default function QuoteForm() {
     return (
       <div className="py-6 text-center">
         <p className="text-green-600 font-bold text-xl mb-2">Quote request sent!</p>
-        <p className="text-gray-600">We'll be in touch within the hour.</p>
+        <p className="text-gray-600">We&apos;ll be in touch within the hour.</p>
       </div>
     )
   }
