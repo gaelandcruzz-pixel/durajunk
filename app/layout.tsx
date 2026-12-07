@@ -178,11 +178,14 @@ export default function RootLayout({
                 <EmailLink className="underline underline-offset-2">info@durajunk.ca</EmailLink>
               </p>
               <p className="text-gray-300 text-sm mt-1">{HOURS_LABEL}</p>
+              <a href="/privacy" className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit">
+                Privacy
+              </a>
               <a
                 href="https://www.youtube.com/@gaelandcruz"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4"
+                className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit"
               >
                 Watch our jobs on YouTube
               </a>

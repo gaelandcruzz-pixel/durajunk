@@ -220,7 +220,7 @@ export default function Home() {
             <div className="flex flex-wrap gap-6 text-sm">
               {[
                 { value: '8', label: 'GTA cities served' },
-                { value: 'Insured', label: 'General liability' },
+                { value: '$2M', label: 'Liability insurance' },
                 { value: 'Same-day', label: 'Available' },
               ].map(({ value, label }) => (
                 <div key={label}>
@@ -230,7 +230,7 @@ export default function Home() {
               ))}
             </div>
             <p className="text-gray-400 text-xs mt-5 leading-relaxed max-w-sm">
-              Insured for general liability. Upfront pricing, eco-friendly disposal and donation, two-person crew.
+              $2M general liability insurance. Upfront pricing, eco-friendly disposal and donation, two-person crew.
             </p>
           </div>
 
@@ -254,7 +254,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { icon: Shield,       label: 'Insured' },
+              { icon: Shield,       label: '$2M Insured' },
               { icon: Clock,        label: 'Same-Day Available' },
               { icon: CheckCircle2, label: 'Upfront Pricing' },
               { icon: Leaf,         label: 'Eco-Friendly Disposal' },
@@ -573,7 +573,7 @@ export default function Home() {
               {[
                 { icon: Clock, text: 'Same-day and next-day slots available' },
                 { icon: CheckCircle2, text: 'Upfront pricing — no hidden fees' },
-                { icon: Shield, text: 'Insured · two-person crew' },
+                { icon: Shield, text: '$2M insured · two-person crew' },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-3 text-gray-300 text-sm">
                   <Icon className="w-4 h-4 text-yellow-400 shrink-0" />
@@ -704,7 +704,7 @@ export default function Home() {
             <p className="text-xs font-bold uppercase tracking-widest text-yellow-600 mb-2">Part of the Dura Group Family</p>
             <h3 className="text-xl font-bold mb-2">Also need Wildlife Removal or Pest Control?</h3>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xl">
-              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a GTA crew that is insured, with upfront pricing.
+              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a GTA crew with $2M liability insurance and upfront pricing.
             </p>
           </div>
           <a
