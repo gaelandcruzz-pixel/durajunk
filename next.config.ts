@@ -1,7 +1,25 @@
 import type { NextConfig } from "next";
 
+const APEX = "https://durajunk.ca";
+
+// These hosts are attached to the same Vercel project and serve this deployment.
+// Apex durajunk.ca and *.vercel.app are intentionally absent so they are not redirected.
+const REDIRECT_HOSTS = [
+  "durapestjunkremoval.ca",
+  "www.durapestjunkremoval.ca",
+  "www.durajunk.ca",
+] as const;
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return REDIRECT_HOSTS.map((host) => ({
+      source: "/:path*",
+      has: [{ type: "host" as const, value: host }],
+      // Query strings are passed through by Next.js.
+      destination: `${APEX}/:path*`,
+      permanent: true,
+    }));
+  },
 };
 
 export default nextConfig;

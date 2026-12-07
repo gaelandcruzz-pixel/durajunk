@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
+import { LOGO_HEIGHT, LOGO_WIDTH } from '../lib/site'
 
 const LINKS = [
   { label: 'Home',         href: '/' },
@@ -53,7 +54,13 @@ export default function Header({ phone }: { phone: string }) {
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <a href="/" aria-label="DuraJunk home">
-          <img src="/logos/durajunk.png" alt="DuraJunk" className="h-12 w-auto" />
+          <img
+            src="/logos/durajunk.png"
+            alt="DuraJunk"
+            width={LOGO_WIDTH}
+            height={LOGO_HEIGHT}
+            className="h-12 w-auto"
+          />
         </a>
 
         {/* Desktop nav */}

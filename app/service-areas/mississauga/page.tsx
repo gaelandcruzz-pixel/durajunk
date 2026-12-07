@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import QuoteForm from '../../components/QuoteForm'
+import { PhoneLink, SmsLink } from '../../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'Junk Removal Mississauga | Same-Day Pickup',
@@ -69,6 +70,9 @@ export default function MississaugaPage() {
             >
               Call {phone}
             </a>
+            <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold text-center hover:bg-[#ff8c3a] transition-colors">
+              Text photos for a quote
+            </SmsLink>
             <a
               href="#quote"
               className="border border-white/30 px-8 py-4 rounded-xl font-bold text-center hover:bg-white/10 transition-colors"
@@ -108,10 +112,12 @@ export default function MississaugaPage() {
       </section>
 
       {/* Quote form */}
-      <section id="quote" className="bg-gray-50 px-6 py-20">
+      <section id="quote" className="scroll-mt-32 bg-gray-50 px-6 py-20">
         <div className="max-w-xl mx-auto">
           <h2 className="text-3xl font-bold mb-2 text-center">Free Mississauga Junk Removal Quote</h2>
-          <p className="text-gray-500 text-center mb-8">Or call / text photos to {phone}.</p>
+          <p className="text-gray-500 text-center mb-8">
+            Or call <PhoneLink className="font-semibold underline">{phone}</PhoneLink> / <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>.
+          </p>
           <div className="bg-white rounded-2xl p-8 shadow-sm">
             <QuoteForm />
           </div>
@@ -186,7 +192,11 @@ export default function MississaugaPage() {
             {[
               {
                 q: 'How much does junk removal cost in Mississauga?',
-                a: 'Pricing is volume-based — how much space your items take up in our truck. You get a clear upfront quote before we start. Text photos to 905-782-6332.',
+                a: (
+                  <>
+                    Pricing is volume-based — how much space your items take up in our truck. You get a clear upfront quote before we start. Text photos to <PhoneLink className="font-semibold underline">{phone}</PhoneLink> or <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>.
+                  </>
+                ),
               },
               {
                 q: 'Do you offer same-day junk removal in Mississauga?',

@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CirclePlay, MapPin, Phone } from 'lucide-react'
 import YouTubeShort from '../components/YouTubeShort'
+import QuoteSection from '../components/QuoteSection'
+import { SmsLink } from '../components/PhoneLink'
 import { JOB_VIDEOS, YOUTUBE_CHANNEL, videoSchema } from '../data/videos'
 
 export const metadata: Metadata = {
@@ -68,6 +70,9 @@ export default function JobsPage() {
             <Phone className="w-5 h-5" />
             Call {phone}
           </a>
+          <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors w-full sm:w-auto">
+            Text photos for a quote
+          </SmsLink>
           <a
             href={YOUTUBE_CHANNEL}
             target="_blank"
@@ -79,6 +84,8 @@ export default function JobsPage() {
           </a>
         </div>
       </section>
+
+      <QuoteSection heading="Get a Quote for a Job Like These" />
     </main>
   )
 }

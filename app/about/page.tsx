@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SmsLink } from '../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'About Us | Local Brampton Junk Removal Team',
@@ -14,8 +15,9 @@ export default function AboutPage() {
       <div className="max-w-4xl mx-auto">
         <p className="text-yellow-600 font-bold mb-4">ABOUT US</p>
 
+        {/* Owner TODO: "Brampton's Trusted Junk Removal Team" was removed until it can be verified. */}
         <h1 className="text-4xl md:text-6xl font-bold mb-6">
-          Brampton&apos;s Trusted Junk Removal Team
+          A Local Junk Removal Crew in Brampton
         </h1>
 
         <p className="text-lg text-gray-600 mb-8 max-w-2xl">
@@ -58,12 +60,17 @@ export default function AboutPage() {
         <div className="bg-black text-white rounded-2xl p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Clear It Out?</h2>
           <p className="text-gray-300 mb-6">Call or text us for a fast, free quote.</p>
-          <a
-            href={`tel:${phone.replace(/-/g, '')}`}
-            className="bg-yellow-400 text-black px-8 py-4 rounded-lg font-bold inline-block"
-          >
-            Call {phone}
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href={`tel:${phone.replace(/-/g, '')}`}
+              className="bg-yellow-400 text-black px-8 py-4 rounded-lg font-bold inline-block"
+            >
+              Call {phone}
+            </a>
+            <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+              Text photos for a quote
+            </SmsLink>
+          </div>
         </div>
       </div>
     </main>

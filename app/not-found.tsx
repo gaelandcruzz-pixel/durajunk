@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Phone, ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Page Not Found | DuraJunk',
+  title: 'Page Not Found',
 }
 
 export default function NotFound() {
@@ -24,7 +24,7 @@ export default function NotFound() {
           </a>
           <a
             href={`tel:${phone.replace(/-/g, '')}`}
-            className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-white px-6 py-3.5 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors"
+            className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-6 py-3.5 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors"
           >
             <Phone className="w-4 h-4" /> Call {phone}
           </a>

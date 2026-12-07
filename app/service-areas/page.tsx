@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { PhoneLink, SmsLink } from '../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'Junk Removal Service Areas | Brampton, Mississauga, Toronto & GTA',
@@ -11,18 +12,34 @@ export default function BramptonPage() {
     <main className="min-h-screen bg-white px-6 py-20">
       <div className="max-w-5xl mx-auto">
         <p className="text-yellow-600 font-bold mb-4">
-          BRAMPTON JUNK REMOVAL
+          SERVICE AREAS
         </p>
 
         <h1 className="text-5xl font-bold mb-6">
-          Junk Removal in Brampton
+          Junk Removal Service Areas in the GTA
         </h1>
 
         <p className="text-lg text-gray-600 mb-8">
-          DuraJunk provides fast junk removal services throughout
-          Brampton. We remove furniture, appliances, garage junk, storage units,
-          renovation debris, carpets, and estate cleanouts.
+          DuraJunk picks up in Brampton, Mississauga, Toronto, Vaughan,
+          Oakville, Milton, Etobicoke, and North York.
         </p>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-10">
+          {[
+            ['Brampton', '/service-areas/brampton'],
+            ['Mississauga', '/service-areas/mississauga'],
+            ['Toronto', '/service-areas/toronto'],
+            ['Vaughan', '/service-areas/vaughan'],
+            ['Oakville', '/service-areas/oakville'],
+            ['Milton', '/service-areas/milton'],
+            ['Etobicoke', '/service-areas/etobicoke'],
+            ['North York', '/service-areas/north-york'],
+          ].map(([city, href]) => (
+            <a key={city} href={href} className="border border-gray-200 rounded-xl px-4 py-3 font-bold text-sm hover:border-yellow-400">
+              {city}
+            </a>
+          ))}
+        </div>
 
         <div className="bg-gray-100 rounded-xl p-8 mb-10">
           <h2 className="text-2xl font-bold mb-4">
@@ -30,8 +47,7 @@ export default function BramptonPage() {
           </h2>
 
           <p>
-            Need junk removed today? Call or text photos to
-            905-782-6332 for a quick quote.
+            Need junk removed today? Call <PhoneLink className="font-bold underline">905-782-6332</PhoneLink> or <SmsLink className="font-bold underline">text photos for a quote</SmsLink>.
           </p>
 
           <a
@@ -43,7 +59,7 @@ export default function BramptonPage() {
         </div>
 
         <h2 className="text-3xl font-bold mb-4">
-          Our Brampton Junk Removal Services
+          Junk Removal Services
         </h2>
 
         <ul className="space-y-2 text-lg">
