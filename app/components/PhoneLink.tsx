@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { PHONE_DISPLAY, PRICING_GUIDE_HREF, SMS_HREF, TEL_HREF } from '../lib/site'
+import { CONTACT_EMAIL, MAILTO_HREF, PHONE_DISPLAY, PRICING_GUIDE_HREF, SMS_HREF, TEL_HREF } from '../lib/site'
 
 export function PhoneLink({
   children,
@@ -11,6 +11,20 @@ export function PhoneLink({
   return (
     <a href={TEL_HREF} className={className}>
       {children ?? PHONE_DISPLAY}
+    </a>
+  )
+}
+
+export function EmailLink({
+  children,
+  className,
+}: {
+  children?: React.ReactNode
+  className?: string
+}) {
+  return (
+    <a href={MAILTO_HREF} className={className}>
+      {children ?? CONTACT_EMAIL}
     </a>
   )
 }

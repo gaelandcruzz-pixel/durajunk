@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import QuoteForm from './components/QuoteForm'
-import { PhoneLink, PriceAnchor, SmsLink } from './components/PhoneLink'
-import { GOOGLE_REVIEWS_URL, LOGO_HEIGHT, LOGO_WIDTH } from './lib/site'
+import { EmailLink, PhoneLink, PriceAnchor, SmsLink } from './components/PhoneLink'
+import { GOOGLE_REVIEWS_URL, HOURS_LABEL, LOGO_HEIGHT, LOGO_WIDTH } from './lib/site'
 import YouTubeShort from './components/YouTubeShort'
 import { JOB_VIDEOS, YOUTUBE_CHANNEL } from './data/videos'
 import {
@@ -590,6 +590,10 @@ export default function Home() {
                 <MessageSquare className="w-5 h-5" />
                 Text photos for a quote
               </SmsLink>
+              <EmailLink className="inline-flex items-center gap-2 text-yellow-400 font-bold hover:text-yellow-300 transition-colors">
+                info@durajunk.ca
+              </EmailLink>
+              <p className="text-gray-400 text-sm">{HOURS_LABEL}</p>
             </div>
           </div>
 

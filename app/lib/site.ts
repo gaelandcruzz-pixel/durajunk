@@ -4,6 +4,12 @@ export const PHONE_DISPLAY = '905-782-6332'
 export const PHONE_TEL = '9057826332'
 export const TEL_HREF = `tel:${PHONE_TEL}`
 
+export const CONTACT_EMAIL = 'info@durajunk.ca'
+export const MAILTO_HREF = `mailto:${CONTACT_EMAIL}`
+
+/** Customer-facing hours. Schema uses 08:00–22:00. */
+export const HOURS_LABEL = 'Mon – Sun · 8am – 10pm'
+
 // `?&body` is the cross-platform form: iOS reads `&body`, Android reads `?body`.
 const SMS_BODY = "Hi DuraJunk, I'd like a junk removal quote. Photos:"
 export const SMS_HREF = `sms:${PHONE_TEL}?&body=${encodeURIComponent(SMS_BODY)}`
@@ -24,8 +30,6 @@ export const GOOGLE_REVIEWS_URL = ''
  * - "5★ Average Rating" (homepage stats)
  * - "Brampton's Top-Rated Junk Removal" (homepage badge and Brampton meta description)
  * - "Brampton's Trusted Junk Removal Team" (/about H1)
- * Hours on the site stay Mon–Sun 7am–8pm. Google profiles say 24/7 — confirm
- * which is correct before changing the footer or openingHours schema.
  */
 
 /** Logo file is 600×209. Display size is set with CSS (h-12 is 48px tall). */

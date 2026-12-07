@@ -3,8 +3,8 @@ import Script from "next/script";
 import Header from "./components/Header";
 import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
-import { PhoneLink, SmsLink } from "./components/PhoneLink";
-import { PHONE_DISPLAY, SITE_URL } from "./lib/site";
+import { EmailLink, PhoneLink, SmsLink } from "./components/PhoneLink";
+import { CONTACT_EMAIL, HOURS_LABEL, PHONE_DISPLAY, SITE_URL } from "./lib/site";
 import "./globals.css";
 
 const BASE = SITE_URL
@@ -42,18 +42,17 @@ const localBusinessSchema = {
   '@type': 'LocalBusiness',
   name: 'DuraJunk',
   telephone: '+1-905-782-6332',
+  email: CONTACT_EMAIL,
   url: BASE,
   description:
     'Same-day junk removal in Brampton, Mississauga, Toronto and the GTA. We remove furniture, appliances, garage junk, estate cleanouts and more.',
   priceRange: '$$',
-  // Hours match the footer: Mon–Sun 7am–8pm.
-  // Owner TODO: Google Business profiles say 24/7. Confirm which is correct before changing this.
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
-      opens: '07:00',
-      closes: '20:00',
+      opens: '08:00',
+      closes: '22:00',
     },
   ],
   address: {
@@ -184,7 +183,10 @@ export default function RootLayout({
                 <SmsLink className="underline underline-offset-2">text</SmsLink>
                 {' for a free quote.'}
               </p>
-              <p className="text-gray-300 text-sm mt-1">Mon – Sun · 7am – 8pm</p>
+              <p className="text-gray-300 text-sm mt-2">
+                <EmailLink className="underline underline-offset-2">info@durajunk.ca</EmailLink>
+              </p>
+              <p className="text-gray-300 text-sm mt-1">{HOURS_LABEL}</p>
               <a
                 href="https://www.youtube.com/@gaelandcruz"
                 target="_blank"
