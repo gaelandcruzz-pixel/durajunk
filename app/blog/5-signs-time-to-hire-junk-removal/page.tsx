@@ -42,7 +42,7 @@ export default function Page() {
         <p>This is exactly what junk removal is for. One call, one visit, and all the debris is gone. You get to enjoy your freshly renovated space without the pile of rubble still sitting in the driveway.</p>
 
         <h2>5. Your Storage Unit Costs More Per Month Than the Stuff Inside Is Worth</h2>
-        <p>Storage units in the GTA cost $100–$300+ per month. Do the math: if you&apos;ve been renting a unit for two years, you&apos;ve spent $2,400–$7,200+ storing items you haven&apos;t touched in two years.</p>
+        <p>Storage units in the GTA charge rent every month. If you&apos;ve been paying that for years on items you haven&apos;t touched, one cleanout can end the bill. Call or text for pricing on emptying the unit. Minimum load from $100. The final price is confirmed on-site.</p>
         <p>Most people are surprised to discover that 80% of what&apos;s in their storage unit isn&apos;t worth keeping. One junk removal visit empties the unit, ends the monthly cost, and often recoupes its price within the first month of savings.</p>
 
         <h2>You Don&apos;t Have to Do It Alone</h2>

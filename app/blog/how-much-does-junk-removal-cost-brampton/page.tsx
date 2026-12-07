@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
 import { PhoneLink, SmsLink } from '../../components/PhoneLink'
+import CallForPricing from '../../components/CallForPricing'
 
 export const metadata: Metadata = {
   title: 'How Much Does Junk Removal Cost in Brampton? | 2026 Pricing Guide',
   description:
-    'Junk removal in Brampton costs between $100–$600+ depending on volume. Get a full 2026 pricing breakdown for furniture, appliances, garage cleanouts and more.',
+    'What affects junk removal cost in Brampton: volume, heavy materials, and access. Minimum load from $100. The final price is confirmed on-site. Call or text 905-782-6332.',
 }
 
 const phone = '905-782-6332'
@@ -22,38 +23,15 @@ export default function Page() {
       </section>
 
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto prose prose-lg prose-gray">
-        <p>If you've never hired a junk removal company before, pricing can feel like a mystery. This guide breaks down exactly how Brampton junk removal is priced, what affects the cost, and what you can expect to pay in 2026.</p>
+        <p>If you&apos;ve never hired a junk removal company before, pricing can feel like a mystery. This guide explains what changes the price. Minimum load from $100. The final price is confirmed on-site. Call or text for pricing on your load.</p>
 
         <h2>How Junk Removal Pricing Works</h2>
         <p>Junk removal is priced by <strong>volume</strong> — how much space your items take up in the truck. It's not priced by weight or by the number of items. This means a single large sectional sofa costs more to remove than five small boxes, simply because it takes up more truck space.</p>
         <p>Most companies (including us) use a truck that holds roughly <strong>15–16 cubic yards</strong> of material. Your job is priced as a fraction of that truck.</p>
 
-        <h2>2026 Junk Removal Price Ranges in Brampton</h2>
-        <div className="not-prose overflow-x-auto mb-8">
-          <table className="w-full border border-gray-200 rounded-xl text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-4 font-bold">Load Size</th>
-                <th className="text-left p-4 font-bold">Typical Items</th>
-                <th className="text-left p-4 font-bold">Price Range</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-100">
-              {[
-                ['Minimum load (¼ truck)', '2–3 large bags, a small sofa, a few boxes', '$100 – $175'],
-                ['Half truck', 'Furniture set, appliances, garage partial cleanout', '$250 – $350'],
-                ['Three-quarter truck', 'Basement or garage full cleanout', '$350 – $475'],
-                ['Full truck', 'Full room or multi-room cleanout, large estate', '$500 – $650+'],
-              ].map(([size, items, price]) => (
-                <tr key={size} className="hover:bg-gray-50">
-                  <td className="p-4 font-medium">{size}</td>
-                  <td className="p-4 text-gray-600">{items}</td>
-                  <td className="p-4 font-bold text-yellow-700">{price}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <h2>Call or text for pricing</h2>
+        <p>We don&apos;t publish fill-level ranges. A small pickup starts at the minimum. Larger loads are quoted from photos. Call or text for pricing.</p>
+        <CallForPricing />
 
         <h2>What Affects the Price</h2>
         <h3>1. Volume</h3>
@@ -70,7 +48,7 @@ export default function Page() {
         <h2>Junk Removal vs. Renting a Bin</h2>
         <p>Many people compare junk removal to renting a bin. Here's the difference:</p>
         <ul>
-          <li><strong>Bin rental</strong> costs $300–$450+ for a week, plus you do all the loading yourself, and there are strict rules about what you can put in.</li>
+          <li><strong>Bin rental</strong> means you do all the loading yourself, and there are strict rules about what you can put in. Call or text if you want to compare that with a crew.</li>
           <li><strong>Junk removal</strong> means we do all the loading and hauling. No permit needed. No waiting a week. Done in hours.</li>
         </ul>
         <p>For most residential jobs, junk removal is faster, easier, and often comparable in total cost once you factor in your time.</p>
@@ -81,7 +59,7 @@ export default function Page() {
 
         <h2>Frequently Asked Questions</h2>
         <h3>Is there a minimum charge for junk removal in Brampton?</h3>
-        <p>Yes. Most junk removal companies, including us, have a minimum load charge (typically around $100–$150) to cover the cost of showing up and disposing of even a small amount of material.</p>
+        <p>Yes. Minimum load from $100. That covers showing up and disposing of a small amount of material. The final price is confirmed on-site. Call or text for pricing on anything larger.</p>
         <h3>Do you charge extra for heavy items like fridges?</h3>
         <p>Large appliances like fridges, stoves, and washers have a small additional disposal fee due to Ontario recycling regulations. We'll tell you the exact price before we start.</p>
         <h3>What payment methods do you accept?</h3>

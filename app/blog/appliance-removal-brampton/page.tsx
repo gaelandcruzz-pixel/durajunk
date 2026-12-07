@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
+import CallForPricing from '../../components/CallForPricing'
 
 export const metadata: Metadata = {
   title: 'Appliance Removal in Brampton & GTA',
@@ -52,14 +53,8 @@ export default function Page() {
         <p>If you&apos;re not sure how to disconnect something, let us know when you book and we can advise.</p>
 
         <h2>What It Costs</h2>
-        <p>Appliance removal pricing in Brampton depends on the size and type:</p>
-        <ul>
-          <li><strong>Small appliance (microwave, window AC):</strong> $50–$80</li>
-          <li><strong>Medium appliance (washer, dryer, stove, dishwasher):</strong> $80–$130</li>
-          <li><strong>Large appliance (fridge, chest freezer):</strong> $100–$150</li>
-          <li><strong>Multiple appliances:</strong> Priced as a load — almost always cheaper per item than individual pickups</li>
-        </ul>
-        <p>There is an additional disposal fee for fridges and freezers containing refrigerant, as required by Ontario regulations. We&apos;ll tell you the exact price upfront.</p>
+        <p>Appliance removal is priced by volume and by how hard the appliance is to carry out. A microwave is not the same job as a basement fridge. Multiple appliances on one visit are quoted as one load. Fridges and freezers that contain refrigerant have disposal rules in Ontario. Call or text for pricing and we&apos;ll tell you the number before we start. Minimum load from $100. The final price is confirmed on-site.</p>
+        <CallForPricing />
 
         <h2>Getting Appliances Out of Tight Spaces</h2>
         <p>Basement appliances and second-floor laundry rooms are our most common challenges. The key is having a clear path — move anything in the hallway or stairwell before we arrive. We bring dollies and equipment to handle heavy items safely without damaging your walls or floors.</p>
