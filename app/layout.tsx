@@ -41,6 +41,7 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
+  '@id': 'https://durajunk.ca/#business',
   name: 'DuraJunk',
   telephone: '+1-905-782-6332',
   email: CONTACT_EMAIL,
@@ -138,11 +139,12 @@ export default function RootLayout({
               <h3 className="font-bold mb-3">Services</h3>
               <ul className="space-y-1 text-gray-300 text-sm">
                 <li><a href="/services" className="hover:text-white">All Services</a></li>
-                <li><a href="/services" className="hover:text-white">Furniture Removal</a></li>
-                <li><a href="/services" className="hover:text-white">Appliance Removal</a></li>
-                <li><a href="/services" className="hover:text-white">Garage Cleanouts</a></li>
-                <li><a href="/services" className="hover:text-white">Estate Cleanouts</a></li>
-                <li><a href="/hoarder-cleanout" className="hover:text-white">Hoarder &amp; large cleanouts</a></li>
+                <li><a href="/services/furniture-removal" className="hover:text-white">Furniture Removal</a></li>
+                <li><a href="/services/appliance-removal" className="hover:text-white">Appliance Removal</a></li>
+                <li><a href="/services/mattress-removal" className="hover:text-white">Mattress Removal</a></li>
+                <li><a href="/services/garage-basement-cleanout" className="hover:text-white">Garage &amp; Basement</a></li>
+                <li><a href="/services/estate-hoarder-cleanouts" className="hover:text-white">Estate &amp; Hoarder Cleanouts</a></li>
+                <li><a href="/services/hot-tub-removal" className="hover:text-white">Hot Tub Removal</a></li>
                 <li><a href="/pricing" className="hover:text-white">Pricing</a></li>
               </ul>
             </div>

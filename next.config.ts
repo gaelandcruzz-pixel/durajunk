@@ -12,13 +12,20 @@ const REDIRECT_HOSTS = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return REDIRECT_HOSTS.map((host) => ({
-      source: "/:path*",
-      has: [{ type: "host" as const, value: host }],
-      // Query strings are passed through by Next.js.
-      destination: `${APEX}/:path*`,
-      permanent: true,
-    }));
+    return [
+      ...REDIRECT_HOSTS.map((host) => ({
+        source: "/:path*",
+        has: [{ type: "host" as const, value: host }],
+        // Query strings are passed through by Next.js.
+        destination: `${APEX}/:path*`,
+        permanent: true,
+      })),
+      {
+        source: "/hoarder-cleanout",
+        destination: "/services/estate-hoarder-cleanouts",
+        permanent: true,
+      },
+    ];
   },
 };
 

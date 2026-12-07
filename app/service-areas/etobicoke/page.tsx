@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import QuoteSection from '../../components/QuoteSection'
 import { SmsLink } from '../../components/PhoneLink'
 
@@ -18,7 +19,8 @@ export default function EtobicokePage() {
         <p className="text-lg text-gray-600 mb-8 max-w-2xl">
           DuraJunk serves all of Etobicoke. We remove furniture, appliances,
           garage junk, renovation debris, and more — with same-day and next-day junk
-          removal across Etobicoke.
+          removal across Etobicoke. See also{' '}
+          <Link href="/service-areas/toronto" className="font-bold underline">Toronto junk removal</Link>.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 mb-14">
           <a href={`tel:${phone.replace(/-/g, '')}`} className="bg-black text-white px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-800 transition-colors">Call {phone}</a>
