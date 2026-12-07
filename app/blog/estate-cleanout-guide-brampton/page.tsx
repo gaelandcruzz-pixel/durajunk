@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'The Complete Guide to Estate Cleanouts in Brampton | DuraJunk',
+  title: 'The Complete Guide to Estate Cleanouts in Brampton',
   description:
     'Dealing with an estate cleanout in Brampton? This guide covers what to expect, what to keep vs. donate vs. remove, how long it takes, and how to make the process easier.',
 }

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'What Actually Happens to Your Junk After Removal? | DuraJunk',
+  title: 'What Actually Happens to Your Junk After Removal?',
   description:
     'We don\'t just dump everything in a landfill. Here\'s exactly how we sort, donate, recycle, and responsibly dispose of items removed across the GTA.',
 }
@@ -51,7 +51,7 @@ export default function Page() {
         </ul>
 
         <h2>Step 4: Responsible Disposal</h2>
-        <p>What can&apos;t be donated or recycled goes to licensed disposal facilities in accordance with Ontario regulations. We don&apos;t illegally dump — ever. Illegal dumping is a serious environmental offence and one of the reasons why hiring a licensed, insured junk removal company matters.</p>
+        <p>What can&apos;t be donated or recycled goes to licensed disposal facilities in accordance with Ontario regulations. We don&apos;t illegally dump — ever. Illegal dumping is a serious environmental offence and one of the reasons why hiring an insured junk removal company matters.</p>
         <p>Even what goes to disposal is handled properly: the facilities we use have environmental standards that reduce the impact of what does end up in the ground.</p>
 
         <h2>What We Can&apos;t Take</h2>
@@ -73,7 +73,7 @@ export default function Page() {
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Responsible Junk Removal in Brampton & GTA</h2>
-          <p className="text-gray-400 mb-8">Licensed, insured, and committed to eco-friendly disposal. Call for a same-day quote.</p>
+          <p className="text-gray-400 mb-8">$2M insured, with eco-friendly disposal and donation. Call for a same-day quote.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

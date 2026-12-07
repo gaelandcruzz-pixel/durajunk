@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import QuoteSection from '../components/QuoteSection'
+import { SmsLink } from '../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'Junk Removal Services | Furniture, Appliances, Cleanouts | Brampton & GTA',
@@ -14,10 +16,13 @@ export default function ServicesPage() {
         <h1 className="text-4xl md:text-6xl font-bold mb-6">
           Junk Removal Services in Brampton & the GTA
         </h1>
-        <p className="text-lg text-gray-600 mb-12 max-w-3xl">
+        <p className="text-lg text-gray-600 mb-6 max-w-3xl">
           We handle the lifting, loading, hauling, and disposal for homes,
           condos, apartments, garages, storage units, estates, and businesses.
         </p>
+        <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
+          Text photos for a quote
+        </SmsLink>
 
         <div className="grid md:grid-cols-3 gap-6">
           {[
@@ -44,6 +49,7 @@ export default function ServicesPage() {
           ))}
         </div>
       </div>
+      <QuoteSection heading="Get a Free Quote for Any of These Jobs" />
     </main>
   );
 }

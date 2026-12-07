@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import QuoteForm from '../components/QuoteForm'
+import { SmsLink } from '../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'Get a Free Junk Removal Quote | Brampton & GTA',
@@ -18,16 +19,21 @@ export default function ContactPage() {
         </h1>
 
         <p className="text-lg text-gray-600 mb-8">
-          Call or text photos of what needs to be removed. We’ll give you a fast
+          Call or <SmsLink className="font-bold underline">text photos for a quote</SmsLink>. We’ll give you a fast
           quote for junk removal in Brampton and the GTA.
         </p>
 
-        <a
-          href="tel:9057826332"
-          className="bg-black text-white px-6 py-4 rounded-lg font-bold inline-block mb-10"
-        >
-          Call 905-782-6332
-        </a>
+        <div className="flex flex-col sm:flex-row gap-3 mb-10">
+          <a
+            href="tel:9057826332"
+            className="bg-black text-white px-6 py-4 rounded-lg font-bold inline-block text-center"
+          >
+            Call 905-782-6332
+          </a>
+          <SmsLink className="bg-[#f76a00] text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+            Text photos for a quote
+          </SmsLink>
+        </div>
 
         <div className="bg-gray-100 rounded-2xl p-8">
           <h2 className="text-2xl font-bold mb-4">Quote Request Form</h2>

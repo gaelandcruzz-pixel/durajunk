@@ -4,6 +4,8 @@ import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { CheckCircle2, MapPin, Phone } from 'lucide-react'
 import YouTubeShort from '../../components/YouTubeShort'
+import QuoteSection from '../../components/QuoteSection'
+import { SmsLink } from '../../components/PhoneLink'
 import { JOB_VIDEOS, getJobVideo, videoSchema } from '../../data/videos'
 
 const BASE = 'https://durajunk.ca'
@@ -98,8 +100,11 @@ export default async function JobPage({
                   <Phone className="w-4 h-4" />
                   Call {phone}
                 </a>
+                <SmsLink className="inline-flex items-center justify-center bg-[#f76a00] text-black px-6 py-3.5 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors">
+                  Text photos for a quote
+                </SmsLink>
                 <a
-                  href="/contact"
+                  href="#quote"
                   className="inline-flex items-center justify-center border border-white/20 px-6 py-3.5 rounded-xl font-bold hover:bg-white/10 transition-colors"
                 >
                   Get a Free Quote
@@ -134,6 +139,8 @@ export default async function JobPage({
           </div>
         </section>
       )}
+
+      <QuoteSection heading={`Get a Quote for a Similar ${v.city} Job`} />
     </main>
   )
 }

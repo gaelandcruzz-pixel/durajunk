@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Appliance Removal in Brampton & GTA | DuraJunk',
+  title: 'Appliance Removal in Brampton & GTA',
   description:
     'Old fridge, stove, washer, or dryer? Here\'s how appliance removal and disposal works in Brampton — what it costs, what to expect, and how to book same-day pickup.',
 }
@@ -37,7 +37,7 @@ export default function Page() {
 
         <h2>What Happens to Old Appliances</h2>
         <p>Appliances can&apos;t legally go to a regular landfill in Ontario. They contain refrigerants, heavy metals, and other materials that require proper processing. When we remove an appliance, it goes to a licensed appliance recycler — not a dump.</p>
-        <p>Steel, copper wiring, aluminum, and other metals are extracted and recycled. Refrigerants are captured and safely processed. This is how it&apos;s supposed to work — and it&apos;s what licensed junk removal companies do.</p>
+        <p>Steel, copper wiring, aluminum, and other metals are extracted and recycled. Refrigerants are captured and safely processed. This is how it&apos;s supposed to work — and it&apos;s what responsible junk removal companies do.</p>
 
         <h2>Do I Need to Disconnect the Appliance First?</h2>
         <p>For most appliances, yes — the appliance should be unplugged and disconnected before we arrive. Here&apos;s a quick guide:</p>

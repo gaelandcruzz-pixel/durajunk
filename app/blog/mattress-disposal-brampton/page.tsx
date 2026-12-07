@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Mattress Disposal in Brampton | DuraJunk',
+  title: 'Mattress Disposal in Brampton',
   description:
     'Can\'t put a mattress in the garbage? Here\'s how mattress disposal works in Brampton and the GTA — and the fastest way to get it out of your home.',
 }

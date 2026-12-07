@@ -2,12 +2,14 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import QuoteForm from './components/QuoteForm'
+import { PhoneLink, PriceAnchor, SmsLink } from './components/PhoneLink'
+import { GOOGLE_REVIEWS_URL, LOGO_HEIGHT, LOGO_WIDTH } from './lib/site'
 import YouTubeShort from './components/YouTubeShort'
 import { JOB_VIDEOS, YOUTUBE_CHANNEL } from './data/videos'
 import {
   Sofa, Refrigerator, Warehouse, Home as HomeIcon, Package,
   Archive, Layers, HardHat, Briefcase,
-  Star, Phone, Shield, Clock, Leaf, MapPin, CheckCircle2, CirclePlay,
+  Star, Phone, MessageSquare, Shield, Clock, Leaf, MapPin, CheckCircle2, CirclePlay,
 } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -172,18 +174,16 @@ export default function Home() {
           style={{ minHeight: '92vh' }}
         >
           {/* Left: content */}
-          <div className="py-16 md:py-0 z-10 flex flex-col justify-center">
-            {/* Rating badge */}
+          <div className="pt-8 pb-28 md:py-0 z-10 flex flex-col justify-center">
+            {/* Owner TODO: "Brampton's Top-Rated Junk Removal" was removed. Restore only with a verified source. */}
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 mb-8 w-fit">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3.5 h-3.5 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-white/80 text-sm font-medium">Brampton&apos;s Top-Rated Junk Removal</span>
+              <span className="text-white/80 text-sm font-medium">Same-day junk removal · Brampton &amp; the GTA</span>
             </div>
 
             <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold leading-[1.02] mb-6 tracking-tight">
+              <span className="block text-lg sm:text-xl md:text-2xl font-semibold tracking-normal text-white mb-4">
+                Junk Removal in Brampton &amp; the GTA
+              </span>
               We Haul It.<br />
               <span className="text-yellow-400">Today.</span>
             </h1>
@@ -194,7 +194,7 @@ export default function Home() {
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-col sm:flex-row gap-3 mb-12">
+            <div className="flex flex-col sm:flex-row gap-3 mb-4">
               <a
                 href={`tel:${phone.replace(/-/g, '')}`}
                 className="group inline-flex items-center justify-center gap-3 bg-yellow-400 text-black px-7 py-4 rounded-xl font-bold text-base hover:bg-yellow-300 active:scale-[0.98] transition-all shadow-lg shadow-yellow-400/20"
@@ -202,29 +202,35 @@ export default function Home() {
                 <Phone className="w-5 h-5" />
                 Call {phone}
               </a>
-              <a
-                href="#quote"
-                className="inline-flex items-center justify-center gap-2 border border-white/25 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/10 active:scale-[0.98] transition-all"
-              >
-                Get Free Quote
-              </a>
+              <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-7 py-4 rounded-xl font-bold text-base hover:bg-[#ff8c3a] active:scale-[0.98] transition-all">
+                <MessageSquare className="w-5 h-5" />
+                Text photos for a quote
+              </SmsLink>
             </div>
+            <a
+              href="#quote"
+              className="inline-flex items-center text-sm font-semibold text-white/80 underline underline-offset-4 hover:text-white mb-8 w-fit"
+            >
+              Or get a free quote online
+            </a>
 
-            {/* Stats */}
+            <PriceAnchor className="text-white mb-8" />
+
+            {/* Owner TODO: restore only if verified — removed "500+ Jobs Completed" and "5★ Average Rating". */}
             <div className="flex flex-wrap gap-6 text-sm">
               {[
-                { value: '500+', label: 'Jobs Completed' },
-                { value: '8', label: 'Cities Served' },
-                { value: '5★', label: 'Average Rating' },
+                { value: '8', label: 'GTA cities served' },
+                { value: '$2M', label: 'Liability insurance' },
+                { value: 'Same-day', label: 'Available' },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <p className="text-white font-bold text-2xl leading-tight">{value}</p>
-                  <p className="text-gray-500">{label}</p>
+                  <p className="text-gray-400">{label}</p>
                 </div>
               ))}
             </div>
-            <p className="text-gray-500 text-xs mt-5 leading-relaxed max-w-sm">
-              Licensed by the Ontario Ministry of the Environment — Reg.&nbsp;63/09. Humane methods, fully insured.
+            <p className="text-gray-400 text-xs mt-5 leading-relaxed max-w-sm">
+              $2M general liability insurance. Upfront pricing, eco-friendly disposal and donation, two-person crew.
             </p>
           </div>
 
@@ -248,7 +254,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { icon: Shield,       label: 'MOE Licensed — Reg. 63/09' },
+              { icon: Shield,       label: '$2M Insured' },
               { icon: Clock,        label: 'Same-Day Available' },
               { icon: CheckCircle2, label: 'Upfront Pricing' },
               { icon: Leaf,         label: 'Eco-Friendly Disposal' },
@@ -347,16 +353,35 @@ export default function Home() {
           <div className="text-center mb-14">
             <p className="text-yellow-600 font-bold text-xs uppercase tracking-widest mb-3">Reviews</p>
             <h2 className="text-3xl md:text-4xl font-bold">What Our Customers Say</h2>
+            <p className="text-gray-600 mt-3 max-w-2xl mx-auto text-sm">
+              On-site testimonials. These are not Google reviews, and this page does not show a rating or a review count.
+            </p>
+            {GOOGLE_REVIEWS_URL ? (
+              <a
+                href={GOOGLE_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-4 text-sm font-bold underline underline-offset-4"
+              >
+                Read reviews on Google
+              </a>
+            ) : (
+              <p className="mt-4 inline-block max-w-xl text-sm text-left bg-amber-50 border border-amber-300 text-amber-950 rounded-xl px-4 py-3">
+                TODO (owner): add the Google reviews link in app/lib/site.ts (GOOGLE_REVIEWS_URL). Both Google Business profiles currently show 0 reviews, so do not publish a rating or review count until that is confirmed.
+              </p>
+            )}
           </div>
 
           <div className="grid md:grid-cols-3 gap-5">
             {TESTIMONIALS.map(({ name, location, service, text }) => (
               <div key={name} className="flex flex-col bg-gray-50 border border-gray-100 rounded-2xl p-7 hover:shadow-lg hover:border-yellow-200 transition-all duration-200">
-                {/* Stars */}
-                <div className="flex gap-0.5 mb-5">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                  ))}
+                <div className="flex items-center gap-2 mb-5">
+                  <div className="flex gap-0.5" aria-hidden="true">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                    ))}
+                  </div>
+                  <span className="text-xs font-semibold text-gray-600">On-site testimonial</span>
                 </div>
 
                 <p className="text-gray-700 leading-relaxed mb-6 flex-1">&ldquo;{text}&rdquo;</p>
@@ -533,7 +558,7 @@ export default function Home() {
       </section>
 
       {/* ── Quote form ───────────────────────────────────────── */}
-      <section id="quote" className="bg-black px-4 sm:px-6 py-24">
+      <section id="quote" className="scroll-mt-32 bg-black px-4 sm:px-6 py-24">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
           <div>
             <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Free Quote</p>
@@ -542,13 +567,13 @@ export default function Home() {
             </h2>
             <p className="text-gray-400 mb-8 leading-relaxed">
               Fill out the form and we&apos;ll get back to you fast with a clear price.
-              Or call / text {phone} with photos — fastest response.
+              Or call <PhoneLink className="text-white underline underline-offset-2 whitespace-nowrap">{phone}</PhoneLink> / <SmsLink className="text-white underline underline-offset-2">text photos for a quote</SmsLink> — fastest response.
             </p>
             <div className="space-y-4">
               {[
                 { icon: Clock, text: 'Same-day and next-day slots available' },
                 { icon: CheckCircle2, text: 'Upfront pricing — no hidden fees' },
-                { icon: Shield, text: 'Licensed, insured, and local' },
+                { icon: Shield, text: '$2M insured · two-person crew' },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-3 text-gray-300 text-sm">
                   <Icon className="w-4 h-4 text-yellow-400 shrink-0" />
@@ -556,13 +581,16 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <a
-              href={`tel:${phone.replace(/-/g, '')}`}
-              className="mt-8 inline-flex items-center gap-2 text-yellow-400 font-bold text-lg hover:text-yellow-300 transition-colors"
-            >
-              <Phone className="w-5 h-5" />
-              {phone}
-            </a>
+            <div className="mt-8 flex flex-col gap-2">
+              <PhoneLink className="inline-flex items-center gap-2 text-yellow-400 font-bold text-lg hover:text-yellow-300 transition-colors">
+                <Phone className="w-5 h-5" />
+                {phone}
+              </PhoneLink>
+              <SmsLink className="inline-flex items-center gap-2 text-yellow-400 font-bold hover:text-yellow-300 transition-colors">
+                <MessageSquare className="w-5 h-5" />
+                Text photos for a quote
+              </SmsLink>
+            </div>
           </div>
 
           <div className="bg-white rounded-2xl p-8 shadow-2xl">
@@ -617,7 +645,13 @@ export default function Home() {
               },
               {
                 q: 'Do you offer same-day junk removal?',
-                a: 'Yes. We offer same-day and next-day junk removal throughout Brampton and the GTA. Call or text 905-782-6332 in the morning and we can often be there the same day.',
+                a: (
+                  <>
+                    Yes. We offer same-day and next-day junk removal throughout Brampton and the GTA. Call{' '}
+                    <PhoneLink className="font-semibold underline">{phone}</PhoneLink>
+                    {' '}or <SmsLink className="font-semibold underline">text photos for a quote</SmsLink> in the morning and we can often be there the same day.
+                  </>
+                ),
               },
               {
                 q: 'What items do you remove?',
@@ -633,7 +667,12 @@ export default function Home() {
               },
               {
                 q: 'How do I book a junk removal pickup?',
-                a: "Call or text photos to 905-782-6332 or use the quote form on this page. We'll respond fast with a price and available times.",
+                a: (
+                  <>
+                    Call <PhoneLink className="font-semibold underline">{phone}</PhoneLink>
+                    {' '}or <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>, or use the quote form on this page. We&apos;ll respond fast with a price and available times.
+                  </>
+                ),
               },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-yellow-200 transition-colors">
@@ -652,16 +691,16 @@ export default function Home() {
             <img
               src="/logos/durajunk.png"
               alt="DuraJunk logo"
-              width={140}
-              height={56}
-              className="object-contain"
+              width={LOGO_WIDTH}
+              height={LOGO_HEIGHT}
+              className="h-14 w-auto object-contain"
             />
           </div>
           <div className="flex-1 text-center md:text-left">
             <p className="text-xs font-bold uppercase tracking-widest text-yellow-600 mb-2">Part of the Dura Group Family</p>
             <h3 className="text-xl font-bold mb-2">Also need Wildlife Removal or Pest Control?</h3>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xl">
-              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — serving the GTA with the same licensed, insured, and humane approach since day one.
+              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a GTA crew with $2M liability insurance and upfront pricing.
             </p>
           </div>
           <a
@@ -688,8 +727,9 @@ export default function Home() {
               Need Junk Removed Today?
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Call or text {phone} — we cover all of Brampton and the GTA with
-              same-day junk removal.
+              Call <PhoneLink className="text-white underline underline-offset-2">{phone}</PhoneLink> or{' '}
+              <SmsLink className="text-white underline underline-offset-2">text photos for a quote</SmsLink>
+              {' '}— we cover all of Brampton and the GTA with same-day junk removal.
             </p>
           </div>
           <div className="flex flex-col gap-3 md:items-end">
@@ -700,6 +740,10 @@ export default function Home() {
               <Phone className="w-5 h-5" />
               Call {phone}
             </a>
+            <SmsLink className="inline-flex items-center justify-center gap-3 bg-[#f76a00] text-black px-10 py-5 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] active:scale-[0.98] transition-all w-full md:w-auto">
+              <MessageSquare className="w-5 h-5" />
+              Text photos for a quote
+            </SmsLink>
             <a
               href="/contact"
               className="inline-flex items-center justify-center gap-2 border border-white/20 text-white px-10 py-5 rounded-xl font-bold text-lg hover:bg-white/10 active:scale-[0.98] transition-all w-full md:w-auto"

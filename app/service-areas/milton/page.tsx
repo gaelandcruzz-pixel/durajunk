@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import QuoteSection from '../../components/QuoteSection'
+import { SmsLink } from '../../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'Junk Removal Milton | Same-Day Service',
@@ -20,7 +22,8 @@ export default function MiltonPage() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 mb-14">
           <a href={`tel:${phone.replace(/-/g, '')}`} className="bg-black text-white px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-800 transition-colors">Call {phone}</a>
-          <a href="/contact" className="border border-black px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-50 transition-colors">Get a Free Quote</a>
+          <a href="#quote" className="border border-black px-8 py-4 rounded-xl font-bold text-center hover:bg-gray-50 transition-colors">Get a Free Quote</a>
+          <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold text-center hover:bg-[#ff8c3a] transition-colors">Text photos for a quote</SmsLink>
         </div>
         <h2 className="text-3xl font-bold mb-6">Milton Junk Removal Services</h2>
         <div className="grid md:grid-cols-2 gap-4 mb-14">
@@ -35,8 +38,10 @@ export default function MiltonPage() {
           <h2 className="text-2xl font-bold mb-3">Need Junk Removed in Milton?</h2>
           <p className="text-gray-300 mb-6">Call or text for same-day junk removal in Milton.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold inline-block hover:bg-yellow-300 transition-colors">Call {phone}</a>
+          <SmsLink className="mt-3 sm:mt-0 sm:ml-3 bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold inline-block hover:bg-[#ff8c3a] transition-colors">Text photos for a quote</SmsLink>
         </div>
       </div>
+      <QuoteSection heading="Get a Free Milton Junk Removal Quote" />
     </main>
   )
 }

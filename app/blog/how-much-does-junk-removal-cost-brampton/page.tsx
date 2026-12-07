@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
+import { PhoneLink, SmsLink } from '../../components/PhoneLink'
 
 export const metadata: Metadata = {
   title: 'How Much Does Junk Removal Cost in Brampton? | 2026 Pricing Guide',
@@ -75,8 +76,8 @@ export default function Page() {
         <p>For most residential jobs, junk removal is faster, easier, and often comparable in total cost once you factor in your time.</p>
 
         <h2>How to Get an Accurate Quote</h2>
-        <p>The fastest way to get a price is to <strong>text us photos</strong> of what needs to go. We'll respond with a clear, upfront price — no surprises on the day of the job.</p>
-        <p>You can also fill out the quote form on our website, or call us directly at {phone}.</p>
+        <p>The fastest way to get a price is to <SmsLink className="font-bold underline">text photos for a quote</SmsLink>. We&apos;ll respond with a clear, upfront price — no surprises on the day of the job.</p>
+        <p>You can also fill out the quote form on this page, or call us directly at <PhoneLink className="font-bold underline">{phone}</PhoneLink>.</p>
 
         <h2>Frequently Asked Questions</h2>
         <h3>Is there a minimum charge for junk removal in Brampton?</h3>
