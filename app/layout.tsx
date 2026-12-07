@@ -3,6 +3,7 @@ import Script from "next/script";
 import Header from "./components/Header";
 import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
+import MetaPixel from "./components/MetaPixel";
 import { EmailLink, PhoneLink, SmsLink } from "./components/PhoneLink";
 import { CONTACT_EMAIL, HOURS_LABEL, PHONE_DISPLAY, SITE_URL } from "./lib/site";
 import "./globals.css";
@@ -91,7 +92,6 @@ export default function RootLayout({
   const phone = PHONE_DISPLAY;
   const gaId = publicId(process.env.NEXT_PUBLIC_GA_ID);
   const googleAdsId = publicId(process.env.NEXT_PUBLIC_GOOGLE_ADS_ID);
-  const metaPixelId = publicId(process.env.NEXT_PUBLIC_META_PIXEL_ID);
 
   return (
     <html lang="en">
@@ -112,20 +112,7 @@ export default function RootLayout({
             `}</Script>
           </>
         )}
-        {metaPixelId && (
-          <Script id="meta-pixel" strategy="afterInteractive">{`
-            !function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '${metaPixelId}');
-            fbq('track', 'PageView');
-          `}</Script>
-        )}
+        <MetaPixel />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
@@ -155,6 +142,8 @@ export default function RootLayout({
                 <li><a href="/services" className="hover:text-white">Appliance Removal</a></li>
                 <li><a href="/services" className="hover:text-white">Garage Cleanouts</a></li>
                 <li><a href="/services" className="hover:text-white">Estate Cleanouts</a></li>
+                <li><a href="/hoarder-cleanout" className="hover:text-white">Hoarder &amp; large cleanouts</a></li>
+                <li><a href="/pricing" className="hover:text-white">Pricing</a></li>
               </ul>
             </div>
 

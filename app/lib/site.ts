@@ -14,7 +14,7 @@ export const HOURS_LABEL = 'Mon – Sun · 8am – 10pm'
 const SMS_BODY = "Hi DuraJunk, I'd like a junk removal quote. Photos:"
 export const SMS_HREF = `sms:${PHONE_TEL}?&body=${encodeURIComponent(SMS_BODY)}`
 
-export const PRICING_GUIDE_HREF = '/blog/how-much-does-junk-removal-cost-brampton'
+export const PRICING_GUIDE_HREF = '/pricing'
 
 /**
  * TODO(owner): set this to the Google Business Profile reviews URL.

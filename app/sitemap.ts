@@ -7,6 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: BASE,                                      priority: 1,   changeFrequency: 'weekly'  },
     { url: `${BASE}/services`,                        priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/pricing`,                         priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/hoarder-cleanout`,                priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/contact`,                         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/about`,                           priority: 0.5, changeFrequency: 'monthly' },
     { url: `${BASE}/service-areas`,                   priority: 0.7, changeFrequency: 'monthly' },

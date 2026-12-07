@@ -7,6 +7,7 @@ import { LOGO_HEIGHT, LOGO_WIDTH } from '../lib/site'
 const LINKS = [
   { label: 'Home',         href: '/' },
   { label: 'Services',     href: '/services' },
+  { label: 'Pricing',      href: '/pricing' },
   { label: 'Gallery',      href: '/#gallery' },
   { label: 'Videos',       href: '/jobs' },
   { label: 'Testimonials', href: '/#testimonials' },

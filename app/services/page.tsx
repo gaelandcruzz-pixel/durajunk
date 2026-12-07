@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import QuoteSection from '../components/QuoteSection'
 import { SmsLink } from '../components/PhoneLink'
 
@@ -19,6 +20,11 @@ export default function ServicesPage() {
         <p className="text-lg text-gray-600 mb-6 max-w-3xl">
           We handle the lifting, loading, hauling, and disposal for homes,
           condos, apartments, garages, storage units, estates, and businesses.
+        </p>
+        <p className="text-gray-700 mb-8 max-w-3xl">
+          <Link href="/hoarder-cleanout" className="font-bold underline underline-offset-4">Hoarder, large, and estate cleanouts</Link>
+          {' · '}
+          <Link href="/pricing" className="font-bold underline underline-offset-4">Pricing</Link>
         </p>
         <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
           Text photos for a quote
