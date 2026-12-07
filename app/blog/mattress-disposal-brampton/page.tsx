@@ -48,7 +48,7 @@ export default function Page() {
         <p>We remove single mattresses as well as full bedroom sets — if you&apos;re replacing a bed and want the frame, box spring, and mattress all removed at once, that&apos;s a common job for us.</p>
 
         <h2>How Much Does Mattress Removal Cost in Brampton?</h2>
-        <p>A single mattress, a mattress with a box spring, and a full bedroom set are different amounts of truck space, and a basement carry is different from a main-floor pickup. Call or text for pricing. Minimum load from $100. The final price is confirmed on-site.</p>
+        <p>A single mattress, a mattress with a box spring, and a full bedroom set are different amounts of truck space, and a basement carry is different from a main-floor pickup. Call or text for a quote. The final price is confirmed on-site.</p>
         <CallForPricing />
 
         <h2>Getting a Mattress Out of a Tight Space</h2>

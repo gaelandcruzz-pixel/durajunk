@@ -16,6 +16,15 @@ export const SMS_HREF = `sms:${PHONE_TEL}?&body=${encodeURIComponent(SMS_BODY)}`
 
 export const PRICING_GUIDE_HREF = '/pricing'
 
+/** Service area. No distance charge is published. */
+export const SERVICE_AREA =
+  'We serve up to 100 km from Toronto, with same-day service available anywhere in that area.'
+
+export const EMERGENCY_FEE =
+  'Emergency appointments have an extra fee, disclosed after an in-person inspection.'
+
+export const PAYMENT_METHODS = 'Cash, credit, debit and e-transfer'
+
 /**
  * TODO(owner): set this to the Google Business Profile reviews URL.
  * As of Dec 2026 both profiles showed 0 reviews. Leave it empty until the

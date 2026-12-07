@@ -5,7 +5,7 @@ import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
 import MetaPixel from "./components/MetaPixel";
 import { EmailLink, PhoneLink, SmsLink } from "./components/PhoneLink";
-import { CONTACT_EMAIL, HOURS_LABEL, PHONE_DISPLAY, SITE_URL } from "./lib/site";
+import { CONTACT_EMAIL, HOURS_LABEL, PAYMENT_METHODS, PHONE_DISPLAY, SITE_URL } from "./lib/site";
 import "./globals.css";
 
 const BASE = SITE_URL
@@ -48,7 +48,7 @@ const localBusinessSchema = {
   url: BASE,
   description:
     'Same-day junk removal in Brampton, Mississauga, Toronto and the GTA. We remove furniture, appliances, garage junk, estate cleanouts and more.',
-  priceRange: '$$',
+  paymentAccepted: PAYMENT_METHODS,
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -81,6 +81,7 @@ const localBusinessSchema = {
     'Basement Cleanout',
     'Estate Cleanout',
     'Renovation Debris Removal',
+    'Shed, Deck, Fence and Pergola Demolition',
     'Carpet Removal',
   ],
 }
@@ -145,6 +146,7 @@ export default function RootLayout({
                 <li><a href="/services/garage-basement-cleanout" className="hover:text-white">Garage &amp; Basement</a></li>
                 <li><a href="/services/estate-hoarder-cleanouts" className="hover:text-white">Estate &amp; Hoarder Cleanouts</a></li>
                 <li><a href="/services/hot-tub-removal" className="hover:text-white">Hot Tub Removal</a></li>
+                <li><a href="/services/shed-deck-demolition" className="hover:text-white">Shed, Deck, Fence &amp; Pergola</a></li>
                 <li><a href="/pricing" className="hover:text-white">Pricing</a></li>
               </ul>
             </div>
@@ -177,6 +179,7 @@ export default function RootLayout({
               <p className="text-gray-300 text-sm mt-2">
                 <EmailLink className="underline underline-offset-2">info@durajunk.ca</EmailLink>
               </p>
+              <p className="text-gray-300 text-sm mt-2">{PAYMENT_METHODS}.</p>
               <p className="text-gray-300 text-sm mt-1">{HOURS_LABEL}</p>
               <a href="/privacy" className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit">
                 Privacy

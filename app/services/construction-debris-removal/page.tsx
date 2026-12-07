@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does renovation debris removal cost?',
-    a: 'Pricing is based on volume and weight. Heavy materials such as tile and drywall are quoted with the load. Minimum load from $100. Text us photos. The final price is confirmed on-site.',
+    a: 'Pricing is based on volume and weight. Heavy materials such as tile and drywall are quoted with the load. Call or text for a quote. Text us photos. The final price is confirmed on-site. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
   },
   {
     q: 'Does the City of Toronto pick up renovation debris at the curb?',
@@ -83,10 +83,11 @@ export default function ConstructionDebrisPage() {
         <section>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Across the GTA</h2>
           <CityLinks />
+          <p className="mt-4">If the job is a shed, deck, fence or pergola, we do light demolition and haul the pieces away. See <Link href="/services/shed-deck-demolition" className="font-semibold underline">shed, deck, fence and pergola demolition</Link>. Send photos of the structure and how it is attached. We don&apos;t handle concrete footings, electrical or gas.</p>
           <p className="mt-4">Related: <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>.</p>
         </section>
       </article>
-      <PageEnd heading="Need renovation debris removed?" subheading="Text photos for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Need renovation debris removed?" subheading="Text photos for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

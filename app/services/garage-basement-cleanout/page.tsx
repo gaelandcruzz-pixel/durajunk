@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does a garage or basement cleanout cost?',
-    a: 'Pricing is based on volume, meaning how much space your items take up in our truck. Minimum load from $100. Text us photos and we will send a clear price. The final price is confirmed on-site.',
+    a: 'Pricing is based on volume, meaning how much space your items take up in our truck. Call or text for a quote. Text us photos and we will send a clear price. The final price is confirmed on-site. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
   },
   {
     q: 'Do you carry items up from the basement?',
@@ -75,7 +75,7 @@ export default function GarageBasementPage() {
             <li>Boxes, bags and loose household junk</li>
             <li>Old car parts and accessories</li>
           </ul>
-          <p className="mt-3">Tires, broken concrete and patio stones: text photos and we&apos;ll say if they can come on the load. Call or text for pricing. Hazardous items are handled with licensed disposal partners, not mixed into the household load.</p>
+          <p className="mt-3">Tires, broken concrete and patio stones: text photos and we&apos;ll say if they can come on the load. Call or text for a quote. Hazardous items are handled with licensed disposal partners, not mixed into the household load.</p>
         </section>
         <section>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">How to prepare</h2>
@@ -100,10 +100,11 @@ export default function GarageBasementPage() {
         <section>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Across the GTA</h2>
           <CityLinks />
+          <p className="mt-4">If the yard or side of the garage has a shed, deck, fence or pergola, we do light demolition and haul it away. See <Link href="/services/shed-deck-demolition" className="font-semibold underline">shed, deck, fence and pergola demolition</Link>. Send photos. We don&apos;t handle concrete footings, electrical or gas.</p>
           <p className="mt-4">Related: <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link> and <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>.</p>
         </section>
       </article>
-      <PageEnd heading="Ready to reclaim the space?" subheading="Text photos for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Ready to reclaim the space?" subheading="Text photos for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

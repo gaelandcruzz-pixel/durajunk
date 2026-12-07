@@ -1,18 +1,19 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { EMERGENCY_FEE, SERVICE_AREA } from '../../lib/site'
 
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Toronto | Condos, Homes & Cleanouts | DuraJunk' },
   description:
-    'Junk removal across Toronto, from downtown condos to Scarborough homes. Text photos for an upfront price. Minimum load from $100. Call 905-782-6332.',
+    'Junk removal across Toronto, from downtown condos to Scarborough homes. Text photos for an upfront price. Call or text for a quote. Call 905-782-6332.',
   alternates: { canonical: '/service-areas/toronto' },
 }
 
 const faqs = [
   {
     q: 'How much does junk removal cost in Toronto?',
-    a: 'Pricing is based on volume, meaning how much space your items take up in our truck. Minimum load from $100. Text us photos and we will give you a clear price before any work begins. The final price is confirmed on-site. A travel fee may apply beyond 60 km from downtown Toronto. Call or text for that price.',
+    a: `Pricing is based on volume, meaning how much space your items take up in our truck. Call or text for a quote. Text us photos and we will give you a clear price before any work begins. The final price is confirmed on-site. ${SERVICE_AREA} ${EMERGENCY_FEE}`,
   },
   {
     q: 'Do you remove junk from Toronto condos?',
@@ -123,7 +124,7 @@ export default function TorontoPage() {
           <h2 className="text-3xl font-bold text-gray-900 mb-4">How booking works</h2>
           <ol className="list-decimal pl-5 space-y-2">
             <li>Text photos to 905-782-6332, email info@durajunk.ca, or use the quote form. Mention the floor and any elevator rules.</li>
-            <li>We price by how much of the truck the items fill. Minimum load from $100. A travel fee may apply beyond 60 km from downtown Toronto. Call or text for that price. The final price is confirmed on-site.</li>
+            <li>We price by how much of the truck the items fill. Call or text for a quote. {SERVICE_AREA} The final price is confirmed on-site.</li>
             <li>Same-day and next-day pickup when the schedule allows. In condos, the elevator booking usually sets the date.</li>
             <li>Our two-person crew carries everything out. You don&apos;t lift it.</li>
           </ol>
@@ -140,7 +141,7 @@ export default function TorontoPage() {
           {' · '}<Link className="underline" href="/service-areas/milton">Milton</Link>
         </p>
       </article>
-      <PageEnd heading="Ready to clear it out?" subheading="Text photos for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Ready to clear it out?" subheading="Text photos for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

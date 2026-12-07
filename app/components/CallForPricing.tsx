@@ -1,7 +1,7 @@
 import { Phone } from 'lucide-react'
 import { SMS_HREF } from '../lib/site'
 
-/** Prominent call and text actions. No price other than the minimum load line. */
+/** Call and text actions. No published price. */
 export default function CallForPricing({
   dark = false,
 }: {
@@ -14,9 +14,9 @@ export default function CallForPricing({
 
   return (
     <div className={`not-prose my-8 rounded-2xl p-6 sm:p-8 text-center ${box}`}>
-      <h2 className="text-2xl sm:text-3xl font-bold mb-2">Call or text for pricing</h2>
+      <h2 className="text-2xl sm:text-3xl font-bold mb-2">Call or text for a quote</h2>
       <p className={`${text} mb-6`}>
-        Minimum load from $100. The final price is confirmed on-site.
+        The final price is confirmed on-site, before any loading starts.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <a

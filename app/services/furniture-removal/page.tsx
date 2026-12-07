@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CallTextButtons, CityLinks, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { EMERGENCY_FEE, SERVICE_AREA } from '../../lib/site'
 
 export const metadata: Metadata = {
   title: { absolute: 'Furniture & Couch Removal Toronto & GTA | DuraJunk' },
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does furniture removal cost?',
-    a: 'Pricing is based on volume, meaning how much space your furniture takes up in our truck. Minimum load from $100. Text us photos and we will send a clear price before any work begins. The final price is confirmed on-site.',
+    a: `Pricing is based on volume, meaning how much space your furniture takes up in our truck. Call or text for a quote. Text us photos and we will send a clear price before any work begins. The final price is confirmed on-site. ${SERVICE_AREA} ${EMERGENCY_FEE}`,
   },
   {
     q: 'Can you remove a couch from a basement or an upper floor?',
@@ -55,7 +56,7 @@ export default function FurnitureRemovalPage() {
           <ContactLine className="text-gray-300 mb-6" />
           <CallTextButtons />
           <p className="text-gray-400 text-sm mt-6">
-            <Link href="/pricing" className="underline">Minimum load from $100</Link>. Call or text for pricing on larger loads.
+            <Link href="/pricing" className="underline">How quotes work</Link>. Call or text for a quote.
           </p>
         </div>
       </section>
@@ -85,7 +86,7 @@ export default function FurnitureRemovalPage() {
           <h2 className="text-3xl font-bold text-gray-900 mb-4">How it works</h2>
           <ol className="list-decimal pl-5 space-y-2">
             <li>Text photos to 905-782-6332, email info@durajunk.ca, or use the quote form. A photo of the stairs or elevator helps.</li>
-            <li>Pricing is based on volume. Minimum load from $100. A travel fee may apply beyond 60 km from downtown Toronto. Call or text for that price.</li>
+            <li>Pricing is based on volume. Call or text for a quote. {SERVICE_AREA}</li>
             <li>Same-day and next-day pickup when the schedule allows. In a condo, book the service elevator and tell us the window.</li>
             <li>Our two-person crew carries the furniture out and loads the truck.</li>
           </ol>
@@ -109,7 +110,7 @@ export default function FurnitureRemovalPage() {
           <p className="mt-4">Related: <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>.</p>
         </section>
       </article>
-      <PageEnd heading="Need furniture gone?" subheading="Text photos for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Need furniture gone?" subheading="Text photos for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

@@ -645,7 +645,7 @@ export default function Home() {
             {[
               {
                 q: 'How much does junk removal cost in Brampton?',
-                a: 'Pricing is based on volume — how much space your items take up in our truck. We give you a clear, upfront price before any work begins. Text us photos for a fast quote.',
+                a: 'Pricing is based on volume — how much space your items take up in our truck. Call or text for a quote. We give you a clear, upfront price before any work begins. Text us photos for a fast quote. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
               },
               {
                 q: 'Do you offer same-day junk removal?',

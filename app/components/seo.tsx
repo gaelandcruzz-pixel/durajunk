@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import QuoteSection from './QuoteSection'
 import { EmailLink, PhoneLink, SmsLink } from './PhoneLink'
-import { HOURS_LABEL, PHONE_DISPLAY, TEL_HREF } from '../lib/site'
+import { HOURS_LABEL, PHONE_DISPLAY, SERVICE_AREA, TEL_HREF } from '../lib/site'
 
 export const CITIES: { name: string; href: string }[] = [
   { name: 'Toronto', href: '/service-areas/toronto' },
@@ -26,7 +26,7 @@ export function CityLinks({ skip }: { skip?: string }) {
           <Link href={city.href} className="font-semibold underline underline-offset-2">{city.name}</Link>
         </span>
       ))}
-      . A travel fee may apply beyond 60 km from downtown Toronto. Call or text for that price.
+      . {SERVICE_AREA}
     </p>
   )
 }
@@ -159,7 +159,7 @@ export function PageEnd({
           <h2 className="text-3xl font-bold mb-8">Questions</h2>
           <FaqList items={faqs} />
           <p className="text-gray-600 text-sm mt-8">
-            Call or text for pricing. <PhoneLink className="font-semibold underline">{PHONE_DISPLAY}</PhoneLink>
+            Call or text for a quote. <PhoneLink className="font-semibold underline">{PHONE_DISPLAY}</PhoneLink>
             {' or '}
             <SmsLink className="font-semibold underline">text photos for a fast quote</SmsLink>.
           </p>

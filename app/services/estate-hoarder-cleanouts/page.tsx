@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { CallTextButtons, CityLinks, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { EMERGENCY_FEE, SERVICE_AREA } from '../../lib/site'
 
 export const metadata: Metadata = {
   title: { absolute: 'Estate & Hoarder Cleanouts Toronto & GTA | DuraJunk' },
@@ -29,7 +30,7 @@ const faqs = [
   },
   {
     q: 'How much does an estate cleanout cost?',
-    a: 'Pricing is based on volume, meaning how much space the contents take up in our truck. Minimum load from $100. Send photos or call or text for a clear price. The final price is confirmed on-site.',
+    a: `Pricing is based on volume, meaning how much space the contents take up in our truck. Call or text for a quote. Send photos or call or text for a clear price. The final price is confirmed on-site. ${SERVICE_AREA} ${EMERGENCY_FEE}`,
   },
 ]
 
@@ -91,7 +92,7 @@ export default function EstateHoarderPage() {
           <h2 className="text-3xl font-bold text-gray-900 mb-4">How it works</h2>
           <ol className="list-decimal pl-5 space-y-2">
             <li>Call or text 905-782-6332, email info@durajunk.ca, or use the quote form. Photos help us see the size of the job.</li>
-            <li>Pricing is based on volume. Minimum load from $100. A travel fee may apply beyond 60 km from downtown Toronto. Call or text for that price.</li>
+            <li>Pricing is based on volume. Call or text for a quote. {SERVICE_AREA}</li>
             <li>Family can set aside keepsakes, documents and valuables before we arrive.</li>
             <li>Our two-person crew works room by room and leaves the space broom-clean.</li>
           </ol>
@@ -128,7 +129,7 @@ export default function EstateHoarderPage() {
           <CityLinks />
         </section>
       </article>
-      <PageEnd heading="Talk to us about the cleanout" subheading="Photos help. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Talk to us about the cleanout" subheading="Photos help. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

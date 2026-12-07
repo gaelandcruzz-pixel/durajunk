@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does appliance removal cost?',
-    a: 'Pricing is based on volume, meaning how much space your items take up in our truck. Minimum load from $100. Text us photos for an upfront price. The final price is confirmed on-site.',
+    a: 'Pricing is based on volume, meaning how much space your items take up in our truck. Call or text for a quote. Text us photos for an upfront price. The final price is confirmed on-site. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
   },
   {
     q: 'Do I need to remove the refrigerant from my fridge first?',
@@ -102,7 +102,7 @@ export default function ApplianceRemovalPage() {
           <p className="mt-4">Related: <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link> and <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>.</p>
         </section>
       </article>
-      <PageEnd heading="Need an appliance removed?" subheading="Text a photo for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Need an appliance removed?" subheading="Text a photo for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

@@ -46,9 +46,8 @@ export function SmsLink({
 export function PriceAnchor({ className }: { className?: string }) {
   return (
     <p className={className}>
-      Minimum load from{' '}
       <Link href={PRICING_GUIDE_HREF} className="font-bold underline underline-offset-2">
-        $100
+        Call or text for a quote
       </Link>
     </p>
   )

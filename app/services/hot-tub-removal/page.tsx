@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does hot tub removal cost?',
-    a: 'The price depends on the size of the tub and how it gets out of the yard. Minimum load from $100. Send photos of the tub and the route out. The final price is confirmed on-site.',
+    a: 'The price depends on the size of the tub and how it gets out of the yard. Call or text for a quote. Send photos of the tub and the route out. The final price is confirmed on-site. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
   },
   {
     q: 'Do I need to drain the hot tub first?',
@@ -65,7 +65,7 @@ export default function HotTubRemovalPage() {
             <li>Covers, cover lifters, steps and cabinet panels</li>
             <li>Pumps, heaters and plumbing that are already disconnected</li>
           </ul>
-          <p className="mt-3">If a gate is too narrow for the tub to come out whole, tell us. We confirm how the pieces will come out before we quote. We also take down backyard structures such as pergolas and trellises. See the <Link href="/jobs" className="font-semibold underline">jobs page</Link>.</p>
+          <p className="mt-3">If a gate is too narrow for the tub to come out whole, tell us. We confirm how the pieces will come out before we quote. We also take down backyard structures such as pergolas and trellises. Sheds, decks, fences and pergolas are light demolition and removal: see <Link href="/services/shed-deck-demolition" className="font-semibold underline">shed, deck, fence and pergola demolition</Link>. Send photos. We don&apos;t handle concrete footings, electrical or gas. See the <Link href="/jobs" className="font-semibold underline">jobs page</Link>.</p>
         </section>
         <section>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Before we arrive</h2>
@@ -85,7 +85,7 @@ export default function HotTubRemovalPage() {
           <CityLinks />
         </section>
       </article>
-      <PageEnd heading="Need a hot tub removed?" subheading="Text photos of the tub and the way out. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Need a hot tub removed?" subheading="Text photos of the tub and the way out. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

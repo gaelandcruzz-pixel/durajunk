@@ -22,8 +22,8 @@ export default function ServicesPage() {
           condos, apartments, garages, storage units, estates, and businesses.
         </p>
         <p className="text-gray-700 mb-8 max-w-3xl">
-          <Link href="/pricing" className="font-bold underline underline-offset-4">Pricing</Link>
-          {' · Minimum load from $100. Call or text for a price on your load.'}
+          <Link href="/pricing" className="font-bold underline underline-offset-4">How quotes work</Link>
+          {' · Call or text for a quote.'}
         </p>
         <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
           Text photos for a quote
@@ -38,6 +38,7 @@ export default function ServicesPage() {
             { title: 'Garage & Basement Cleanouts', href: '/services/garage-basement-cleanout' },
             { title: 'Estate & Hoarder Cleanouts', href: '/services/estate-hoarder-cleanouts' },
             { title: 'Renovation Debris', href: '/services/construction-debris-removal' },
+            { title: 'Shed, Deck, Fence & Pergola Demolition', href: '/services/shed-deck-demolition' },
             { title: 'Carpet Removal', href: '/contact' },
             { title: 'Office Junk Removal', href: '/contact' },
           ].map((service) => (

@@ -54,7 +54,7 @@ export default function Page() {
         <p>Combining both services in one visit means one crew, one trip, one invoice — and it&apos;s typically less expensive than booking two separate jobs.</p>
 
         <h2>What It Costs</h2>
-        <p>Carpet removal depends on how many rooms are involved and whether stairs are included. Stair carpet is tacked on every step and riser, so it takes longer. Call or text for pricing. Minimum load from $100. The final price is confirmed on-site.</p>
+        <p>Carpet removal depends on how many rooms are involved and whether stairs are included. Stair carpet is tacked on every step and riser, so it takes longer. Call or text for a quote. The final price is confirmed on-site.</p>
         <CallForPricing />
 
         <h2>What We Can&apos;t Do</h2>

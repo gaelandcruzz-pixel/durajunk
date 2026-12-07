@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does mattress removal cost?',
-    a: 'Pricing is based on volume. Minimum load from $100. Adding a box spring, bed frame or other items to the same pickup is quoted with the load. Text us a photo. The final price is confirmed on-site.',
+    a: 'Pricing is based on volume. Call or text for a quote. Adding a box spring, bed frame or other items to the same pickup is quoted with the load. Text us a photo. The final price is confirmed on-site. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
   },
   {
     q: 'Can I put a mattress out for City of Toronto pickup?',
@@ -87,7 +87,7 @@ export default function MattressRemovalPage() {
           <p className="mt-4">Related: <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>.</p>
         </section>
       </article>
-      <PageEnd heading="Need a mattress removed?" subheading="Text a photo for a fast quote. Minimum load from $100. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Need a mattress removed?" subheading="Text a photo for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
     </main>
   )
 }

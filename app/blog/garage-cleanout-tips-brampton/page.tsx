@@ -60,7 +60,7 @@ export default function Page() {
         <h2>What We Handle That You Might Not Expect</h2>
         <p>Beyond the obvious — broken furniture, old appliances, garbage bags of junk — here are things we regularly remove from Brampton garages that homeowners are sometimes surprised we take:</p>
         <ul>
-          <li>Old tires (additional disposal fee applies)</li>
+          <li>Old tires — call or text for a quote if the load includes them</li>
           <li>Broken concrete or patio stones (small amounts)</li>
           <li>Old bikes, exercise equipment, and power tools</li>
           <li>Lumber scraps and renovation debris</li>

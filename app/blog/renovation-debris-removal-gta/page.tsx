@@ -57,7 +57,7 @@ export default function Page() {
         <p>For most residential renovations — a bathroom reno, kitchen update, or basement finish — a single junk removal visit at the end is faster and often cheaper than renting a bin.</p>
 
         <h2>How Much Does Renovation Debris Removal Cost?</h2>
-        <p>Pricing is based on volume and weight. A bathroom of tile is a different job from a kitchen of cabinets, and heavy materials such as tile and drywall take more effort than light scraps. Call or text for pricing. Minimum load from $100. The final price is confirmed on-site.</p>
+        <p>Pricing is based on volume and weight. A bathroom of tile is a different job from a kitchen of cabinets, and heavy materials such as tile and drywall take more effort than light scraps. Call or text for a quote. The final price is confirmed on-site.</p>
         <CallForPricing />
 
         <h2>Getting Debris Out Efficiently</h2>
