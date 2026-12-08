@@ -356,20 +356,14 @@ export default function Home() {
             <p className="text-gray-600 mt-3 max-w-2xl mx-auto text-sm">
               On-site testimonials. These are not Google reviews, and this page does not show a rating or a review count.
             </p>
-            {GOOGLE_REVIEWS_URL ? (
-              <a
-                href={GOOGLE_REVIEWS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block mt-4 text-sm font-bold underline underline-offset-4"
-              >
-                Read reviews on Google
-              </a>
-            ) : (
-              <p className="mt-4 inline-block max-w-xl text-sm text-left bg-amber-50 border border-amber-300 text-amber-950 rounded-xl px-4 py-3">
-                TODO (owner): add the Google reviews link in app/lib/site.ts (GOOGLE_REVIEWS_URL). Both Google Business profiles currently show 0 reviews, so do not publish a rating or review count until that is confirmed.
-              </p>
-            )}
+            <a
+              href={GOOGLE_REVIEWS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-4 text-sm font-bold underline underline-offset-4"
+            >
+              Leave us a Google review
+            </a>
           </div>
 
           <div className="grid md:grid-cols-3 gap-5">

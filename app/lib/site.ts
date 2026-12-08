@@ -25,13 +25,8 @@ export const EMERGENCY_FEE =
 
 export const PAYMENT_METHODS = 'Cash, credit, debit and e-transfer'
 
-/**
- * TODO(owner): set this to the Google Business Profile reviews URL.
- * As of Dec 2026 both profiles showed 0 reviews. Leave it empty until the
- * owner confirms the URL and a real rating. Do not add aggregateRating,
- * reviewCount, or a star average before that.
- */
-export const GOOGLE_REVIEWS_URL = ''
+/** Write-a-review link. The profile has 0 reviews, so do not show a rating, stars, or a review count. */
+export const GOOGLE_REVIEWS_URL = 'https://g.page/r/CXPZMdz-Js5HEBM/review'
 
 /**
  * Claims removed until the owner can verify them:
