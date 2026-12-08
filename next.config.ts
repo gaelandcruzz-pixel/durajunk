@@ -25,6 +25,16 @@ const nextConfig: NextConfig = {
         destination: "/services/estate-hoarder-cleanouts",
         permanent: true,
       },
+      {
+        source: "/services/estate-cleanouts",
+        destination: "/services/estate-hoarder-cleanouts",
+        permanent: true,
+      },
+      {
+        source: "/services/shed-deck-demolition",
+        destination: "/services/demolition",
+        permanent: true,
+      },
     ];
   },
 };

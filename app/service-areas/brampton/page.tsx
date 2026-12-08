@@ -1,253 +1,88 @@
 import type { Metadata } from 'next'
-import QuoteForm from '../../components/QuoteForm'
-import { PhoneLink, SmsLink } from '../../components/PhoneLink'
+import Link from 'next/link'
+import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
-  title: 'Junk Removal Brampton | Same-Day Pickup',
+  title: { absolute: "Junk Removal Brampton | Same-Day & Next-Day | DuraJunk" },
   description:
-    'Same-day junk removal in Brampton, ON. Furniture removal, appliance removal, garage cleanouts and estate cleanouts. Call 905-782-6332 for a free quote.',
+    "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (905) 782-6332 for a free quote.",
+  alternates: { canonical: '/service-areas/brampton' },
 }
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'How much does junk removal cost in Brampton?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Junk removal in Brampton is priced by volume. The more space your items take up in our truck, the higher the price. We always give you a clear quote before starting. Text photos to 905-782-6332 for a fast estimate.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do you offer same-day junk removal in Brampton?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. We offer same-day junk removal in Brampton. Call or text 905-782-6332 early in the day and we can usually be there within hours.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What areas of Brampton do you serve?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'We serve all of Brampton including Bramalea, Springdale, Heart Lake, Castlemore, Mount Pleasant, Sandringham, Fletcher\'s Creek, and surrounding neighbourhoods.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What items do you remove in Brampton?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'We remove furniture, appliances, mattresses, carpets, electronics, construction debris, garage junk, and more. We also handle full cleanouts — garages, basements, storage units, and estates.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How do I book junk removal in Brampton?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Call or text photos to 905-782-6332. You can also use our online quote form. We\'ll get back to you fast with a price and available pickup times.',
-      },
-    },
-  ],
-}
+const faqs = [
+  {
+    "q": "How much does junk removal cost in Brampton?",
+    "a": "Pricing is based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+  },
+  {
+    "q": "Will the city pick up my old fridge in Brampton?",
+    "a": "Not from the curb. Peel Region says it no longer collects large appliances at the curb, so residents take them to a Peel Community Recycling Centre. We can pick up the appliance from inside your home instead."
+  },
+  {
+    "q": "Can I get rid of renovation debris through curbside pickup in Brampton?",
+    "a": "No. Peel Region does not collect renovation, construction or demolition materials from the curb. We haul renovation debris away, except asbestos-containing materials and debris contaminated with disturbed lead paint."
+  },
+  {
+    "q": "Do you offer same-day junk removal in Brampton?",
+    "a": "Yes. Call or text us early in the day and we can often be there the same day. We also offer next-day bookings for less urgent jobs."
+  },
+  {
+    "q": "What areas of Brampton do you serve?",
+    "a": "All of Brampton, including Bramalea, Springdale, Heart Lake, Castlemore, Mount Pleasant, Sandringham, Fletcher's Creek, Bram West, Snelgrove, Gore Meadows and downtown."
+  }
+]
 
 export default function BramptonPage() {
-  const phone = '905-782-6332'
-
   return (
     <main className="min-h-screen bg-white text-gray-900">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-
-      {/* Hero */}
-      <section className="bg-black text-white px-6 py-20">
-        <div className="max-w-5xl mx-auto">
-          <p className="text-yellow-400 font-bold text-sm uppercase tracking-widest mb-4">
-            Brampton Junk Removal
-          </p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Same-Day Junk Removal<br />in Brampton, ON
-          </h1>
-          <p className="text-gray-300 text-lg mb-8 max-w-2xl">
-            DuraJunk is Brampton&apos;s local junk removal crew. We remove
-            furniture, appliances, garage junk, renovation debris, and more — with
-            same-day and next-day availability across all of Brampton.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <a
-              href={`tel:${phone.replace(/-/g, '')}`}
-              className="bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-center hover:bg-yellow-300 transition-colors"
-            >
-              Call {phone}
-            </a>
-            <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold text-center hover:bg-[#ff8c3a] transition-colors">
-              Text photos for a quote
-            </SmsLink>
-            <a
-              href="#quote"
-              className="border border-white/30 px-8 py-4 rounded-xl font-bold text-center hover:bg-white/10 transition-colors"
-            >
-              Get a Free Quote
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Services grid */}
-      <section className="px-6 py-20">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-3">Brampton Junk Removal Services</h2>
-          <p className="text-gray-600 mb-10">
-            We handle the lifting, loading, hauling, and disposal — you don&apos;t lift a finger.
-          </p>
-          <div className="grid md:grid-cols-2 gap-5">
-            {[
-              { title: 'Furniture Removal Brampton', desc: 'Sofas, sectionals, mattresses, bed frames, dressers, desks — any size, any floor.' },
-              { title: 'Appliance Removal Brampton', desc: 'Fridges, stoves, washers, dryers, dishwashers, freezers, and more.' },
-              { title: 'Garage Cleanouts Brampton', desc: 'Full garage cleanouts — years of accumulated junk cleared in one visit.' },
-              { title: 'Basement Cleanouts Brampton', desc: 'We clear out the whole basement and haul everything away.' },
-              { title: 'Estate Cleanouts Brampton', desc: 'Respectful, efficient whole-home cleanouts for estates and moves.' },
-              { title: 'Storage Unit Cleanouts', desc: 'We empty your storage unit so you stop paying rent on stuff you don\'t need.' },
-              { title: 'Carpet Removal Brampton', desc: 'Rip-up and full haul-away for any room, floor, or entire property.' },
-              { title: 'Renovation Debris Removal', desc: 'Drywall, lumber, tiles, concrete, and all construction waste hauled away.' },
-            ].map(({ title, desc }) => (
-              <div key={title} className="border border-gray-100 rounded-2xl p-6 hover:border-yellow-400 transition-colors">
-                <div className="w-8 h-1 bg-yellow-400 rounded mb-3" />
-                <h3 className="font-bold text-lg mb-2">{title}</h3>
-                <p className="text-gray-500 text-sm">{desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Quote form */}
-      <section id="quote" className="scroll-mt-32 bg-gray-50 px-6 py-20">
-        <div className="max-w-xl mx-auto">
-          <h2 className="text-3xl font-bold mb-2 text-center">Get a Free Brampton Junk Removal Quote</h2>
-          <p className="text-gray-500 text-center mb-8">
-            Or call <PhoneLink className="font-semibold underline">{phone}</PhoneLink> / <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>.
-          </p>
-          <div className="bg-white rounded-2xl p-8 shadow-sm">
-            <QuoteForm />
-          </div>
-        </div>
-      </section>
-
-      {/* Neighbourhoods */}
-      <section className="px-6 py-20">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-4">Junk Removal Across All of Brampton</h2>
-          <p className="text-gray-600 mb-8">
-            We serve every neighbourhood in Brampton. Whether you&apos;re in a detached home
-            in Springdale, a condo near downtown, or a townhouse in Mount Pleasant — we come to you.
-          </p>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {[
-              'Bramalea', 'Springdale', 'Heart Lake', 'Castlemore',
-              'Mount Pleasant', 'Sandringham', "Fletcher's Creek", 'Bram West',
-              'Humber Summit', 'Snelgrove', 'Gore Meadows', 'Downtown Brampton',
-            ].map((area) => (
-              <div key={area} className="bg-gray-50 border border-gray-100 rounded-xl p-3 text-center text-sm font-medium hover:border-yellow-400 transition-colors">
-                {area}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Why us */}
-      <section className="bg-black text-white px-6 py-20">
-        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl font-bold mb-6">Why Brampton Chooses DuraJunk</h2>
-            <ul className="space-y-4">
-              {[
-                'Same-day and next-day junk removal in Brampton',
-                'Upfront pricing — no surprises on the day',
-                'Two-person crew handles all the heavy lifting',
-                'We serve all Brampton neighbourhoods',
-                'Responsible disposal — items donated or recycled where possible',
-                'Fast response — text photos, get a quote within minutes',
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-3 text-gray-300">
-                  <span className="text-yellow-400 font-bold mt-0.5">✓</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="bg-white/10 rounded-2xl p-8">
-            <h3 className="text-2xl font-bold mb-4">Ready to Book?</h3>
-            <p className="text-gray-300 mb-6">
-              Call or text us. We&apos;ll give you a price and confirm your pickup time.
-            </p>
-            <a
-              href={`tel:${phone.replace(/-/g, '')}`}
-              className="block bg-yellow-400 text-black px-6 py-4 rounded-xl font-bold text-center hover:bg-yellow-300 transition-colors mb-3"
-            >
-              Call {phone}
-            </a>
-            <a
-              href="#quote"
-              className="block border border-white/30 px-6 py-4 rounded-xl font-bold text-center hover:bg-white/10 transition-colors"
-            >
-              Fill Out Quote Form
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="px-6 py-20">
+      <JsonLd data={serviceSchema({
+        id: 'https://durajunk.ca/service-areas/brampton#service',
+        name: "Junk Removal in Brampton, ON",
+        serviceType: "Junk Removal",
+        url: 'https://durajunk.ca/service-areas/brampton',
+        description: "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (905) 782-6332 for a free quote.",
+        area: { '@type': 'City', name: "Brampton" },
+      })} />
+      <JsonLd data={breadcrumbSchema([
+        { name: 'Home', url: 'https://durajunk.ca/' },
+        { name: "Service Areas", url: 'https://durajunk.ca/service-areas' },
+        { name: "Junk Removal in Brampton, ON", url: 'https://durajunk.ca/service-areas/brampton' },
+      ])} />
+      <JsonLd data={faqSchema(faqs)} />
+      <section className="bg-black text-white px-4 sm:px-6 py-20">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold mb-10">Brampton Junk Removal — FAQ</h2>
-          <div className="space-y-5">
-            {[
-              {
-                q: 'How much does junk removal cost in Brampton?',
-                a: (
-                  <>
-                    Pricing is based on volume — how much space your items take up in our truck. We give you a clear, upfront price before any work begins. Text photos to <PhoneLink className="font-semibold underline">{phone}</PhoneLink> or <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>.
-                  </>
-                ),
-              },
-              {
-                q: 'Do you offer same-day junk removal in Brampton?',
-                a: 'Yes. Call or text us early in the day and we can often be there same day. We also offer next-day bookings for less urgent jobs.',
-              },
-              {
-                q: 'What areas of Brampton do you serve?',
-                a: "All of Brampton — Bramalea, Springdale, Heart Lake, Castlemore, Mount Pleasant, Sandringham, Fletcher's Creek, and more.",
-              },
-              {
-                q: 'What items do you remove in Brampton?',
-                a: 'Furniture, appliances, mattresses, carpets, electronics, renovation debris, garage junk, and full cleanouts for garages, basements, storage units, and estates.',
-              },
-              {
-                q: 'How do I book junk removal in Brampton?',
-                a: (
-                  <>
-                    Call <PhoneLink className="font-semibold underline">{phone}</PhoneLink> or <SmsLink className="font-semibold underline">text photos for a quote</SmsLink>, or use the quote form above. We respond fast with a price and available times.
-                  </>
-                ),
-              },
-            ].map(({ q, a }) => (
-              <div key={q} className="border border-gray-100 rounded-2xl p-6">
-                <h3 className="font-bold text-lg mb-2">{q}</h3>
-                <p className="text-gray-600">{a}</p>
-              </div>
-            ))}
-          </div>
+          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">brampton</p>
+          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Brampton, ON</h1>
+          <ContactLine className="text-gray-300 mb-6" />
+          <CallTextButtons />
         </div>
       </section>
-
+      <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
+          <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
+          <p className="my-4">Brampton is home base for DuraJunk, and it's where we've filmed jobs like our <Link href="/jobs/trellis-removal-brampton" className="font-semibold underline">garden trellis teardown</Link>, <Link href="/jobs/pergola-removal-brampton" className="font-semibold underline">pergola removal</Link> and <Link href="/jobs/sunroom-cleanout-brampton" className="font-semibold underline">sunroom cleanout</Link>. Whether it's a packed garage in Springdale, a basement in Bramalea or renovation debris from a kitchen redo, our two-person crew handles the lifting, loading and disposal. Text photos to (905) 782-6332 and we'll send you free quote.</p>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Neighbourhoods across Brampton</h3>
+          <p className="my-4">We work in every part of Brampton, including:</p>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Downtown Brampton</strong>, with older homes near the historic core</li><li><strong>Bramalea</strong>, one of the city's older planned communities, with bungalows, semis and townhouses</li><li><strong>Springdale, Castlemore and Gore Meadows</strong>, newer subdivisions with large detached homes</li><li><strong>Mount Pleasant</strong>, with many townhouses and newer detached homes near the GO station</li><li><strong>Heart Lake, Fletcher's Creek, Sandringham, Bram West and Snelgrove</strong></li></ul>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">What Brampton homes mean for junk removal</h3>
+          <p className="my-4">A lot of Brampton's newer housing is built around the two-car garage. Over the years those garages fill with seasonal items, tools, old furniture and boxes, until the car ends up parked in the driveway. Our garage cleanouts regularly deal with exactly this.</p>
+          <p className="my-4">Many Brampton homes also have <strong>finished basements or basement apartments</strong>. When a tenant moves out or a basement is renovated, the leftover furniture and debris usually has to come up a narrow staircase. We bring dollies and plan the route before we start carrying.</p>
+          <p className="my-4">Older parts of the city, like <strong>Bramalea and downtown</strong>, have homes that have been lived in for decades. These are where we often see estate cleanouts, carpet removal that reveals the original hardwood underneath, and renovation debris from updating kitchens and bathrooms.</p>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Peel Region rules for bulky items, appliances and renovation debris</h3>
+          <p className="my-4">Peel Region runs curbside waste collection in Brampton. Here's how it treats the items people most often want gone:</p>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Bulky items like furniture and mattresses</strong> are collected from the curb for free on your regular garbage collection day if they're out by 7 a.m. There is no limit on the number of bulky items set out, as long as you follow the collection rules. (<a href="https://peelregion.ca/waste/garbage/bulky" className="underline" target="_blank" rel="noopener noreferrer">Peel Region: Bulky items</a>; <a href="https://peelregion.ca/by-laws/by-law-number-57-2026" className="underline" target="_blank" rel="noopener noreferrer">Peel Region By-law 57-2026</a>)</li><li><strong>Large appliances</strong> such as refrigerators, freezers, stoves, washers and dryers are not collected at the curb. They must be taken to a Peel Community Recycling Centre, where large metal appliances are accepted free of charge. (<a href="https://peelregion.ca/waste/crc/acceptable" className="underline" target="_blank" rel="noopener noreferrer">Peel Region: Acceptable CRC items</a>)</li><li><strong>Renovation, construction and demolition materials</strong> are not collected from the curb. They can be dropped off at a Community Recycling Centre, and fees apply to non-metal waste. (<a href="https://peelregion.ca/waste/sorter/crc/construction-debris" className="underline" target="_blank" rel="noopener noreferrer">Peel Region: Construction debris</a>)</li></ul>
+          <p className="my-4">So if you have a single couch you can get to the curb yourself, Peel's free pickup may be all you need. If you have a fridge in the basement, a garage full of mixed junk or a pile of drywall after a renovation, we can carry it out from inside the house and haul it away in one visit.</p>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">What we remove in Brampton</h3>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li><Link href="/services/furniture-removal" className="font-semibold underline">Furniture</Link>: sofas, sectionals, mattresses, bed frames, dressers and desks</li><li><Link href="/services/appliance-removal" className="font-semibold underline">Appliances</Link>: fridges, stoves, washers, dryers, dishwashers and freezers</li><li><Link href="/services/mattress-removal" className="font-semibold underline">Mattresses</Link> and box springs</li><li><Link href="/services/garage-basement-cleanout" className="font-semibold underline">Garage and basement cleanouts</Link>, including years of accumulated junk cleared in one visit</li><li><Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">Estate and hoarder cleanouts</Link>, handled respectfully</li><li><Link href="/services/construction-debris-removal" className="font-semibold underline">Construction and renovation debris</Link>: drywall, lumber, tiles and concrete</li><li><Link href="/services/hot-tub-removal" className="font-semibold underline">Hot tubs</Link></li><li><Link href="/services/demolition" className="font-semibold underline">Demolition</Link>: sheds, decks, fences and pergolas taken down and hauled away</li></ul>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">How pricing and booking work</h3>
+          <p className="my-4">We price by volume, meaning how much space your items take up in the truck, not by weight or by the number of items. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">The quickest way to get a quote is to text photos to (905) 782-6332. You can also email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">online quote form</Link>. We offer same-day and next-day bookings. Our hours are 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
+          <p className="my-4">We donate and recycle salvageable items. Hazardous waste, propane tanks, asbestos-containing materials and medical or biological waste are items we can't take.</p>
+          <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
+          <p className="my-4">We're close by in <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>, with <Link href="/service-areas/bolton" className="font-semibold underline">Bolton</Link> to the north, and we serve <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and the rest of the GTA. Browse <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
+          <p className="my-4"><strong>Need junk removed in Brampton?</strong> Call or text photos to (905) 782-6332, or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
+      </article>
+      <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
     </main>
   )
 }

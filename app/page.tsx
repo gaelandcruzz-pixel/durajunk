@@ -606,14 +606,28 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {[
-              { city: 'Brampton',    href: '/service-areas/brampton' },
+              { city: 'Toronto', href: '/service-areas/toronto' },
+              { city: 'Scarborough', href: '/service-areas/scarborough' },
+              { city: 'North York', href: '/service-areas/north-york' },
+              { city: 'Etobicoke', href: '/service-areas/etobicoke' },
               { city: 'Mississauga', href: '/service-areas/mississauga' },
-              { city: 'Toronto',     href: '/service-areas/toronto' },
-              { city: 'Vaughan',     href: '/service-areas/vaughan' },
-              { city: 'Oakville',    href: '/service-areas/oakville' },
-              { city: 'Milton',      href: '/service-areas/milton' },
-              { city: 'Etobicoke',   href: '/service-areas/etobicoke' },
-              { city: 'North York',  href: '/service-areas/north-york' },
+              { city: 'Brampton', href: '/service-areas/brampton' },
+              { city: 'Bolton', href: '/service-areas/bolton' },
+              { city: 'Vaughan', href: '/service-areas/vaughan' },
+              { city: 'Richmond Hill', href: '/service-areas/richmond-hill' },
+              { city: 'Markham', href: '/service-areas/markham' },
+              { city: 'Aurora', href: '/service-areas/aurora' },
+              { city: 'Newmarket', href: '/service-areas/newmarket' },
+              { city: 'Stouffville', href: '/service-areas/stouffville' },
+              { city: 'Pickering', href: '/service-areas/pickering' },
+              { city: 'Ajax', href: '/service-areas/ajax' },
+              { city: 'Whitby', href: '/service-areas/whitby' },
+              { city: 'Oakville', href: '/service-areas/oakville' },
+              { city: 'Burlington', href: '/service-areas/burlington' },
+              { city: 'Milton', href: '/service-areas/milton' },
+              { city: 'Hamilton', href: '/service-areas/hamilton' },
+              { city: 'Barrie', href: '/service-areas/barrie' },
+              { city: 'Bradford', href: '/service-areas/bradford' },
             ].map(({ city, href }) => (
               <a
                 key={city}

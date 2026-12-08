@@ -38,7 +38,7 @@ export default function ServicesPage() {
             { title: 'Garage & Basement Cleanouts', href: '/services/garage-basement-cleanout' },
             { title: 'Estate & Hoarder Cleanouts', href: '/services/estate-hoarder-cleanouts' },
             { title: 'Renovation Debris', href: '/services/construction-debris-removal' },
-            { title: 'Shed, Deck, Fence & Pergola Demolition', href: '/services/shed-deck-demolition' },
+            { title: 'Demolition', href: '/services/demolition' },
             { title: 'Carpet Removal', href: '/contact' },
             { title: 'Office Junk Removal', href: '/contact' },
           ].map((service) => (

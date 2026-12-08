@@ -64,15 +64,10 @@ const localBusinessSchema = {
     addressCountry: 'CA',
   },
   areaServed: [
-    { '@type': 'City', name: 'Brampton' },
-    { '@type': 'City', name: 'Mississauga' },
-    { '@type': 'City', name: 'Toronto' },
-    { '@type': 'City', name: 'Vaughan' },
-    { '@type': 'City', name: 'Oakville' },
-    { '@type': 'City', name: 'Milton' },
-    { '@type': 'City', name: 'Etobicoke' },
-    { '@type': 'City', name: 'North York' },
-  ],
+    'Toronto', 'Scarborough', 'North York', 'Etobicoke', 'Mississauga', 'Brampton', 'Bolton',
+    'Vaughan', 'Richmond Hill', 'Markham', 'Aurora', 'Newmarket', 'Stouffville', 'Pickering',
+    'Ajax', 'Whitby', 'Oakville', 'Burlington', 'Milton', 'Hamilton', 'Barrie', 'Bradford',
+  ].map((name) => ({ '@type': 'City', name })),
   serviceType: [
     'Junk Removal',
     'Furniture Removal',
@@ -81,7 +76,7 @@ const localBusinessSchema = {
     'Basement Cleanout',
     'Estate Cleanout',
     'Renovation Debris Removal',
-    'Shed, Deck, Fence and Pergola Demolition',
+    'Demolition',
     'Carpet Removal',
   ],
 }
@@ -146,22 +141,41 @@ export default function RootLayout({
                 <li><a href="/services/garage-basement-cleanout" className="hover:text-white">Garage &amp; Basement</a></li>
                 <li><a href="/services/estate-hoarder-cleanouts" className="hover:text-white">Estate &amp; Hoarder Cleanouts</a></li>
                 <li><a href="/services/hot-tub-removal" className="hover:text-white">Hot Tub Removal</a></li>
-                <li><a href="/services/shed-deck-demolition" className="hover:text-white">Shed, Deck, Fence &amp; Pergola</a></li>
-                <li><a href="/pricing" className="hover:text-white">Pricing</a></li>
+                <li><a href="/services/construction-debris-removal" className="hover:text-white">Renovation Debris</a></li>
+                <li><a href="/services/demolition" className="hover:text-white">Demolition</a></li>
+                <li><a href="/pricing" className="hover:text-white">How quotes work</a></li>
               </ul>
             </div>
 
             <div>
               <h3 className="font-bold mb-3">Service Areas</h3>
               <ul className="space-y-1 text-gray-300 text-sm">
-                <li><a href="/service-areas/brampton" className="hover:text-white">Brampton</a></li>
-                <li><a href="/service-areas/mississauga" className="hover:text-white">Mississauga</a></li>
-                <li><a href="/service-areas/toronto" className="hover:text-white">Toronto</a></li>
-                <li><a href="/service-areas/vaughan" className="hover:text-white">Vaughan</a></li>
-                <li><a href="/service-areas/oakville" className="hover:text-white">Oakville</a></li>
-                <li><a href="/service-areas/milton" className="hover:text-white">Milton</a></li>
-                <li><a href="/service-areas/etobicoke" className="hover:text-white">Etobicoke</a></li>
-                <li><a href="/service-areas/north-york" className="hover:text-white">North York</a></li>
+                {[
+                  ['Toronto', '/service-areas/toronto'],
+                  ['Scarborough', '/service-areas/scarborough'],
+                  ['North York', '/service-areas/north-york'],
+                  ['Etobicoke', '/service-areas/etobicoke'],
+                  ['Mississauga', '/service-areas/mississauga'],
+                  ['Brampton', '/service-areas/brampton'],
+                  ['Bolton', '/service-areas/bolton'],
+                  ['Vaughan', '/service-areas/vaughan'],
+                  ['Richmond Hill', '/service-areas/richmond-hill'],
+                  ['Markham', '/service-areas/markham'],
+                  ['Aurora', '/service-areas/aurora'],
+                  ['Newmarket', '/service-areas/newmarket'],
+                  ['Stouffville', '/service-areas/stouffville'],
+                  ['Pickering', '/service-areas/pickering'],
+                  ['Ajax', '/service-areas/ajax'],
+                  ['Whitby', '/service-areas/whitby'],
+                  ['Oakville', '/service-areas/oakville'],
+                  ['Burlington', '/service-areas/burlington'],
+                  ['Milton', '/service-areas/milton'],
+                  ['Hamilton', '/service-areas/hamilton'],
+                  ['Barrie', '/service-areas/barrie'],
+                  ['Bradford', '/service-areas/bradford'],
+                ].map(([name, href]) => (
+                  <li key={href}><a href={href} className="hover:text-white">{name}</a></li>
+                ))}
               </ul>
             </div>
 
@@ -196,7 +210,7 @@ export default function RootLayout({
           </div>
 
           <p className="text-center text-gray-500 text-sm mt-10">
-            © 2026 DuraJunk. Serving Brampton, Mississauga, Toronto & the GTA.
+            © 2026 DuraJunk. Serving Toronto and the GTA, from Hamilton to Ajax and north to Barrie.
           </p>
         </footer>
       </body>

@@ -1,32 +1,35 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, CityLinks, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
-import { EMERGENCY_FEE, SERVICE_AREA } from '../../lib/site'
+import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Furniture & Couch Removal Toronto & GTA | DuraJunk' },
+  title: "Furniture & Couch Removal Toronto & GTA \\",
   description:
-    'Couch, sofa or dresser to go? DuraJunk carries furniture out of Toronto & GTA homes and condos and hauls it away. Text photos for an upfront price.',
+    "Couch, sofa or dresser to go? DuraJunk carries furniture out of Toronto & GTA homes and condos and hauls it away. Text photos for a free quote.",
   alternates: { canonical: '/services/furniture-removal' },
 }
 
 const faqs = [
   {
-    q: 'How much does furniture removal cost?',
-    a: `Pricing is based on volume, meaning how much space your furniture takes up in our truck. Call or text for a quote. Text us photos and we will send a clear price before any work begins. The final price is confirmed on-site. ${SERVICE_AREA} ${EMERGENCY_FEE}`,
+    "q": "How much does furniture removal cost?",
+    "a": "We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Pricing is based on volume, meaning how much space your furniture takes up in our truck. We accept cash, credit, debit and e-transfer. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   },
   {
-    q: 'Can you remove a couch from a basement or an upper floor?',
-    a: 'Yes. Our two-person crew carries furniture out from basements, upper floors and condo units. Let us know about stairs, tight turns or elevators when you send photos.',
+    "q": "Can you remove a couch from a basement or an upper floor?",
+    "a": "Yes. Our two-person crew carries furniture out from basements, upper floors and condo units. Let us know about stairs, tight turns or elevators when you send photos."
   },
   {
-    q: 'Will my old furniture be donated?',
-    a: 'If it is clean and in good condition, we donate usable furniture to local charities whenever possible. Broken, heavily worn or infested pieces cannot be donated.',
+    "q": "Do you take furniture apart to get it out?",
+    "a": "Sectionals often separate into pieces, which makes tight corners easier."
   },
   {
-    q: 'Can you remove furniture from a Toronto condo?',
-    a: 'Yes. If your building requires a service elevator or loading dock booking, reserve it first and tell us the booked window.',
+    "q": "Will my old furniture be donated?",
+    "a": "If it's clean and in good condition, we donate or recycle salvageable furniture. Broken, heavily worn or infested pieces can't be donated."
   },
+  {
+    "q": "Can you remove furniture from a Toronto condo?",
+    "a": "Yes. If your building requires a service elevator or loading dock booking, reserve it first and tell us the booked window."
+  }
 ]
 
 export default function FurnitureRemovalPage() {
@@ -34,83 +37,53 @@ export default function FurnitureRemovalPage() {
     <main className="min-h-screen bg-white text-gray-900">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/services/furniture-removal#service',
-        name: 'Furniture and Couch Removal',
-        serviceType: 'Furniture Removal',
+        name: "Furniture Removal in Toronto and the GTA",
+        serviceType: "Furniture Removal in Toronto and the GTA",
         url: 'https://durajunk.ca/services/furniture-removal',
-        description: 'Furniture removal from homes and condos across Toronto and the GTA, including sofas, dressers, bed frames and dining sets.',
+        description: "Couch, sofa or dresser to go? DuraJunk carries furniture out of Toronto & GTA homes and condos and hauls it away. Text photos for a free quote.",
       })} />
       <JsonLd data={breadcrumbSchema([
         { name: 'Home', url: 'https://durajunk.ca/' },
-        { name: 'Services', url: 'https://durajunk.ca/services' },
-        { name: 'Furniture Removal', url: 'https://durajunk.ca/services/furniture-removal' },
+        { name: "Services", url: 'https://durajunk.ca/services' },
+        { name: "Furniture Removal in Toronto and the GTA", url: 'https://durajunk.ca/services/furniture-removal' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-
       <section className="bg-black text-white px-4 sm:px-6 py-20">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Furniture removal</p>
+          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Service</p>
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Furniture Removal in Toronto and the GTA</h1>
-          <p className="text-gray-300 text-lg leading-relaxed mb-6">
-            An old couch in the basement, a sectional that won&apos;t fit through the door, a bedroom set left behind. DuraJunk removes unwanted furniture from homes, condos and apartments across Toronto and the GTA. Text us photos, get a clear price, and our two-person crew handles the lifting, loading and hauling.
-          </p>
           <ContactLine className="text-gray-300 mb-6" />
           <CallTextButtons />
-          <p className="text-gray-400 text-sm mt-6">
-            <Link href="/pricing" className="underline">How quotes work</Link>. Call or text for a quote.
-          </p>
         </div>
       </section>
-
-      <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto space-y-10 text-gray-700 leading-relaxed">
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">What&apos;s included</h2>
-          <ul className="list-disc pl-5 space-y-2">
-            <li>Carrying furniture out from a main floor, basement, upper floor or condo</li>
-            <li>Loading and hauling everything away</li>
-            <li>Donating usable pieces to local charities and recycling what we can</li>
-          </ul>
-          <p className="mt-3">You don&apos;t need to drag anything to the curb. If a piece may not fit a doorway, send a photo of the stairs or elevator and we&apos;ll tell you how we&apos;ll handle it before we quote.</p>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Furniture we remove</h2>
-          <ul className="list-disc pl-5 space-y-2">
-            <li>Couches, sofas, loveseats, sectionals, sofa beds and futons</li>
-            <li>Recliners, armchairs, dressers, wardrobes and armoires</li>
-            <li>Bed frames, headboards, bunk beds, dining sets and hutches</li>
-            <li>Desks, filing cabinets, bookshelves, tables and patio furniture</li>
-            <li>Office furniture, including cubicle panels and conference tables</li>
-          </ul>
-          <p className="mt-3">Mattresses are a common add-on. See <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>.</p>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">How it works</h2>
-          <ol className="list-decimal pl-5 space-y-2">
-            <li>Text photos to 905-782-6332, email info@durajunk.ca, or use the quote form. A photo of the stairs or elevator helps.</li>
-            <li>Pricing is based on volume. Call or text for a quote. {SERVICE_AREA}</li>
-            <li>Same-day and next-day pickup when the schedule allows. In a condo, book the service elevator and tell us the window.</li>
-            <li>Our two-person crew carries the furniture out and loads the truck.</li>
-          </ol>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Couches, condos and basements</h2>
-          <p>A couch is rarely too heavy for two people. The hard part is the route out: narrow hallways, basement stairs that turn, and condo elevators. Sectionals usually come apart into pieces. Sofa beds and power recliners are heavier because of the frame or motor. Tell us about stairs and tight doorways when you book.</p>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Where old furniture goes</h2>
-          <p>Usable furniture is donated to local charities whenever possible. Broken, heavily stained or infested pieces can&apos;t be donated. Those are handled with licensed disposal partners. Read more about <Link href="/blog/what-happens-to-your-junk" className="font-semibold underline">what happens to your junk</Link>.</p>
-          <p className="mt-3">Please tell us before we arrive if furniture has bed bugs or another pest problem so we can tell you whether we can take it.</p>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Toronto pickup rules</h2>
-          <p>Houses with City curbside collection can set furniture beside the garbage bin on collection day. Sofa bed frames should be tied so they don&apos;t spring open. Condos on private collection aren&apos;t eligible for that City pickup. Sources: <a className="underline" href="https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/oversized-metal-items/">City of Toronto – Oversized &amp; Metal Items</a> and <a className="underline" href="https://www.toronto.ca/services-payments/recycling-organics-garbage/apartments-condos-co-ops/opt-in-or-out-of-city-collection-services/">opt in or out of City collection</a>.</p>
-        </section>
-        <section>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Across Toronto and the GTA</h2>
-          <CityLinks />
-          <p className="mt-4">Related: <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>.</p>
-        </section>
+      <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
+          <p className="my-4">An old couch in the basement, a sectional that won't fit through the door, a bedroom set left behind by a tenant. DuraJunk removes unwanted furniture from homes, condos and apartments across Toronto and the GTA. Text us photos for a free quote, and our two-person crew handles the lifting, loading and hauling.</p>
+          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email [info@durajunk.ca](mailto:info@durajunk.ca)</strong> · Open 8am–10pm, 7 days a week</p>
+          <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in Furniture Removal</h2>
+          <p className="my-4">You point to what's going, and we do the rest:</p>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li>Carrying furniture out from the room it's in, whether that's a main floor, basement, upper floor or condo unit</li><li>Taking apart pieces that won't fit through a doorway, stairwell or elevator where needed</li><li>Loading and hauling everything away</li><li>Donating and recycling salvageable pieces</li></ul>
+          <p className="my-4">You don't need to drag anything to the curb or the garage.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Furniture We Remove</h2>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li>Couches, sofas, loveseats and sectionals</li><li>Sofa beds, futons and pull-out couches</li><li>Recliners, armchairs and accent chairs</li><li>Dressers, wardrobes and armoires</li><li>Bed frames, headboards and bunk beds</li><li>Dining tables, chairs and hutch cabinets</li><li>Desks, filing cabinets, bookshelves and shelving units</li><li>Coffee tables, end tables and TV stands</li><li>Patio furniture</li><li>Office furniture, including cubicle panels and conference tables</li></ul>
+          <p className="my-4">Mattresses are a common add-on. See <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How Furniture Removal Works</h2>
+          <ol className="list-decimal pl-5 space-y-2 my-4"><li><strong>Send photos.</strong> Text photos of the furniture to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>, or use our <Link href="/contact" className="font-semibold underline">quote form</Link>. A photo of the stairs, hallway or elevator helps us plan the carry.</li><li><strong>Get a quote.</strong> We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</li><li><strong>Pick a time.</strong> We offer same-day and next-day pickup. In a condo, book your building's service elevator first and tell us the window.</li><li><strong>We carry it out and haul it away.</strong> Our two-person crew removes the furniture from wherever it sits and loads the truck.</li></ol>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Couch and Sofa Removal in Toronto Condos, Walk-Ups and Basements</h2>
+          <p className="my-4">A couch is rarely too heavy for two people. What makes a pickup harder is the route out. Toronto has a lot of older houses with narrow hallways and basement stairs that turn halfway down, plus plenty of condos and walk-up apartments where furniture has to travel by elevator or up and down several flights.</p>
+          <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Sectionals</strong> usually come apart into two or three pieces, which makes them easier to move around corners.</li><li><strong>Sofa beds and power recliners</strong> are heavier than they look because of the steel frame or motor inside. Mention them when you ask for a price.</li><li><strong>Condos</strong> often need a booked service elevator and a loading dock window. Ask your concierge or property manager about their rules.</li><li><strong>Basements</strong> with a tight stair turn sometimes mean a piece has to be partly taken apart to come out.</li></ul>
+          <p className="my-4">If it came in through the door, we can usually get it out. Tell us about stairs, elevators and narrow doorways when you book.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Where Your Old Furniture Goes</h2>
+          <p className="my-4">We donate and recycle salvageable furniture. Sofas, chairs, beds, dressers, tables and shelving in good condition are the kinds of pieces that commonly get donated. Furniture that is broken, heavily stained, mouldy or infested can't be accepted by donation centres, so it goes to licensed disposal facilities. Read more about <Link href="/blog/what-happens-to-your-junk" className="font-semibold underline">what happens to your junk</Link>.</p>
+          <p className="my-4"><strong>Bed bugs:</strong> We remove furniture with bed bugs or another pest problem. Please tell us before we arrive so we can plan the job.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Toronto's Furniture Pickup Rules</h2>
+          <p className="my-4">If you live in a house with City of Toronto curbside collection, the City picks up oversized items such as furniture set out beside your garbage bin on your garbage collection day, with no appointment or garbage tag needed. Sofa bed frames should be tied down so they don't spring open. Condo and apartment buildings that use private waste collection aren't eligible for City oversized-item pickup. Sources: <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/oversized-metal-items/" className="underline" target="_blank" rel="noopener noreferrer">City of Toronto – Oversized &amp; Metal Items</a> and <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/apartments-condos-co-ops/opt-in-or-out-of-city-collection-services/" className="underline" target="_blank" rel="noopener noreferrer">City of Toronto – Opt In or Out of City Collection Services</a>.</p>
+          <p className="my-4">City pickup works if you can carry the furniture to the curb yourself and wait for collection day. DuraJunk carries it out from the room it's in, so you don't have to move it to the curb.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Furniture Removal Across Toronto and the GTA</h2>
+          <p className="my-4">We remove furniture across <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>. Our service area runs from Hamilton to Ajax and north to Barrie. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
+          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong>[info@durajunk.ca](mailto:info@durajunk.ca)</strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
       </article>
-      <PageEnd heading="Need furniture gone?" subheading="Text photos for a fast quote. Call or text for a quote. The final price is confirmed on-site." faqs={faqs} />
+      <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
     </main>
   )
 }
