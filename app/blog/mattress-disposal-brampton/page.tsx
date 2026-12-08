@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
+import CallForPricing from '../../components/CallForPricing'
 
 export const metadata: Metadata = {
   title: 'Mattress Disposal in Brampton',
@@ -47,12 +48,8 @@ export default function Page() {
         <p>We remove single mattresses as well as full bedroom sets — if you&apos;re replacing a bed and want the frame, box spring, and mattress all removed at once, that&apos;s a common job for us.</p>
 
         <h2>How Much Does Mattress Removal Cost in Brampton?</h2>
-        <ul>
-          <li><strong>Single mattress:</strong> $60–$100 depending on size and location (main floor vs. basement)</li>
-          <li><strong>Mattress + box spring:</strong> $80–$130</li>
-          <li><strong>Full bedroom set (mattress, frame, dresser):</strong> Priced as a standard load — $150–$250 depending on volume</li>
-        </ul>
-        <p>Text us a photo and we&apos;ll give you an exact price before we arrive.</p>
+        <p>A single mattress, a mattress with a box spring, and a full bedroom set are different amounts of truck space, and a basement carry is different from a main-floor pickup. Call or text for a quote. The final price is confirmed on-site.</p>
+        <CallForPricing />
 
         <h2>Getting a Mattress Out of a Tight Space</h2>
         <p>Narrow hallways, tight staircases, and small elevators are the enemy of mattress removal. A few tips:</p>

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
+import CallForPricing from '../../components/CallForPricing'
 
 export const metadata: Metadata = {
   title: 'Renovation Debris Removal in the GTA',
@@ -50,20 +51,14 @@ export default function Page() {
         <h2>Bin Rental vs. Junk Removal for Renovation Debris</h2>
         <p>Many homeowners default to renting a bin for renovation projects. Here&apos;s the honest comparison:</p>
         <ul>
-          <li><strong>Bin rental</strong> makes sense if you&apos;re generating debris continuously over multiple weeks and need somewhere to throw things as the work progresses. You pay $350–$500+ for a week, plus you do all the loading yourself.</li>
+          <li><strong>Bin rental</strong> makes sense if you&apos;re generating debris continuously over multiple weeks and need somewhere to throw things as the work progresses. You do all the loading yourself.</li>
           <li><strong>Junk removal</strong> makes more sense for a single cleanup at the end of a project. We show up, load everything, and it&apos;s gone in a few hours. No permit needed, no scheduling a bin delivery and pickup window, no weight limit surprises.</li>
         </ul>
         <p>For most residential renovations — a bathroom reno, kitchen update, or basement finish — a single junk removal visit at the end is faster and often cheaper than renting a bin.</p>
 
         <h2>How Much Does Renovation Debris Removal Cost?</h2>
-        <p>Pricing is based on volume and weight. Renovation debris is typically heavier than household junk, so here&apos;s a rough guide:</p>
-        <ul>
-          <li><strong>Small bathroom reno (tiles, vanity, fixtures):</strong> $150–$250</li>
-          <li><strong>Single room renovation:</strong> $200–$350</li>
-          <li><strong>Kitchen gut (cabinets, counters, flooring):</strong> $300–$500</li>
-          <li><strong>Full basement or multi-room reno:</strong> $450–$700+</li>
-        </ul>
-        <p>Heavy materials like concrete, tile, and drywall cost more per volume than lightweight debris. Text photos and we&apos;ll give you an accurate quote.</p>
+        <p>Pricing is based on volume and weight. A bathroom of tile is a different job from a kitchen of cabinets, and heavy materials such as tile and drywall take more effort than light scraps. Call or text for a quote. The final price is confirmed on-site.</p>
+        <CallForPricing />
 
         <h2>Getting Debris Out Efficiently</h2>
         <p>The fastest jobs are ones where debris is already bagged or piled in one spot — a garage, driveway, or staging area near the exit. If everything is scattered across multiple rooms and floors, the job takes longer. Even an hour of pre-stacking before the crew arrives can cut the job time (and cost) significantly.</p>

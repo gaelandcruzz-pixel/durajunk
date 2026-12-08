@@ -47,7 +47,7 @@ export default function Page() {
         <p>Set those items aside before the crew arrives. In Peel Region, you can drop off household hazardous waste at the Peel Environmental Centre in Brampton. We&apos;ll remind you of this if we spot anything, but identifying it beforehand keeps the job moving.</p>
 
         <h2>Step 5: Decide on Larger Items That Might Have Value</h2>
-        <p>Old tools, bikes, sporting equipment, and workshop machinery sometimes have resale value. If you&apos;re unsure, quickly check Facebook Marketplace or Kijiji prices the day before. If it&apos;s worth selling, pull it out. If the hassle isn&apos;t worth the $30–$50 you might get for it, let it go.</p>
+        <p>Old tools, bikes, sporting equipment, and workshop machinery sometimes have resale value. If you&apos;re unsure, check whether you would actually sell it. If the hassle isn&apos;t worth it, let it go.</p>
 
         <h2>Day-Of Tips</h2>
         <ul>
@@ -60,7 +60,7 @@ export default function Page() {
         <h2>What We Handle That You Might Not Expect</h2>
         <p>Beyond the obvious — broken furniture, old appliances, garbage bags of junk — here are things we regularly remove from Brampton garages that homeowners are sometimes surprised we take:</p>
         <ul>
-          <li>Old tires (additional disposal fee applies)</li>
+          <li>Old tires — call or text for a quote if the load includes them</li>
           <li>Broken concrete or patio stones (small amounts)</li>
           <li>Old bikes, exercise equipment, and power tools</li>
           <li>Lumber scraps and renovation debris</li>

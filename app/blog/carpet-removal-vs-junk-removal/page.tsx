@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Phone } from 'lucide-react'
+import CallForPricing from '../../components/CallForPricing'
 
 export const metadata: Metadata = {
   title: 'Carpet Removal vs. Junk Removal: What\'s the Difference?',
@@ -53,13 +54,8 @@ export default function Page() {
         <p>Combining both services in one visit means one crew, one trip, one invoice — and it&apos;s typically less expensive than booking two separate jobs.</p>
 
         <h2>What It Costs</h2>
-        <p>Carpet removal is typically priced per room or per square foot, added on top of any standard junk removal work. Rough estimates:</p>
-        <ul>
-          <li><strong>Single room (bedroom, living room):</strong> $80–$150 for carpet removal and haul-away</li>
-          <li><strong>Full main floor:</strong> $250–$450 depending on layout and accessibility</li>
-          <li><strong>Whole house (multi-room, stairs included):</strong> $400–$700+</li>
-        </ul>
-        <p>Stairs add time and difficulty — carpet on stairs is tacked individually on every step and riser. If your job includes stair carpet, let us know when you call.</p>
+        <p>Carpet removal depends on how many rooms are involved and whether stairs are included. Stair carpet is tacked on every step and riser, so it takes longer. Call or text for a quote. The final price is confirmed on-site.</p>
+        <CallForPricing />
 
         <h2>What We Can&apos;t Do</h2>
         <p>Carpet removal is not flooring installation. We remove what&apos;s there — we don&apos;t install new flooring, refinish hardwood, or repair subfloor damage. If your floor needs work after the carpet comes up, you&apos;ll need a separate flooring contractor for that step. We&apos;re happy to leave the space clean and ready for the next trade.</p>

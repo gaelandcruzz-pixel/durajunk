@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import QuoteSection from '../components/QuoteSection'
 import { SmsLink } from '../components/PhoneLink'
 
@@ -20,24 +21,31 @@ export default function ServicesPage() {
           We handle the lifting, loading, hauling, and disposal for homes,
           condos, apartments, garages, storage units, estates, and businesses.
         </p>
+        <p className="text-gray-700 mb-8 max-w-3xl">
+          <Link href="/pricing" className="font-bold underline underline-offset-4">How quotes work</Link>
+          {' · Call or text for a quote.'}
+        </p>
         <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
           Text photos for a quote
         </SmsLink>
 
         <div className="grid md:grid-cols-3 gap-6">
           {[
-            "Furniture Removal",
-            "Appliance Removal",
-            "Garage Cleanouts",
-            "Basement Cleanouts",
-            "Storage Unit Cleanouts",
-            "Estate Cleanouts",
-            "Carpet Removal",
-            "Renovation Debris",
-            "Office Junk Removal",
+            { title: 'Furniture Removal', href: '/services/furniture-removal' },
+            { title: 'Appliance Removal', href: '/services/appliance-removal' },
+            { title: 'Mattress Removal', href: '/services/mattress-removal' },
+            { title: 'Hot Tub Removal', href: '/services/hot-tub-removal' },
+            { title: 'Garage & Basement Cleanouts', href: '/services/garage-basement-cleanout' },
+            { title: 'Estate & Hoarder Cleanouts', href: '/services/estate-hoarder-cleanouts' },
+            { title: 'Renovation Debris', href: '/services/construction-debris-removal' },
+            { title: 'Demolition', href: '/services/demolition' },
+            { title: 'Carpet Removal', href: '/contact' },
+            { title: 'Office Junk Removal', href: '/contact' },
           ].map((service) => (
-            <div key={service} className="border rounded-xl p-6 shadow-sm">
-              <h2 className="text-xl font-bold mb-3">{service}</h2>
+            <div key={service.title} className="border rounded-xl p-6 shadow-sm">
+              <h2 className="text-xl font-bold mb-3">
+                <Link href={service.href} className="hover:text-yellow-700">{service.title}</Link>
+              </h2>
               <p className="text-gray-600 mb-4">
                 Fast pickup and responsible disposal. Send photos for a quick
                 quote.
