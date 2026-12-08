@@ -25,6 +25,11 @@ export const EMERGENCY_FEE =
 
 export const PAYMENT_METHODS = 'Cash, credit, debit and e-transfer'
 
+/** Holiday offer. Ends Dec 31, 2026 23:59:59 America/Toronto. Not part of schema. */
+export const HOLIDAY_OFFER_COPY =
+  '$20 off holiday jobs booked by phone or text through Dec 31, 2026. One per customer, taken off the final quoted price.'
+export const HOLIDAY_OFFER_ENDS_AT = '2027-01-01T05:00:00Z'
+
 /** Write-a-review link. The profile has 0 reviews, so do not show a rating, stars, or a review count. */
 export const GOOGLE_REVIEWS_URL = 'https://g.page/r/CXPZMdz-Js5HEBM/review'
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import Header from "./components/Header";
+import HolidayBanner from "./components/HolidayBanner";
 import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
 import MetaPixel from "./components/MetaPixel";
@@ -115,6 +116,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
 
+        <HolidayBanner />
         <Header phone={phone} />
 
         {children}
