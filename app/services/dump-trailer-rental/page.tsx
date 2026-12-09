@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: 'Can I put concrete, soil or shingles in the trailer?',
-    a: 'Yes. Heavy materials (concrete, soil, shingles) are welcome and quoted separately. Call or text for a quote.',
+    a: 'Yes, at extra cost. Call or text for a quote.',
   },
   {
     q: 'How much does a dump trailer rental cost?',
@@ -85,7 +85,7 @@ export default function DumpTrailerRentalPage() {
           <ol className="list-decimal pl-5 space-y-2 my-4">
             <li><strong>Call, text, or send the form.</strong> Call or text <PhoneLink className="underline">905-782-6332</PhoneLink>, or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us where the trailer should go.</li>
             <li><strong>We drop it off.</strong> DuraJunk drops off the trailer. You don&apos;t tow anything.</li>
-            <li><strong>You load it.</strong> Rental length is flexible. Heavy materials (concrete, soil, shingles) are welcome and quoted separately.</li>
+            <li><strong>You load it.</strong> Rental length is flexible. Heavy materials (concrete, soil, shingles) are at extra cost.</li>
             <li><strong>We pick it up.</strong> DuraJunk picks the trailer up when you&apos;re done.</li>
           </ol>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Dump Trailer Specs</h2>
@@ -96,7 +96,7 @@ export default function DumpTrailerRentalPage() {
             <li>Carries up to 14,000 lbs</li>
           </ul>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What You Can Put in It</h2>
-          <p className="my-4">Heavy materials (concrete, soil, shingles) are welcome and quoted separately. Call or text for a quote.</p>
+          <p className="my-4">Heavy materials (concrete, soil, shingles) are at extra cost. Call or text for a quote.</p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Service Area and Hours</h2>
           <p className="my-4">DuraJunk drops off and picks up the trailer anywhere within 100 km of Toronto, including <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and the GTA. Same-day service where available. Hours are 8am–10pm, 7 days. There&apos;s currently one trailer. Limited availability, book early.</p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Book a Dump Trailer</h2>
