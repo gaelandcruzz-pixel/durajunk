@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/services/garage-basement-cleanout`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/estate-hoarder-cleanouts`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/demolition`,             priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/services/dump-trailer-rental`,    priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/contact`,                         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/privacy`,                         priority: 0.3, changeFrequency: 'yearly' },
     { url: `${BASE}/about`,                           priority: 0.5, changeFrequency: 'monthly' },

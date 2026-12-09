@@ -79,6 +79,7 @@ const localBusinessSchema = {
     'Renovation Debris Removal',
     'Demolition',
     'Carpet Removal',
+    'Dump trailer rental',
   ],
 }
 
@@ -145,6 +146,7 @@ export default function RootLayout({
                 <li><a href="/services/hot-tub-removal" className="hover:text-white">Hot Tub Removal</a></li>
                 <li><a href="/services/construction-debris-removal" className="hover:text-white">Renovation Debris</a></li>
                 <li><a href="/services/demolition" className="hover:text-white">Demolition</a></li>
+                <li><a href="/services/dump-trailer-rental" className="hover:text-white">Dump Trailer Rental</a></li>
                 <li><a href="/pricing" className="hover:text-white">How quotes work</a></li>
               </ul>
             </div>
