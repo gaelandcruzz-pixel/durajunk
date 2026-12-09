@@ -80,7 +80,7 @@ export default function Page() {
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Post-Renovation Cleanup Across the GTA</h2>
-          <p className="text-gray-400 mb-8">One call, one visit, all the debris gone. Text photos for an upfront quote.</p>
+          <p className="text-gray-400 mb-8">One call, one visit, all the debris gone. Text photos for a free quote.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#f76a00] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

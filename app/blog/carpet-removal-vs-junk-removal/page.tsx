@@ -75,7 +75,7 @@ export default function Page() {
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Carpet Removal &amp; Junk Removal in Brampton</h2>
-          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for an upfront price — same-day availability.</p>
+          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for a free quote — same-day availability.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

@@ -50,7 +50,7 @@ export default function Page() {
         <h2>How Long Does an Estate Cleanout Take?</h2>
         <p>It depends on the size of the property and how much sorting has already been done:</p>
         <ul>
-          <li><strong>Small condo or apartment:</strong> 2–4 hours with a two-person crew</li>
+          <li><strong>Small condo or apartment:</strong> 2–4 hours</li>
           <li><strong>Semi-detached or townhouse:</strong> 4–6 hours</li>
           <li><strong>Detached home:</strong> 6–10 hours, sometimes split over two visits</li>
           <li><strong>Large home with garage and basement:</strong> Full day or two separate visits</li>

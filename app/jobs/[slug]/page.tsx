@@ -92,7 +92,7 @@ export default async function JobPage({
 
             <div className="bg-black text-white rounded-2xl p-7">
               <h2 className="text-xl font-bold mb-2">Got a job like this in {v.city}?</h2>
-              <p className="text-gray-400 text-sm mb-5">Text us photos and get an upfront price — same-day service available.</p>
+              <p className="text-gray-400 text-sm mb-5">Text us photos and get a free quote — same-day service available.</p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
                   href={`tel:${phone.replace(/-/g, '')}`}

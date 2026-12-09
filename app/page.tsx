@@ -27,7 +27,7 @@ const faqSchema = {
       name: 'How much does junk removal cost in Brampton?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Junk removal in Brampton is priced by volume — how much space your items take up in our truck. We give you a clear, upfront price before any work begins. There are no hidden fees. Text us photos for a fast quote.',
+        text: 'Junk removal in Brampton is priced by volume — how much space your items take up in our truck. We give you a free quote before any work begins. Text us photos for a fast quote.',
       },
     },
     {
@@ -230,7 +230,7 @@ export default function Home() {
               ))}
             </div>
             <p className="text-gray-400 text-xs mt-5 leading-relaxed max-w-sm">
-              Licensed and insured. $2M general liability insurance. Upfront pricing, eco-friendly disposal and donation, two-person crew.
+              Licensed and insured. $2M general liability insurance. Free quotes, eco-friendly disposal and donation.
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export default function Home() {
             {[
               { icon: Shield,       label: 'Licensed & Insured' },
               { icon: Clock,        label: 'Same-Day Available' },
-              { icon: CheckCircle2, label: 'Upfront Pricing' },
+              { icon: CheckCircle2, label: 'Free Quotes' },
               { icon: Leaf,         label: 'Eco-Friendly Disposal' },
             ].map(({ icon: Icon, label }) => (
               <div key={label} className="flex items-center justify-center gap-2.5 text-white/70 py-1">
@@ -304,7 +304,7 @@ export default function Home() {
             <div className="space-y-10">
               {[
                 { step: '01', title: 'Send Photos', body: 'Text us photos of what needs to go. The more detail, the faster your junk removal quote.' },
-                { step: '02', title: 'Get a Price', body: 'We send you a clear, upfront price — no hidden fees, no surprises on pickup day.' },
+                { step: '02', title: 'Get a Price', body: 'We send you a free quote — no surprises on pickup day.' },
                 { step: '03', title: 'We Remove It', body: 'Our Brampton junk removal crew shows up, loads everything, and disposes of it responsibly.' },
               ].map(({ step, title, body }, i) => (
                 <div key={step} className="flex gap-5">
@@ -325,8 +325,8 @@ export default function Home() {
             <ul className="space-y-4 mb-8">
               {[
                 'Same-day and next-day junk removal availability',
-                'Two-person crew handles all heavy lifting',
-                'Upfront pricing — no surprises',
+                'We handle all the heavy lifting',
+                'Free quotes — no surprises',
                 'Responsible disposal and recycling',
                 'Serving Brampton, Mississauga, Toronto & more',
               ].map((item) => (
@@ -566,7 +566,7 @@ export default function Home() {
             <div className="space-y-4">
               {[
                 { icon: Clock, text: 'Same-day and next-day slots available' },
-                { icon: CheckCircle2, text: 'Upfront pricing — no hidden fees' },
+                { icon: CheckCircle2, text: 'Free quotes — no surprises' },
                 { icon: Shield, text: 'Licensed and insured · $2M general liability' },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-3 text-gray-300 text-sm">
@@ -653,7 +653,7 @@ export default function Home() {
             {[
               {
                 q: 'How much does junk removal cost in Brampton?',
-                a: 'Pricing is based on volume — how much space your items take up in our truck. Call or text for a quote. We give you a clear, upfront price before any work begins. Text us photos for a fast quote. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
+                a: 'Pricing is based on volume — how much space your items take up in our truck. Call or text for a free quote. We give you a free quote before any work begins. Text us photos for a fast quote. Emergency appointments have an extra fee, disclosed after an in-person inspection.',
               },
               {
                 q: 'Do you offer same-day junk removal?',
@@ -713,7 +713,7 @@ export default function Home() {
             <p className="text-xs font-bold uppercase tracking-widest text-yellow-600 mb-2">Part of the Dura Group Family</p>
             <h3 className="text-xl font-bold mb-2">Also need Wildlife Removal or Pest Control?</h3>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xl">
-              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a licensed and insured GTA crew with $2M liability insurance and upfront pricing.
+              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a licensed and insured GTA crew with $2M liability insurance and free quotes.
             </p>
           </div>
           <a

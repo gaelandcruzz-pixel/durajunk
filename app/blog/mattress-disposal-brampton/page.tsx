@@ -61,7 +61,7 @@ export default function Page() {
           <li>Flex the mattress slightly around corners (this works for foam, not innerspring)</li>
           <li>Clear the path before the crew arrives — any furniture in the hallway slows the job</li>
         </ul>
-        <p>Our two-person crew handles this every week. If it fits through the door when you moved in, we can get it out.</p>
+        <p>We handle this every week. If it fits through the door when you moved in, we can get it out.</p>
         <RelatedLinks
           links={[
             { href: '/services/mattress-removal', label: 'Mattress removal in Brampton and Toronto' },
