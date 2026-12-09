@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: '5 Signs It\'s Time to Hire a Junk Removal Service',
@@ -47,7 +49,13 @@ export default function Page() {
 
         <h2>You Don&apos;t Have to Do It Alone</h2>
         <p>The common thread in all five situations above is that the problem feels too big to tackle on your own — so you don&apos;t tackle it at all. That&apos;s completely normal. That&apos;s also exactly what junk removal services exist for.</p>
-        <p>You don&apos;t have to lift a single item. Text us photos, get a price, and our crew handles everything. Most jobs are done in under three hours.</p>
+        <p>You don&apos;t have to lift a single item. Text us photos, get a price, and our crew handles everything. Most jobs are done in under three hours. Start with our <Link href="/services" className="font-semibold underline">junk removal services</Link> or <Link href="/contact" className="font-semibold underline">contact us</Link> to book a pickup.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services', label: 'Junk removal services' },
+            { href: '/contact', label: 'Contact DuraJunk' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">

@@ -31,6 +31,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'DuraJunk',
+    // Relative "./" resolves against each page path, same as alternates.canonical.
+    url: './',
     images: [{ url: '/images/jobs/IMG_6993.jpeg', width: 1600, height: 1200, alt: 'DuraJunk — Brampton & GTA' }],
   },
   twitter: {
@@ -211,7 +213,7 @@ export default function RootLayout({
             </div>
           </div>
 
-          <p className="text-center text-gray-500 text-sm mt-10">
+          <p className="text-center text-gray-400 text-sm mt-10">
             © 2026 DuraJunk. Serving Toronto and the GTA, from Hamilton to Ajax and north to Barrie.
           </p>
         </footer>

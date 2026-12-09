@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'How to Prepare for a Garage Cleanout in Brampton',
@@ -60,7 +62,7 @@ export default function Page() {
         <h2>What We Handle That You Might Not Expect</h2>
         <p>Beyond the obvious — broken furniture, old appliances, garbage bags of junk — here are things we regularly remove from Brampton garages that homeowners are sometimes surprised we take:</p>
         <ul>
-          <li>Old tires — call or text for a quote if the load includes them</li>
+          <li>Old tires</li>
           <li>Broken concrete or patio stones (small amounts)</li>
           <li>Old bikes, exercise equipment, and power tools</li>
           <li>Lumber scraps and renovation debris</li>
@@ -70,14 +72,20 @@ export default function Page() {
         </ul>
 
         <h2>How Long Does a Garage Cleanout Take?</h2>
-        <p>Most garage cleanouts in Brampton take 1–3 hours with our two-person crew, depending on how full it is and how much access we have. A well-prepared garage (keep pile identified, path cleared) typically takes 30–60 minutes less than an unprepared one.</p>
+        <p>Most <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage cleanouts</Link> in <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> take 1–3 hours, depending on how full it is and how much access we have. A well-prepared garage (keep pile identified, path cleared) typically takes 30–60 minutes less than an unprepared one.</p>
         <p>We&apos;ll give you an accurate time estimate when you call or text photos.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/garage-basement-cleanout', label: 'Garage and basement cleanouts in Brampton' },
+            { href: '/service-areas/brampton', label: 'Junk removal in Brampton' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Book a Garage Cleanout in Brampton</h2>
-          <p className="text-gray-400 mb-8">Same-day and next-day availability. Text photos for an upfront price.</p>
+          <p className="text-gray-400 mb-8">Same-day and next-day availability. Text photos for a free quote.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>
