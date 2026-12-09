@@ -39,6 +39,7 @@ export default function ServicesPage() {
             { title: 'Estate & Hoarder Cleanouts', href: '/services/estate-hoarder-cleanouts' },
             { title: 'Renovation Debris', href: '/services/construction-debris-removal' },
             { title: 'Demolition', href: '/services/demolition' },
+            { title: 'Dump Trailer Rental', href: '/services/dump-trailer-rental', blurb: 'We drop it off and pick it up. You don\'t tow it. Call or text for a quote.' },
             { title: 'Carpet Removal', href: '/contact' },
             { title: 'Office Junk Removal', href: '/contact' },
           ].map((service) => (
@@ -47,8 +48,9 @@ export default function ServicesPage() {
                 <Link href={service.href} className="hover:text-yellow-700">{service.title}</Link>
               </h2>
               <p className="text-gray-600 mb-4">
-                Fast pickup and responsible disposal. Send photos for a quick
-                quote.
+                {'blurb' in service
+                  ? service.blurb
+                  : 'Fast pickup and responsible disposal. Send photos for a quick quote.'}
               </p>
               <a href="tel:9057826332" className="font-bold text-black">
                 Call 905-782-6332
