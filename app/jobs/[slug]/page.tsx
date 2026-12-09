@@ -29,6 +29,7 @@ export async function generateMetadata({
     description: `${v.summary} Same-day junk removal in ${v.city} — call 905-782-6332.`,
     alternates: { canonical: `/jobs/${v.slug}` },
     openGraph: {
+      url: `/jobs/${v.slug}`,
       images: [{ url: `/images/videos/${v.id}.jpg`, width: 540, height: 960, alt: v.title }],
     },
   }

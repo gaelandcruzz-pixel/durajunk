@@ -109,7 +109,7 @@ export default function BlogPage() {
                   <span className="text-xs font-bold uppercase tracking-widest text-yellow-600 bg-yellow-50 border border-yellow-100 px-3 py-1 rounded-full">
                     {tag}
                   </span>
-                  <span className="text-xs text-gray-400">{date}</span>
+                  <span className="text-xs text-gray-600">{date}</span>
                 </div>
                 <h2 className="font-bold text-lg mb-3 leading-snug">{title}</h2>
                 <p className="text-gray-500 text-sm leading-relaxed flex-1">{excerpt}</p>

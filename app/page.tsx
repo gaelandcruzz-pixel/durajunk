@@ -13,9 +13,9 @@ import {
 } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Junk Removal Brampton & GTA | Same-Day Service',
+  title: { absolute: 'Junk Removal Toronto & GTA | Same-Day | DuraJunk' },
   description:
-    'Same-day junk removal in Brampton, Mississauga, Toronto & the GTA. We remove furniture, appliances, garage junk, estate cleanouts and renovation debris. Call 905-782-6332.',
+    'Same-day junk removal across Toronto & the GTA: furniture, appliances, mattresses and cleanouts. Call or text 905-782-6332 for a free quote.',
 }
 
 const faqSchema = {
@@ -182,7 +182,7 @@ export default function Home() {
 
             <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold leading-[1.02] mb-6 tracking-tight">
               <span className="block text-lg sm:text-xl md:text-2xl font-semibold tracking-normal text-white mb-4">
-                Junk Removal in Brampton &amp; the GTA
+                Junk Removal in Toronto &amp; the GTA
               </span>
               We Haul It.<br />
               <span className="text-yellow-400">Today.</span>
@@ -230,7 +230,7 @@ export default function Home() {
               ))}
             </div>
             <p className="text-gray-400 text-xs mt-5 leading-relaxed max-w-sm">
-              $2M general liability insurance. Upfront pricing, eco-friendly disposal and donation, two-person crew.
+              Licensed and insured. $2M general liability insurance. Upfront pricing, eco-friendly disposal and donation, two-person crew.
             </p>
           </div>
 
@@ -254,7 +254,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { icon: Shield,       label: '$2M Insured' },
+              { icon: Shield,       label: 'Licensed & Insured' },
               { icon: Clock,        label: 'Same-Day Available' },
               { icon: CheckCircle2, label: 'Upfront Pricing' },
               { icon: Leaf,         label: 'Eco-Friendly Disposal' },
@@ -407,7 +407,7 @@ export default function Home() {
           <div className="text-center mb-14">
             <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-3">Real Jobs</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white">One Job, Start to Finish</h2>
-            <p className="text-gray-500 mt-3 max-w-xl mx-auto">
+            <p className="text-gray-400 mt-3 max-w-xl mx-auto">
               Full estate cleanout — furniture removed, carpet torn out in every room, original hardwood revealed.
             </p>
           </div>
@@ -567,7 +567,7 @@ export default function Home() {
               {[
                 { icon: Clock, text: 'Same-day and next-day slots available' },
                 { icon: CheckCircle2, text: 'Upfront pricing — no hidden fees' },
-                { icon: Shield, text: '$2M insured · two-person crew' },
+                { icon: Shield, text: 'Licensed and insured · $2M general liability' },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-3 text-gray-300 text-sm">
                   <Icon className="w-4 h-4 text-yellow-400 shrink-0" />
@@ -705,6 +705,7 @@ export default function Home() {
               alt="DuraJunk logo"
               width={LOGO_WIDTH}
               height={LOGO_HEIGHT}
+              fetchPriority="low"
               className="h-14 w-auto object-contain"
             />
           </div>
@@ -712,7 +713,7 @@ export default function Home() {
             <p className="text-xs font-bold uppercase tracking-widest text-yellow-600 mb-2">Part of the Dura Group Family</p>
             <h3 className="text-xl font-bold mb-2">Also need Wildlife Removal or Pest Control?</h3>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xl">
-              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a GTA crew with $2M liability insurance and upfront pricing.
+              DuraJunk is a sister company of DuraPest Wildlife Removal &amp; Pest Control — a licensed and insured GTA crew with $2M liability insurance and upfront pricing.
             </p>
           </div>
           <a

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'Appliance Removal in Brampton & GTA',
@@ -60,7 +62,14 @@ export default function Page() {
         <p>Basement appliances and second-floor laundry rooms are our most common challenges. The key is having a clear path — move anything in the hallway or stairwell before we arrive. We bring dollies and equipment to handle heavy items safely without damaging your walls or floors.</p>
 
         <h2>Same-Day Appliance Removal in Brampton</h2>
-        <p>We offer same-day and next-day appliance removal across Brampton, Mississauga, Toronto, and the GTA. Text us a photo of what needs to go and we&apos;ll give you a price and confirm a pickup time — usually within minutes.</p>
+        <p>We offer same-day and next-day <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> in <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> and <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, and we also cover Mississauga and the rest of the GTA. Text us a photo of what needs to go and we&apos;ll give you a price and confirm a pickup time — usually within minutes.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/appliance-removal', label: 'Appliance removal in Brampton and the GTA' },
+            { href: '/service-areas/brampton', label: 'Junk removal in Brampton' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
