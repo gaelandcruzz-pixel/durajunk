@@ -4,7 +4,7 @@ import { SmsLink } from '../components/PhoneLink'
 export const metadata: Metadata = {
   title: 'About Us | Local Brampton Junk Removal Team',
   description:
-    'DuraJunk is a local Brampton crew serving the GTA. Upfront pricing, two-person crew, same-day availability. Call 905-782-6332.',
+    'DuraJunk is a local Brampton crew serving the GTA. Free quotes and same-day availability. Call 905-782-6332.',
 }
 
 export default function AboutPage() {
@@ -42,8 +42,8 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold mb-4">Why Choose Us</h2>
             <ul className="space-y-2 text-gray-700">
               <li>✓ Same-day and next-day availability</li>
-              <li>✓ Upfront pricing — no hidden fees</li>
-              <li>✓ Two-person crew for heavy items</li>
+              <li>✓ Free quotes — no surprises</li>
+              <li>✓ We handle the heavy lifting</li>
               <li>✓ Responsible disposal and recycling</li>
               <li>✓ Serving Brampton, Mississauga, and the GTA</li>
             </ul>

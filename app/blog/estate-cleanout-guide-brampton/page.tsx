@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'The Complete Guide to Estate Cleanouts in Brampton',
@@ -22,7 +24,7 @@ export default function Page() {
 
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto prose prose-lg prose-gray">
         <p>An estate cleanout is one of the most emotionally and physically demanding tasks a family can face. Whether you&apos;re dealing with the passing of a loved one, a sudden move into care, or a property sale with a deadline, the pressure is real — and the volume of belongings can feel impossible to manage alone.</p>
-        <p>This guide covers everything you need to know about estate cleanouts in Brampton: what the process looks like, how to sort through belongings, and how a professional junk removal service can take the bulk of the work off your plate.</p>
+        <p>This guide covers everything you need to know about <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate cleanouts</Link> in <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>: what the process looks like, how to sort through belongings, and how a professional junk removal service can take the bulk of the work off your plate.</p>
 
         <h2>What Is an Estate Cleanout?</h2>
         <p>An estate cleanout is the process of sorting through, removing, and disposing of the belongings in a home — typically after a death, a move into a long-term care facility, or a property sale. It involves clearing every room: bedrooms, living areas, kitchen, bathrooms, garage, basement, and any storage spaces.</p>
@@ -48,7 +50,7 @@ export default function Page() {
         <h2>How Long Does an Estate Cleanout Take?</h2>
         <p>It depends on the size of the property and how much sorting has already been done:</p>
         <ul>
-          <li><strong>Small condo or apartment:</strong> 2–4 hours with a two-person crew</li>
+          <li><strong>Small condo or apartment:</strong> 2–4 hours</li>
           <li><strong>Semi-detached or townhouse:</strong> 4–6 hours</li>
           <li><strong>Detached home:</strong> 6–10 hours, sometimes split over two visits</li>
           <li><strong>Large home with garage and basement:</strong> Full day or two separate visits</li>
@@ -83,6 +85,12 @@ export default function Page() {
         <p>Sort through the property before we arrive to separate items of value. If something of potential value is discovered during the cleanout, we&apos;ll flag it before removing it.</p>
         <h3>Can you handle the whole property in one visit?</h3>
         <p>For most homes we can clear everything in one or two visits. Very large properties may require a second trip. We&apos;ll give you a realistic assessment when we quote the job.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/estate-hoarder-cleanouts', label: 'Estate and hoarder cleanouts in Brampton' },
+            { href: '/service-areas/brampton', label: 'Junk removal in Brampton' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">

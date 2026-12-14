@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'Mattress Disposal in Brampton',
@@ -46,6 +48,7 @@ export default function Page() {
         <h2>The Fastest Option: Same-Day Pickup</h2>
         <p>The easiest way to get rid of a mattress in Brampton is to book a junk removal pickup. We carry it out, load it, and take it to the appropriate facility. You don&apos;t need a truck, a helper, or a trip to the dump.</p>
         <p>We remove single mattresses as well as full bedroom sets — if you&apos;re replacing a bed and want the frame, box spring, and mattress all removed at once, that&apos;s a common job for us.</p>
+        <p>Book <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> in <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> or <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and we carry it out the same day.</p>
 
         <h2>How Much Does Mattress Removal Cost in Brampton?</h2>
         <p>A single mattress, a mattress with a box spring, and a full bedroom set are different amounts of truck space, and a basement carry is different from a main-floor pickup. Call or text for a quote. The final price is confirmed on-site.</p>
@@ -58,7 +61,14 @@ export default function Page() {
           <li>Flex the mattress slightly around corners (this works for foam, not innerspring)</li>
           <li>Clear the path before the crew arrives — any furniture in the hallway slows the job</li>
         </ul>
-        <p>Our two-person crew handles this every week. If it fits through the door when you moved in, we can get it out.</p>
+        <p>We handle this every week. If it fits through the door when you moved in, we can get it out.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/mattress-removal', label: 'Mattress removal in Brampton and Toronto' },
+            { href: '/service-areas/brampton', label: 'Junk removal in Brampton' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">

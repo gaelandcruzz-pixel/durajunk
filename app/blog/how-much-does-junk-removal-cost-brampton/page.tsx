@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import { PhoneLink, SmsLink } from '../../components/PhoneLink'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'How Much Does Junk Removal Cost in Brampton? | 2026 Pricing Guide',
@@ -54,8 +56,9 @@ export default function Page() {
         <p>For most residential jobs, junk removal is faster, easier, and often comparable in total cost once you factor in your time.</p>
 
         <h2>How to Get an Accurate Quote</h2>
-        <p>The fastest way to get a price is to <SmsLink className="font-bold underline">text photos for a quote</SmsLink>. We&apos;ll respond with a clear, upfront price — no surprises on the day of the job.</p>
+        <p>The fastest way to get a price is to <SmsLink className="font-bold underline">text photos for a quote</SmsLink>. We&apos;ll respond with a free quote — no surprises on the day of the job.</p>
         <p>You can also fill out the quote form on this page, or call us directly at <PhoneLink className="font-bold underline">{phone}</PhoneLink>.</p>
+        <p>The quote is for our <Link href="/services" className="font-semibold underline">junk removal services</Link>, including <Link href="/service-areas/toronto" className="font-semibold underline">junk removal in Toronto</Link>.</p>
 
         <h2>Frequently Asked Questions</h2>
         <h3>Is there a minimum charge for junk removal in Brampton?</h3>
@@ -64,11 +67,17 @@ export default function Page() {
         <p>Call or text for a quote and tell us about fridges, stoves and washers. The final price is confirmed on-site before we start.</p>
         <h3>What payment methods do you accept?</h3>
         <p>Cash, credit, debit and e-transfer.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services', label: 'Junk removal services' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Get an Upfront Quote Today</h2>
+          <h2 className="text-3xl font-bold mb-4">Get a Free Quote Today</h2>
           <p className="text-gray-400 mb-8">Text us photos or call for a same-day junk removal quote in Brampton and the GTA.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}

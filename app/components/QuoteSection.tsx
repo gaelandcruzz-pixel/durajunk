@@ -4,7 +4,7 @@ import { PhoneLink, SmsLink } from './PhoneLink'
 export default function QuoteSection({
   id = 'quote',
   heading = 'Get a Free Junk Removal Quote',
-  subheading = 'Tell us what needs to go. Add photos if you have them and we will reply with an upfront price.',
+  subheading = 'Tell us what needs to go. Add photos if you have them and we will reply with a free quote.',
 }: {
   id?: string
   heading?: string

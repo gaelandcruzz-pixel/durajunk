@@ -63,7 +63,7 @@ export const JOB_VIDEOS: JobVideo[] = [
     body: [
       'This Brampton sunroom had turned into a storage room: bags of junk, piles of old clothing and loose debris covering the floor.',
       'Our crew bagged everything up, carried it out through the house, and swept the floor so the homeowner was left with an empty room.',
-      'Sunrooms, porches and back rooms tend to collect junk over the years. Text us photos of yours and we will give you an upfront price.',
+      'Sunrooms, porches and back rooms tend to collect junk over the years. Text us photos of yours and we will give you a free quote.',
     ],
     removed: ['Bagged household junk', 'Old clothing', 'Loose debris'],
     uploadDate: '2026-08-24',

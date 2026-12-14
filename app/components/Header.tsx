@@ -38,7 +38,7 @@ export default function Header({ phone }: { phone: string }) {
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {FAMILY.map(({ label, href }, i) => (
               <span key={label} className="flex items-center gap-3">
-                {i > 0 && <span className="text-white/20 text-xs hidden sm:inline">·</span>}
+                {i > 0 && <span className="text-white/50 text-xs hidden sm:inline">·</span>}
                 <a
                   href={href}
                   target={href.startsWith('http') ? '_blank' : undefined}
@@ -60,6 +60,7 @@ export default function Header({ phone }: { phone: string }) {
             alt="DuraJunk"
             width={LOGO_WIDTH}
             height={LOGO_HEIGHT}
+            fetchPriority="low"
             className="h-12 w-auto"
           />
         </a>

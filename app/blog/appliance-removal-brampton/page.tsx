@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'Appliance Removal in Brampton & GTA',
@@ -60,13 +62,20 @@ export default function Page() {
         <p>Basement appliances and second-floor laundry rooms are our most common challenges. The key is having a clear path — move anything in the hallway or stairwell before we arrive. We bring dollies and equipment to handle heavy items safely without damaging your walls or floors.</p>
 
         <h2>Same-Day Appliance Removal in Brampton</h2>
-        <p>We offer same-day and next-day appliance removal across Brampton, Mississauga, Toronto, and the GTA. Text us a photo of what needs to go and we&apos;ll give you a price and confirm a pickup time — usually within minutes.</p>
+        <p>We offer same-day and next-day <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> in <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> and <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, and we also cover Mississauga and the rest of the GTA. Text us a photo of what needs to go and we&apos;ll give you a price and confirm a pickup time — usually within minutes.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/appliance-removal', label: 'Appliance removal in Brampton and the GTA' },
+            { href: '/service-areas/brampton', label: 'Junk removal in Brampton' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Same-Day Appliance Removal in Brampton</h2>
-          <p className="text-gray-400 mb-8">Text photos for an upfront price. We handle the disconnection check, heavy lifting, and disposal.</p>
+          <p className="text-gray-400 mb-8">Text photos for a free quote. We handle the disconnection check, heavy lifting, and disposal.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#f76a00] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

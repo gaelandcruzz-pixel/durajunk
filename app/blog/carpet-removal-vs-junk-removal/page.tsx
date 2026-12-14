@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'Carpet Removal vs. Junk Removal: What\'s the Difference?',
@@ -61,13 +63,19 @@ export default function Page() {
         <p>Carpet removal is not flooring installation. We remove what&apos;s there — we don&apos;t install new flooring, refinish hardwood, or repair subfloor damage. If your floor needs work after the carpet comes up, you&apos;ll need a separate flooring contractor for that step. We&apos;re happy to leave the space clean and ready for the next trade.</p>
 
         <h2>The Short Answer</h2>
-        <p>You don&apos;t need two different companies. Carpet removal and junk removal pair naturally together — and doing both in one visit is faster and more cost-effective than splitting the work. Call or text us photos of what you&apos;re working with and we&apos;ll give you an accurate price for the full job.</p>
+        <p>You don&apos;t need two different companies. Carpet removal and junk removal pair naturally together — and doing both in one visit is faster and more cost-effective than splitting the work. See our <Link href="/services" className="font-semibold underline">junk removal services</Link> in <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, or call or text us photos of what you&apos;re working with and we&apos;ll give you an accurate price for the full job.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services', label: 'Junk removal services' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Carpet Removal &amp; Junk Removal in Brampton</h2>
-          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for an upfront price — same-day availability.</p>
+          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for a free quote — same-day availability.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

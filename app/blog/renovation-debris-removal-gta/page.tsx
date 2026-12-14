@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import CallForPricing from '../../components/CallForPricing'
+import RelatedLinks from '../../components/RelatedLinks'
 
 export const metadata: Metadata = {
   title: 'Renovation Debris Removal in the GTA',
@@ -65,13 +67,20 @@ export default function Page() {
         <p>We&apos;re also equipped to go room by room if needed — so if the debris is spread through a full renovation, just tell us and we&apos;ll work through it.</p>
 
         <h2>Same-Day Service Across the GTA</h2>
-        <p>We offer same-day and next-day renovation debris removal across Brampton, Mississauga, Toronto, Vaughan, Oakville, and the wider GTA. Call or text us photos of what needs to go — we respond fast and show up ready to work.</p>
+        <p>We offer same-day and next-day <Link href="/services/construction-debris-removal" className="font-semibold underline">renovation debris removal</Link> across Brampton, Mississauga, <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, Vaughan, Oakville, and the wider GTA. If a shed, deck, fence, or pergola has to come down as well, that is <Link href="/services/demolition" className="font-semibold underline">demolition</Link>. Call or text us photos of what needs to go — we respond fast and show up ready to work.</p>
+        <RelatedLinks
+          links={[
+            { href: '/services/construction-debris-removal', label: 'Construction debris removal in the GTA' },
+            { href: '/services/demolition', label: 'Demolition in Toronto and the GTA' },
+            { href: '/service-areas/toronto', label: 'Junk removal in Toronto' },
+          ]}
+        />
       </article>
 
       <section className="bg-black text-white px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Post-Renovation Cleanup Across the GTA</h2>
-          <p className="text-gray-400 mb-8">One call, one visit, all the debris gone. Text photos for an upfront quote.</p>
+          <p className="text-gray-400 mb-8">One call, one visit, all the debris gone. Text photos for a free quote.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#f76a00] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

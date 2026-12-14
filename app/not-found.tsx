@@ -29,7 +29,7 @@ export default function NotFound() {
             <Phone className="w-4 h-4" /> Call {phone}
           </a>
         </div>
-        <div className="mt-12 flex flex-wrap justify-center gap-4 text-sm text-gray-500">
+        <div className="mt-12 flex flex-wrap justify-center gap-4 text-sm text-gray-400">
           <a href="/services" className="hover:text-white transition-colors">Services</a>
           <a href="/service-areas/brampton" className="hover:text-white transition-colors">Brampton</a>
           <a href="/service-areas/mississauga" className="hover:text-white transition-colors">Mississauga</a>
