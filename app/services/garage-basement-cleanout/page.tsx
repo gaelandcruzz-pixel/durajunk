@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { EmailLink } from '../../components/PhoneLink'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
-  title: "Garage & Basement Cleanouts Toronto & GTA \\",
+  title: { absolute: 'Garage & Basement Cleanouts Toronto & GTA | DuraJunk' },
   description:
     "Reclaim your garage or basement. DuraJunk clears years of stored junk across Toronto & the GTA and hauls it away. Text photos for a free quote.",
   alternates: { canonical: '/services/garage-basement-cleanout' },
@@ -58,7 +59,7 @@ export default function GarageBasementCleanoutPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">Garages and basements are where things go when there's no better place for them: old furniture, boxes, broken tools, bikes, paint-splattered shelves, and bags of "we'll deal with it later." When later finally comes, DuraJunk clears it out. We handle garage and basement cleanouts across Toronto and the GTA, from a single corner to a fully packed space. Text us photos for a free quote, and we do the lifting, loading and hauling.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email [info@durajunk.ca](mailto:info@durajunk.ca)</strong> · Open 8am–10pm, 7 days a week</p>
+          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email <EmailLink className="font-bold underline underline-offset-2" /></strong> · Open 8am–10pm, 7 days a week</p>
           <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in a Garage or Basement Cleanout</h2>
           <ul className="list-disc pl-5 space-y-2 my-4"><li>Sorting through the space with you to confirm what goes and what stays</li><li>Carrying items out of the garage or up from the basement</li><li>Loading and hauling everything away</li><li>Donating and recycling salvageable items</li><li>Leaving the space clear</li></ul>
@@ -79,7 +80,7 @@ export default function GarageBasementCleanoutPage() {
           <p className="my-4">See a real job: <Link href="/jobs/backyard-cleanout-toronto" className="font-semibold underline">Backyard junk cleanout in Toronto</Link>.</p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Garage and Basement Cleanouts Across Toronto and the GTA</h2>
           <p className="my-4">We clear garages and basements across <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>. Our service area runs from Hamilton to Ajax and north to Barrie. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong>[info@durajunk.ca](mailto:info@durajunk.ca)</strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
+          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong><EmailLink className="font-bold underline underline-offset-2" /></strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
           <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />

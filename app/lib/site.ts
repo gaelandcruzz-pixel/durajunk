@@ -2,6 +2,8 @@ export const SITE_URL = 'https://durajunk.ca'
 
 export const PHONE_DISPLAY = '905-782-6332'
 export const PHONE_TEL = '9057826332'
+/** E.164 form for JSON-LD telephone. Swap this with PHONE_DISPLAY when the number changes. */
+export const PHONE_E164 = '+19057826332'
 export const TEL_HREF = `tel:${PHONE_TEL}`
 
 export const CONTACT_EMAIL = 'info@durajunk.ca'

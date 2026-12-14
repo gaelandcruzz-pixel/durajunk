@@ -6,7 +6,7 @@ import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
 import MetaPixel from "./components/MetaPixel";
 import { EmailLink, PhoneLink, SmsLink } from "./components/PhoneLink";
-import { CONTACT_EMAIL, HOURS_LABEL, PAYMENT_METHODS, PHONE_DISPLAY, SITE_URL } from "./lib/site";
+import { CONTACT_EMAIL, HOURS_LABEL, PAYMENT_METHODS, PHONE_DISPLAY, PHONE_E164, SITE_URL } from "./lib/site";
 import "./globals.css";
 
 const BASE = SITE_URL
@@ -46,7 +46,7 @@ const localBusinessSchema = {
   '@type': 'LocalBusiness',
   '@id': 'https://durajunk.ca/#business',
   name: 'DuraJunk',
-  telephone: '+1-905-782-6332',
+  telephone: PHONE_E164,
   email: CONTACT_EMAIL,
   url: BASE,
   description:

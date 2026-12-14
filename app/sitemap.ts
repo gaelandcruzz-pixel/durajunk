@@ -3,7 +3,7 @@ import { JOB_VIDEOS } from './data/videos'
 
 const BASE = 'https://durajunk.ca'
 
-const UPDATED = '2026-12-08'
+const UPDATED = '2026-12-14'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: MetadataRoute.Sitemap = [
