@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Phone } from 'lucide-react'
 import QuoteSection from './QuoteSection'
 import { EmailLink, PhoneLink, SmsLink } from './PhoneLink'
-import { HOURS_LABEL, PHONE_DISPLAY, SERVICE_AREA, TEL_HREF } from '../lib/site'
+import { HOURS_LABEL, PHONE_DISPLAY, PHONE_E164, SERVICE_AREA, TEL_HREF } from '../lib/site'
 
 export const CITIES: { name: string; href: string }[] = [
   { name: 'Toronto', href: '/service-areas/toronto' },
@@ -109,7 +109,7 @@ const PROVIDER = {
   '@id': 'https://durajunk.ca/#business',
   name: 'DuraJunk',
   url: 'https://durajunk.ca',
-  telephone: '+1-905-782-6332',
+  telephone: PHONE_E164,
   email: 'info@durajunk.ca',
 }
 
@@ -161,16 +161,18 @@ export function PageEnd({
   heading,
   subheading,
   faqs,
+  faqHeading = 'Questions',
 }: {
   heading: string
   subheading: string
   faqs: { q: string; a: string }[]
+  faqHeading?: string
 }) {
   return (
     <>
       <section className="bg-gray-50 px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8">Questions</h2>
+          <h2 className="text-3xl font-bold mb-8">{faqHeading}</h2>
           <FaqList items={faqs} />
           <p className="text-gray-600 text-sm mt-8">
             Call or text for a quote. <PhoneLink className="font-semibold underline">{PHONE_DISPLAY}</PhoneLink>

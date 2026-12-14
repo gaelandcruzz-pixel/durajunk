@@ -1,35 +1,43 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { EmailLink, PhoneLink } from '../../components/PhoneLink'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { PHONE_DISPLAY } from '../../lib/site'
+
+const DESCRIPTION =
+  'Construction and renovation debris removed across Toronto and the GTA: drywall, lumber, tile, concrete and brick. We do the loading. Free quote.'
 
 export const metadata: Metadata = {
-  title: "Construction & Renovation Debris Removal Toronto \\",
-  description:
-    "Drywall, lumber, tile and old cabinets hauled away after your renovation in Toronto & the GTA. We load and remove it. Text photos for a free quote.",
+  title: { absolute: 'Construction Debris Removal Toronto & GTA | DuraJunk' },
+  description: DESCRIPTION,
   alternates: { canonical: '/services/construction-debris-removal' },
 }
 
 const faqs = [
   {
-    "q": "How much does renovation debris removal cost?",
-    "a": "We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Pricing is based on volume and weight. Heavy materials like tile and drywall cost more per volume than lightweight debris. We accept cash, credit, debit and e-transfer. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    q: 'What counts as construction or renovation debris?',
+    a: 'Drywall, plaster, lumber, tile, flooring, cabinets, old fixtures, doors, windows, and bags of mixed renovation waste. We also take concrete, brick, soil and stone.',
   },
   {
-    "q": "Does the City of Toronto pick up renovation debris at the curb?",
-    "a": "No. The City directs residents to take construction and renovation waste to a Drop-Off Depot or use a private company."
+    q: 'Do you take concrete, brick and soil?',
+    a: "Yes. The City of Toronto's Drop-Off Depots don't accept them, so many homeowners are stuck. Send photos so we can plan the load.",
   },
   {
-    "q": "Do you remove drywall and old flooring?",
-    "a": "Yes. We remove drywall, plaster, old flooring, tile, lumber, cabinets and fixtures."
+    q: 'Does the City of Toronto pick up renovation waste at the curb?',
+    a: "No. The City's oversized-item list doesn't cover construction and renovation material. Residents are directed to a Drop-Off Depot or a private company.",
   },
   {
-    "q": "Can you remove debris with asbestos?",
-    "a": "No. If you suspect asbestos, it needs to be tested and removed by a licensed contractor before we can haul debris from that area."
+    q: 'Do you remove asbestos?',
+    a: 'No. If you suspect asbestos, a licensed contractor needs to test and remove it before we haul debris from that area.',
   },
   {
-    "q": "Do you load the debris, or do I have to?",
-    "a": "We load it. We carry and load the debris from wherever it is."
-  }
+    q: 'Do I need to load anything myself?',
+    a: 'No. We carry it out from wherever it is, load it and haul it away.',
+  },
+  {
+    q: 'Can you come the same day?',
+    a: `Often, yes. Same-day service is available anywhere within 100 km of Toronto. Call or text ${PHONE_DISPLAY} early in the day.`,
+  },
 ]
 
 export default function ConstructionDebrisRemovalPage() {
@@ -37,15 +45,15 @@ export default function ConstructionDebrisRemovalPage() {
     <main className="min-h-screen bg-white text-gray-900">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/services/construction-debris-removal#service',
-        name: "Construction and Renovation Debris Removal in Toronto and the GTA",
-        serviceType: "Construction and Renovation Debris Removal in Toronto and the GTA",
+        name: 'Construction and Renovation Debris Removal in Toronto and the GTA',
+        serviceType: 'Construction and Renovation Debris Removal in Toronto and the GTA',
         url: 'https://durajunk.ca/services/construction-debris-removal',
-        description: "Drywall, lumber, tile and old cabinets hauled away after your renovation in Toronto & the GTA. We load and remove it. Text photos for a free quote.",
+        description: DESCRIPTION,
       })} />
       <JsonLd data={breadcrumbSchema([
         { name: 'Home', url: 'https://durajunk.ca/' },
-        { name: "Services", url: 'https://durajunk.ca/services' },
-        { name: "Construction and Renovation Debris Removal in Toronto and the GTA", url: 'https://durajunk.ca/services/construction-debris-removal' },
+        { name: 'Services', url: 'https://durajunk.ca/services' },
+        { name: 'Construction and Renovation Debris Removal in Toronto and the GTA', url: 'https://durajunk.ca/services/construction-debris-removal' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
       <section className="bg-black text-white px-4 sm:px-6 py-20">
@@ -57,33 +65,52 @@ export default function ConstructionDebrisRemovalPage() {
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-          <p className="my-4">The renovation is finished, but the drywall scraps, old lumber, torn-out tile and broken fixtures are still piled in the garage or driveway. DuraJunk removes construction and renovation debris from homes, condos and job sites across Toronto and the GTA. Text us photos for a free quote, and we load and haul it all away.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email [info@durajunk.ca](mailto:info@durajunk.ca)</strong> · Open 8am–10pm, 7 days a week</p>
-          <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in Debris Removal</h2>
-          <ul className="list-disc pl-5 space-y-2 my-4"><li>Loading debris from inside the house, basement, garage, driveway or yard</li><li>Carrying bagged and loose material out to the truck</li><li>Hauling everything away to the appropriate facility</li><li>Carpet and underpad removal if needed (additional service)</li></ul>
-          <p className="my-4">You don't have to rent a bin, load it yourself, or make trips to a drop-off depot.</p>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Renovation and Construction Debris We Remove</h2>
-          <ul className="list-disc pl-5 space-y-2 my-4"><li>Drywall and plaster scraps</li><li>Old lumber, trim and baseboards</li><li>Ceramic and porcelain tile</li><li>Old flooring, including hardwood, laminate and vinyl plank</li><li>Carpet and underpad</li><li>Old cabinetry and countertops</li><li>Broken fixtures such as sinks, toilets and bathtubs</li><li>Old doors and windows, frames included</li><li>Insulation (non-asbestos)</li><li>Bags and boxes of mixed renovation waste</li><li>Concrete, brick, soil and stone</li></ul>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Materials We Can't Take</h2>
-          <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Asbestos-containing materials:</strong> Homes built before 1990 may have asbestos in floor tiles, ceiling tiles, insulation or pipe wrap. If you suspect asbestos, it needs to be tested and removed by a licensed contractor.</li><li><strong>Lead paint:</strong> If lead paint was disturbed during the renovation, it needs proper containment and disposal.</li><li><strong>Hazardous waste:</strong> Paint, solvents, chemicals and similar materials. Toronto residents can drop these off at a City Drop-Off Depot.</li></ul>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How Debris Removal Works</h2>
-          <ol className="list-decimal pl-5 space-y-2 my-4"><li><strong>Send photos.</strong> Text photos of the debris to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>, or use our <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us roughly how much there is and where it's located.</li><li><strong>Get a quote.</strong> We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</li><li><strong>Pick a time.</strong> We offer same-day and next-day pickup.</li><li><strong>We load and haul it away.</strong> We load the debris and take it away, leaving the space clear.</li></ol>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Renovation Debris Rules in Toronto</h2>
-          <p className="my-4">In Toronto, construction and renovation waste such as drywall, lumber, cabinets, countertops, tile, doors and bathtubs isn't picked up as curbside oversized items. The City directs residents to take these materials to a Drop-Off Depot or use a private company. Fees apply at Drop-Off Depots, and concrete, bricks, soil, stone and asphalt aren't accepted there at all. We take concrete, brick, soil and stone, so we can clear those too. Sources: <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/oversized-metal-items/" className="underline" target="_blank" rel="noopener noreferrer">City of Toronto – Oversized &amp; Metal Items</a> and <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/drop-off-depots/accepted-items/" className="underline" target="_blank" rel="noopener noreferrer">City of Toronto – Items Accepted at Drop-Off Depots</a>.</p>
-          <p className="my-4">Hiring a junk removal crew means you don't need a truck or trailer, and you don't have to load and unload heavy material yourself.</p>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Bin Rental vs. Junk Removal</h2>
-          <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Bin rental</strong> can make sense if you're generating debris over several weeks and need somewhere to throw things as the work goes on. You do all the loading yourself.</li><li><strong>Junk removal</strong> makes sense for a single cleanup at the end of a project. We show up, load everything and haul it away in one visit.</li></ul>
-          <p className="my-4">For many residential renovations, such as a bathroom, kitchen or basement, one junk removal visit at the end is the simplest option. If an old shed, deck, fence or pergola needs to come down first, see our <Link href="/services/demolition" className="font-semibold underline">demolition service</Link>.</p>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Tips for a Faster Cleanup</h2>
-          <p className="my-4">The fastest jobs are ones where debris is already bagged or piled in one spot, such as a garage, driveway or staging area near the exit. If debris is spread across several rooms and floors, the job takes longer. We can still go room by room if needed.</p>
-          <p className="my-4">Contractors and renovators:</p>
-          <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Construction Debris Removal Across Toronto and the GTA</h2>
-          <p className="my-4">We remove renovation debris across <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>. Our service area runs from Hamilton to Ajax and north to Barrie. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong>[info@durajunk.ca](mailto:info@durajunk.ca)</strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
-          <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
+        <p className="my-4">The reno is done, but the drywall offcuts, torn-out tile and old cabinets are still in the garage. DuraJunk removes construction and renovation debris from homes, condos and job sites across Toronto and the GTA. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote. We carry it out, load it and haul it away, and we can often do it the same day.</p>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What counts as construction and renovation debris</h2>
+        <p className="my-4">Anything left behind when a space is gutted, renovated or finished:</p>
+        <ul className="list-disc pl-5 space-y-2 my-4">
+          <li>Drywall, plaster and lath</li>
+          <li>Lumber, framing offcuts, trim and baseboards</li>
+          <li>Ceramic and porcelain tile</li>
+          <li>Old flooring: hardwood, laminate, vinyl plank, carpet and underpad</li>
+          <li>Kitchen and bathroom cabinets, vanities and countertops</li>
+          <li>Old toilets, sinks and bathtubs</li>
+          <li>Doors, windows and frames</li>
+          <li>Insulation (non-asbestos)</li>
+          <li>Mixed bags and boxes of renovation waste</li>
+        </ul>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Concrete, brick, soil and stone</h2>
+        <p className="my-4">Heavy material is where most people get stuck. We take concrete, brick, soil and stone along with the rest of the load, so you don&apos;t have to split the job between a bin, a truck and a depot. Tell us roughly how much there is when you send photos so we can plan the truck.</p>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">We load it, you don&apos;t rent a bin</h2>
+        <p className="my-4">A bin works if you want to fill it yourself over several weeks. If you&apos;d rather have one visit at the end of the project, that&apos;s what we do. We go room by room, carry everything out from basements, upper floors and condo units, and leave the space clear. If a shed, deck or fence has to come down first, see our <Link href="/services/demolition" className="font-semibold underline">demolition service</Link>.</p>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What the City of Toronto won&apos;t pick up</h2>
+        <p className="my-4">In Toronto, construction and renovation waste such as drywall, lumber, cabinets, tile, doors and bathtubs isn&apos;t collected as a curbside oversized item. The City points residents to a Drop-Off Depot or a private company, and the depots don&apos;t accept concrete, brick, soil, stone or asphalt. We take those, and we come to you. Sources: City of Toronto, <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/oversized-metal-items/" className="underline" target="_blank" rel="noopener noreferrer">Oversized and Metal Items</a> and <a href="https://www.toronto.ca/services-payments/recycling-organics-garbage/drop-off-depots/accepted-items/" className="underline" target="_blank" rel="noopener noreferrer">Items Accepted at Drop-Off Depots</a>.</p>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Jobs we clear</h2>
+        <ul className="list-disc pl-5 space-y-2 my-4">
+          <li>Kitchen, bathroom and basement renovations</li>
+          <li>Post-demolition cleanup</li>
+          <li>Contractors who need a haul-away at the end of a project</li>
+          <li>Landlords and property managers turning over a unit</li>
+          <li>Condo renovations (we can provide a certificate of insurance, and we are $2M insured)</li>
+          <li>Pre-sale cleanups and flips</li>
+        </ul>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What we can&apos;t take</h2>
+        <ul className="list-disc pl-5 space-y-2 my-4">
+          <li><strong>Asbestos-containing materials.</strong> Homes built before 1990 can have asbestos in floor tiles, ceiling tiles, insulation or pipe wrap. If you suspect it, have it tested and removed by a licensed abatement contractor first.</li>
+          <li><strong>Lead paint debris</strong> that hasn&apos;t been properly contained.</li>
+          <li><strong>Hazardous waste</strong> such as paint, solvents and chemicals. Toronto residents can take these to a City Drop-Off Depot.</li>
+        </ul>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How it works</h2>
+        <ol className="list-decimal pl-5 space-y-2 my-4">
+          <li><strong>Send photos.</strong> Text <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us what the material is and where it sits.</li>
+          <li><strong>Get a free quote.</strong> We quote before any work starts.</li>
+          <li><strong>Pick a time.</strong> Same-day service is available anywhere within 100 km of Toronto. We take calls and texts from 8am to 10pm, 7 days a week.</li>
+          <li><strong>We load and haul.</strong> We accept cash, credit, debit and e-transfer.</li>
+        </ol>
+        <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Where we haul from</h2>
+        <p className="my-4">We clear renovation debris across <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link>, <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link>, <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link>, <Link href="/service-areas/pickering" className="font-semibold underline">Pickering</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>, and out to Uxbridge and other towns within 100 km of Toronto. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
       </article>
-      <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
+      <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} faqHeading="Questions about construction debris removal" />
     </main>
   )
 }

@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { EmailLink } from '../../components/PhoneLink'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
-  title: "Demolition Toronto & GTA \\",
+  title: { absolute: 'Demolition Toronto & GTA | DuraJunk' },
   description:
     "Shed, deck, fence or pergola coming down? DuraJunk handles demolition and removal across Toronto & the GTA. Call or text for a free quote.",
   alternates: { canonical: '/services/demolition' },
@@ -62,7 +63,7 @@ export default function DemolitionPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">An old shed that's leaning, a deck with soft boards, a fence that's lost a few panels. DuraJunk handles demolition and removal of backyard structures across Toronto and the GTA. We take the structure down on site, carry the pieces out and haul everything away, so you're left with a clear space.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email [info@durajunk.ca](mailto:info@durajunk.ca)</strong> · Open 8am–10pm, 7 days a week</p>
+          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email <EmailLink className="font-bold underline underline-offset-2" /></strong> · Open 8am–10pm, 7 days a week</p>
           <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in Our Demolition Service</h2>
           <ul className="list-disc pl-5 space-y-2 my-4"><li>Taking the structure apart on site, board by board or section by section</li><li>Pulling panels, posts and framing away from houses, fences and garden beds</li><li>Carrying the pieces out to the truck through gates, side passages or the house</li><li>Loading and hauling all of the material away</li><li>Leaving the spot clear</li></ul>
@@ -82,7 +83,7 @@ export default function DemolitionPage() {
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Demolition Across Toronto and the GTA</h2>
           <p className="my-4">We handle demolition across <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link>, <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link>, <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link>, <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>. Our service area runs from Hamilton to Ajax and north to Barrie. We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
           <p className="my-4">Leftover renovation debris? See <Link href="/services/construction-debris-removal" className="font-semibold underline">construction and renovation debris removal</Link>. Need an old hot tub gone? See <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link>.</p>
-          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong>[info@durajunk.ca](mailto:info@durajunk.ca)</strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
+          <p className="my-4">Text photos to <strong>(905) 782-6332</strong>, email <strong><EmailLink className="font-bold underline underline-offset-2" /></strong>, or <Link href="/contact" className="font-semibold underline">request a quote online</Link>. Open 8am–10pm, 7 days a week.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
     </main>
