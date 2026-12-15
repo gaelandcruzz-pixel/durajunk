@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: "Junk Removal North York | Condo & Home Cleanouts",
   description:
-    "North York junk removal for Willowdale condos, Don Mills homes and more. Furniture, appliances and cleanouts. Call or text for a free quote.",
+    "North York junk removal for Willowdale condos, Don Mills homes and more. Furniture, appliances and cleanouts. Call or text for a quote.",
   alternates: { canonical: '/service-areas/north-york' },
 }
 
@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     "q": "How much does junk removal cost in North York?",
-    "a": "It's priced by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "It's priced by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   },
   {
     "q": "Do you offer same-day junk removal in North York?",
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function NorthYorkPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/north-york#service',
         name: "Junk Removal in North York",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/north-york',
-        description: "North York junk removal for Willowdale condos, Don Mills homes and more. Furniture, appliances and cleanouts. Call or text for a free quote.",
+        description: "North York junk removal for Willowdale condos, Don Mills homes and more. Furniture, appliances and cleanouts. Call or text for a quote.",
         area: { '@type': 'City', name: "North York" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,16 @@ export default function NorthYorkPage() {
         { name: "Junk Removal in North York", url: 'https://durajunk.ca/service-areas/north-york' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">north york</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in North York</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">north york</p>
+          <h1 className="page-h1">Junk Removal North York</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">North York has some of the GTA's densest condo living along Yonge Street, alongside quiet streets of detached homes in areas like York Mills and Don Mills. DuraJunk serves all of North York, removing furniture, appliances, garage junk, renovation debris and more, with same-day and next-day junk removal available. A customer review on our homepage describes a same-day pickup of an old fridge and washer in North York. Text photos to (905) 782-6332 for free quote.</p>
+          <p className="my-4">North York has some of the GTA's densest condo living along Yonge Street, alongside quiet streets of detached homes in areas like York Mills and Don Mills. DuraJunk serves all of North York, removing furniture, appliances, garage junk, renovation debris and more, with same-day and next-day junk removal available. A customer review on our homepage describes a same-day pickup of an old fridge and washer in North York. Text photos to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">North York neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Willowdale</strong>, the main high-rise condo corridor along Yonge, with towers near Sheppard, North York Centre and Finch</li><li><strong>Newtonbrook</strong>, with condos near Yonge and Finch plus houses further from Yonge</li><li><strong>Bayview Village</strong>, around Bayview and Sheppard, with condos and houses</li><li><strong>Don Mills</strong>, mainly houses and townhouses, with some condos</li><li><strong>York Mills and Bathurst Manor</strong>, mostly detached-home neighbourhoods</li><li><strong>Downsview</strong>, with newer townhomes and some condos</li><li><strong>Flemingdon Park</strong>, largely condo towers near the Eglinton Crosstown</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Condo move-outs and detached-home cleanouts</h3>
@@ -73,7 +72,7 @@ export default function NorthYorkPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in North York</h3>
           <p className="my-4">Our North York work includes condo move-outs and detached-home cleanouts alike. See <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> for single-item pickups. For larger jobs, we offer <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link> and <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, as well as <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. Old carpet, storage units and office furniture are also on our list.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Pricing depends on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">Pricing depends on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">Send photos by text to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use our <Link href="/contact" className="font-semibold underline">quote form</Link>. We're open 8am–10pm every day, weekends included. DuraJunk is $2M insured, and we donate and recycle salvageable items.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">North York is bordered by <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link> and <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> to the north, <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link> to the east and <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link> to the west, and it's part of <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

@@ -38,11 +38,11 @@ export default function HolidayBanner() {
 
   return (
     <div className="bg-yellow-400 text-black">
-      <div className="max-w-7xl mx-auto px-3 py-2 flex flex-wrap items-center gap-2 sm:gap-3">
-        <p className="text-xs sm:text-sm leading-snug font-medium flex-1 min-w-[14rem]">
+      <div className="max-w-7xl mx-auto px-3 py-1.5 flex items-center gap-2">
+        <p className="text-xs leading-snug font-medium flex-1">
           {HOLIDAY_OFFER_COPY}
         </p>
-        <div className="flex items-center gap-2">
+        <div className="hidden sm:flex items-center gap-2">
           <a
             href={`tel:${PHONE_TEL}`}
             className="inline-flex items-center justify-center bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg"
@@ -55,15 +55,15 @@ export default function HolidayBanner() {
           >
             Text
           </a>
-          <button
-            type="button"
-            onClick={dismiss}
-            aria-label="Dismiss holiday offer"
-            className="inline-flex items-center justify-center w-9 h-9 rounded-lg font-bold text-lg leading-none hover:bg-black/10"
-          >
-            ×
-          </button>
         </div>
+        <button
+          type="button"
+          onClick={dismiss}
+          aria-label="Dismiss holiday offer"
+          className="inline-flex items-center justify-center w-8 h-8 rounded-lg font-bold text-lg leading-none hover:bg-black/10 shrink-0"
+        >
+          ×
+        </button>
       </div>
     </div>
   )

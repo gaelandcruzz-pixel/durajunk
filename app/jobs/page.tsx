@@ -19,15 +19,15 @@ export default function JobsPage() {
   const phone = '905-782-6332'
 
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JOB_VIDEOS.map((v) => videoSchema(v, BASE))) }}
       />
 
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Real Jobs</p>
+          <p className="eyebrow">Real Jobs</p>
           <h1 className="text-4xl md:text-6xl font-bold mb-5 tracking-tight">Watch Us Work</h1>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             No stock photos. These are real DuraJunk jobs filmed by our crew in Brampton, Toronto and across the GTA.
@@ -70,7 +70,7 @@ export default function JobsPage() {
             <Phone className="w-5 h-5" />
             Call {phone}
           </a>
-          <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors w-full sm:w-auto">
+          <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#F64028] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#B81500] transition-colors w-full sm:w-auto">
             Text photos for a quote
           </SmsLink>
           <a

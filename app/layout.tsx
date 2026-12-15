@@ -1,13 +1,40 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import localFont from "next/font/local";
 import Script from "next/script";
 import Header from "./components/Header";
 import HolidayBanner from "./components/HolidayBanner";
 import FloatingCTA from "./components/FloatingCTA";
 import ClickTracker from "./components/ClickTracker";
 import MetaPixel from "./components/MetaPixel";
-import { EmailLink, PhoneLink, SmsLink } from "./components/PhoneLink";
-import { CONTACT_EMAIL, HOURS_LABEL, PAYMENT_METHODS, PHONE_DISPLAY, PHONE_E164, SITE_URL } from "./lib/site";
+import Breadcrumbs from "./components/Breadcrumbs";
+import { EmailLink, PhoneLink } from "./components/PhoneLink";
+import {
+  AREAS,
+  CONTACT_EMAIL,
+  FACEBOOK_URL,
+  HOURS_LABEL,
+  INSTAGRAM_URL,
+  PAYMENT_METHODS,
+  PHONE_PARENS,
+  SERVICES,
+  SITE_URL,
+} from "./lib/site";
 import "./globals.css";
+
+const bricolage = localFont({
+  src: "./fonts/bricolage.ttf",
+  variable: "--font-bricolage",
+  display: "swap",
+  weight: "200 800",
+});
+
+const dmSans = localFont({
+  src: "./fonts/dmsans.ttf",
+  variable: "--font-dm",
+  display: "swap",
+  weight: "100 1000",
+});
 
 const BASE = SITE_URL
 
@@ -19,21 +46,19 @@ function publicId(value: string | undefined) {
 export const metadata: Metadata = {
   metadataBase: new URL(BASE),
   title: {
-    default: 'Junk Removal Brampton & GTA | Same-Day Service | DuraJunk',
+    default: 'Junk Removal Toronto & GTA | Same-Day Service | DuraJunk',
     template: '%s | DuraJunk',
   },
   description:
-    'Same-day junk removal in Brampton, Mississauga, Toronto & the GTA. Furniture, appliances, garage cleanouts, estate cleanouts and more. Call 905-782-6332 for a free quote.',
+    'Junk removal Toronto & GTA. Same-day junk removal, cleanouts and demolition within 100 km of Toronto, 8am–10pm, 7 days. Call or text 905-782-6332 for a quote.',
   alternates: {
-    // Relative "./" resolves against each page's path and metadataBase (apex).
     canonical: './',
   },
   openGraph: {
     type: 'website',
     siteName: 'DuraJunk',
-    // Relative "./" resolves against each page path, same as alternates.canonical.
     url: './',
-    images: [{ url: '/images/jobs/IMG_6993.jpeg', width: 1600, height: 1200, alt: 'DuraJunk — Brampton & GTA' }],
+    images: [{ url: '/images/jobs/IMG_6993.jpeg', width: 1600, height: 1200, alt: 'DuraJunk junk removal in Toronto and the GTA' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -41,48 +66,70 @@ export const metadata: Metadata = {
   },
 };
 
+const CITIES = [
+  'Toronto', 'Brampton', 'Mississauga', 'Vaughan', 'Markham', 'Oakville',
+  'Scarborough', 'North York', 'Etobicoke', 'Richmond Hill', 'Aurora',
+  'Newmarket', 'Stouffville', 'Pickering', 'Ajax', 'Whitby', 'Burlington',
+  'Milton', 'Hamilton', 'Barrie', 'Bradford', 'Bolton',
+]
+
+const SERVICE_NAMES = [
+  'Junk removal',
+  'Garage and basement cleanouts',
+  'Estate and hoarder cleanouts',
+  'Furniture removal',
+  'Appliance removal',
+  'Mattress removal',
+  'Hot tub removal',
+  'Construction debris removal',
+  'Yard waste removal',
+  'Demolition',
+  'Dump trailer rental',
+]
+
 const localBusinessSchema = {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
   '@id': 'https://durajunk.ca/#business',
   name: 'DuraJunk',
-  telephone: PHONE_E164,
+  url: `${BASE}/`,
+  telephone: '+1-905-782-6332',
   email: CONTACT_EMAIL,
-  url: BASE,
   description:
-    'Same-day junk removal in Brampton, Mississauga, Toronto and the GTA. We remove furniture, appliances, garage junk, estate cleanouts and more.',
+    'Junk removal, cleanouts and demolition in Toronto and the GTA. Same-day service within 100 km of Toronto, 8am to 10pm, 7 days a week. Call or text for a quote.',
+  logo: `${BASE}/logos/durajunk-red-transparent.png`,
+  image: `${BASE}/logos/durajunk-red-transparent.png`,
   paymentAccepted: PAYMENT_METHODS,
+  areaServed: [
+    ...CITIES.map((name) => ({ '@type': 'City', name })),
+    {
+      '@type': 'GeoCircle',
+      geoMidpoint: {
+        '@type': 'GeoCoordinates',
+        latitude: 43.6532,
+        longitude: -79.3832,
+      },
+      geoRadius: '100000',
+    },
+  ],
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
       opens: '08:00',
       closes: '22:00',
     },
   ],
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Brampton',
-    addressRegion: 'ON',
-    addressCountry: 'CA',
+  openingHours: 'Mo-Su 08:00-22:00',
+  sameAs: [INSTAGRAM_URL, FACEBOOK_URL],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'DuraJunk services',
+    itemListElement: SERVICE_NAMES.map((name) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name },
+    })),
   },
-  areaServed: [
-    'Toronto', 'Scarborough', 'North York', 'Etobicoke', 'Mississauga', 'Brampton', 'Bolton',
-    'Vaughan', 'Richmond Hill', 'Markham', 'Aurora', 'Newmarket', 'Stouffville', 'Pickering',
-    'Ajax', 'Whitby', 'Oakville', 'Burlington', 'Milton', 'Hamilton', 'Barrie', 'Bradford',
-  ].map((name) => ({ '@type': 'City', name })),
-  serviceType: [
-    'Junk Removal',
-    'Furniture Removal',
-    'Appliance Removal',
-    'Garage Cleanout',
-    'Basement Cleanout',
-    'Estate Cleanout',
-    'Renovation Debris Removal',
-    'Demolition',
-    'Carpet Removal',
-    'Dump trailer rental',
-  ],
 }
 
 export default function RootLayout({
@@ -90,13 +137,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const phone = PHONE_DISPLAY;
   const gaId = publicId(process.env.NEXT_PUBLIC_GA_ID);
   const googleAdsId = publicId(process.env.NEXT_PUBLIC_GOOGLE_ADS_ID);
 
   return (
-    <html lang="en">
-      <body className="pb-20 md:pb-0">
+    <html lang="en-CA" className={`${bricolage.variable} ${dmSans.variable}`}>
+      <body>
         <ClickTracker />
         {gaId && (
           <>
@@ -120,104 +166,69 @@ export default function RootLayout({
         />
 
         <HolidayBanner />
-        <Header phone={phone} />
+        <Header />
+        <Breadcrumbs />
 
         {children}
 
         <FloatingCTA />
 
-        <footer className="bg-black text-white px-6 py-10">
-          <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
-            <div>
-              <h3 className="font-bold text-xl mb-3">DuraJunk</h3>
-              <p className="text-gray-300 text-sm">
-                Fast, affordable junk removal for homes, apartments, garages,
-                storage units, estates, and businesses across Brampton and the GTA.
-              </p>
+        <footer className="site-footer">
+          <div className="wrap">
+            <div className="cols">
+              <div>
+                <img src="/logos/durajunk-red-transparent.png" alt="DuraJunk" width={600} height={209} className="h-14 w-auto mb-3" />
+                <p>Junk removal, cleanouts and demolition across Toronto and the GTA. Same-day service within 100 km of Toronto.</p>
+                <p className="mt-3 text-sm">
+                  Part of the Dura family:{' '}
+                  <a href="https://www.durapest.ca" target="_blank" rel="noopener noreferrer">Pest control</a>
+                  {' · '}
+                  <a href="https://www.durawash.ca" target="_blank" rel="noopener noreferrer">Power washing</a>
+                  {' · '}
+                  <a href="https://www.durasnow.ca" target="_blank" rel="noopener noreferrer">Snow removal</a>
+                </p>
+              </div>
+              <div>
+                <h2>Services</h2>
+                <ul>
+                  {SERVICES.map((service) => (
+                    <li key={service.href}><Link href={service.href}>{service.name}</Link></li>
+                  ))}
+                  <li><Link href="/videos">See us in action</Link></li>
+                  <li><Link href="/jobs">Recent jobs</Link></li>
+                  <li><Link href="/blog">Blog</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h2>Service areas</h2>
+                <ul>
+                  {AREAS.map((area) => (
+                    <li key={area.href}><Link href={area.href}>{area.name}</Link></li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h2>Contact</h2>
+                <p>
+                  <PhoneLink className="font-bold text-lg text-[#17120F]">{PHONE_PARENS}</PhoneLink>
+                </p>
+                <p className="mt-2">Call or text for a quote.</p>
+                <p className="mt-2"><EmailLink /></p>
+                <p className="mt-2">{HOURS_LABEL}</p>
+                <p className="mt-2">{PAYMENT_METHODS}.</p>
+                <p className="mt-3">
+                  <a href={INSTAGRAM_URL}>Instagram</a>
+                  {' · '}
+                  <a href={FACEBOOK_URL}>Facebook</a>
+                </p>
+                <Link href="/privacy" className="block mt-3">Privacy</Link>
+                <a href="https://www.youtube.com/@gaelandcruz" target="_blank" rel="noopener noreferrer" className="block mt-2">
+                  Watch our jobs on YouTube
+                </a>
+              </div>
             </div>
-
-            <div>
-              <h3 className="font-bold mb-3">Services</h3>
-              <ul className="space-y-1 text-gray-300 text-sm">
-                <li><a href="/services" className="hover:text-white">All Services</a></li>
-                <li><a href="/services/furniture-removal" className="hover:text-white">Furniture Removal</a></li>
-                <li><a href="/services/appliance-removal" className="hover:text-white">Appliance Removal</a></li>
-                <li><a href="/services/mattress-removal" className="hover:text-white">Mattress Removal</a></li>
-                <li><a href="/services/garage-basement-cleanout" className="hover:text-white">Garage &amp; Basement</a></li>
-                <li><a href="/services/estate-hoarder-cleanouts" className="hover:text-white">Estate &amp; Hoarder Cleanouts</a></li>
-                <li><a href="/services/hot-tub-removal" className="hover:text-white">Hot Tub Removal</a></li>
-                <li><a href="/services/construction-debris-removal" className="hover:text-white">Renovation Debris</a></li>
-                <li><a href="/services/demolition" className="hover:text-white">Demolition</a></li>
-                <li><a href="/services/dump-trailer-rental" className="hover:text-white">Dump Trailer Rental</a></li>
-                <li><a href="/pricing" className="hover:text-white">How quotes work</a></li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-bold mb-3">Service Areas</h3>
-              <ul className="space-y-1 text-gray-300 text-sm">
-                {[
-                  ['Toronto', '/service-areas/toronto'],
-                  ['Scarborough', '/service-areas/scarborough'],
-                  ['North York', '/service-areas/north-york'],
-                  ['Etobicoke', '/service-areas/etobicoke'],
-                  ['Mississauga', '/service-areas/mississauga'],
-                  ['Brampton', '/service-areas/brampton'],
-                  ['Bolton', '/service-areas/bolton'],
-                  ['Vaughan', '/service-areas/vaughan'],
-                  ['Richmond Hill', '/service-areas/richmond-hill'],
-                  ['Markham', '/service-areas/markham'],
-                  ['Aurora', '/service-areas/aurora'],
-                  ['Newmarket', '/service-areas/newmarket'],
-                  ['Stouffville', '/service-areas/stouffville'],
-                  ['Pickering', '/service-areas/pickering'],
-                  ['Ajax', '/service-areas/ajax'],
-                  ['Whitby', '/service-areas/whitby'],
-                  ['Oakville', '/service-areas/oakville'],
-                  ['Burlington', '/service-areas/burlington'],
-                  ['Milton', '/service-areas/milton'],
-                  ['Hamilton', '/service-areas/hamilton'],
-                  ['Barrie', '/service-areas/barrie'],
-                  ['Bradford', '/service-areas/bradford'],
-                ].map(([name, href]) => (
-                  <li key={href}><a href={href} className="hover:text-white">{name}</a></li>
-                ))}
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-bold mb-3">Contact</h3>
-              <PhoneLink className="text-yellow-400 font-bold text-lg">
-                {phone}
-              </PhoneLink>
-              <p className="text-gray-300 text-sm mt-2">
-                <PhoneLink className="underline underline-offset-2">Call</PhoneLink>
-                {' or '}
-                <SmsLink className="underline underline-offset-2">text</SmsLink>
-                {' for a free quote.'}
-              </p>
-              <p className="text-gray-300 text-sm mt-2">
-                <EmailLink className="underline underline-offset-2">info@durajunk.ca</EmailLink>
-              </p>
-              <p className="text-gray-300 text-sm mt-2">{PAYMENT_METHODS}.</p>
-              <p className="text-gray-300 text-sm mt-1">{HOURS_LABEL}</p>
-              <a href="/privacy" className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit">
-                Privacy
-              </a>
-              <a
-                href="https://www.youtube.com/@gaelandcruz"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit"
-              >
-                Watch our jobs on YouTube
-              </a>
-            </div>
+            <p className="legal">© 2026 DuraJunk. Serving Toronto and the GTA, from Hamilton to Ajax and north to Barrie.</p>
           </div>
-
-          <p className="text-center text-gray-400 text-sm mt-10">
-            © 2026 DuraJunk. Serving Toronto and the GTA, from Hamilton to Ajax and north to Barrie.
-          </p>
         </footer>
       </body>
     </html>

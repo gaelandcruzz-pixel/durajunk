@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
-const DESCRIPTION = `Junk removal and estate cleanouts in Stouffville, from Main Street to Ballantrae and Musselman's Lake. Same-day service. Free quote: ${PHONE_DISPLAY}.`
+const DESCRIPTION = `Junk removal and estate cleanouts in Stouffville, from Main Street to Ballantrae and Musselman's Lake. Same-day service. Call or text for a quote: ${PHONE_DISPLAY}.`
 
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Stouffville | Estate Cleanouts | DuraJunk' },
@@ -41,7 +41,7 @@ const faqs = [
 
 export default function StouffvillePage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/stouffville#service',
         name: 'Junk Removal in Stouffville',
@@ -56,16 +56,15 @@ export default function StouffvillePage() {
         { name: 'Junk Removal in Stouffville', url: 'https://durajunk.ca/service-areas/stouffville' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">stouffville</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Stouffville</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">stouffville</p>
+          <h1 className="page-h1">Junk Removal Stouffville</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">Stouffville, in the Town of Whitchurch-Stouffville, sits northeast of Markham, with a small historic downtown on Main Street and rural communities such as Ballantrae and Musselman&apos;s Lake to the north. DuraJunk serves the whole town and the area around it, including Gormley, Bethesda, Vandorf and Goodwood. We remove furniture, appliances, garbage, renovation debris and household clutter, and we handle whole-home estate cleanouts. Same-day service is available. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote.</p>
+        <p className="my-4">Stouffville, in the Town of Whitchurch-Stouffville, sits northeast of Markham, with a small historic downtown on Main Street and rural communities such as Ballantrae and Musselman&apos;s Lake to the north. DuraJunk serves the whole town and the area around it, including Gormley, Bethesda, Vandorf and Goodwood. We remove furniture, appliances, garbage, renovation debris and household clutter, and we handle whole-home estate cleanouts. Same-day service is available. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a quote.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Stouffville communities we serve</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li><strong>Downtown Stouffville:</strong> the walkable core around Main Street, Memorial Park and the Stouffville GO station</li>
@@ -95,7 +94,7 @@ export default function StouffvillePage() {
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Junk removal and garbage removal services</h2>
         <p className="my-4">For single items: <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>. For bigger jobs: garage and basement cleanouts, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link> and estate cleanouts. We also take hot tubs (<Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link>), sheds, decks, fences and pergolas (<Link href="/services/demolition" className="font-semibold underline">demolition</Link>). We remove garbage, junk and household waste from inside homes, garages, basements and yards.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How booking works</h2>
-        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We give a free quote before any work starts. We answer 8am to 10pm, 7 days a week, and accept cash, credit, debit and e-transfer. We&apos;re licensed and $2M insured.</p>
+        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We give a quote before any work starts. We answer 8am to 10pm, 7 days a week, and accept cash, credit, debit and e-transfer. We&apos;re $2M insured.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Nearby service areas</h2>
         <p className="my-4">Stouffville is north of <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link> and east of <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link>, with <Link href="/service-areas/aurora" className="font-semibold underline">Aurora</Link> and <Link href="/service-areas/newmarket" className="font-semibold underline">Newmarket</Link> farther to the northwest. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
       </article>

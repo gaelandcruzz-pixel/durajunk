@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Aurora | Furniture & Cleanouts | DuraJunk" },
   description:
-    "Aurora junk removal for heritage homes, estate properties and family neighbourhoods. Furniture, appliances and cleanouts. Call or text for a free quote.",
+    "Aurora junk removal for heritage homes, estate properties and family neighbourhoods. Furniture, appliances and cleanouts. Call or text for a quote.",
   alternates: { canonical: '/service-areas/aurora' },
 }
 
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function AuroraPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/aurora#service',
         name: "Junk Removal in Aurora",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/aurora',
-        description: "Aurora junk removal for heritage homes, estate properties and family neighbourhoods. Furniture, appliances and cleanouts. Call or text for a free quote.",
+        description: "Aurora junk removal for heritage homes, estate properties and family neighbourhoods. Furniture, appliances and cleanouts. Call or text for a quote.",
         area: { '@type': 'City', name: "Aurora" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,16 @@ export default function AuroraPage() {
         { name: "Junk Removal in Aurora", url: 'https://durajunk.ca/service-areas/aurora' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">aurora</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Aurora</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">aurora</p>
+          <h1 className="page-h1">Junk Removal Aurora</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Aurora is a York Region town along Yonge Street, known for its historic Aurora Village core, established family neighbourhoods and large estate properties. DuraJunk serves Aurora within our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos of your items to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Aurora is a York Region town along Yonge Street, known for its historic Aurora Village core, established family neighbourhoods and large estate properties. DuraJunk serves Aurora within our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos of your items to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Aurora neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Aurora Village</strong>, the historic, walkable downtown around Yonge and Wellington, with heritage homes and condos</li><li><strong>Aurora Heights</strong>, a west-central post-war family area</li><li><strong>Bayview Wellington</strong>, east of downtown, with detached homes, townhomes and condos</li><li><strong>Hills of St. Andrew</strong>, a hilly estate area in the northwest</li><li><strong>Aurora Estates</strong>, a gated community of large properties in south Aurora</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Heritage homes, estate properties and family neighbourhoods</h3>
@@ -73,7 +72,7 @@ export default function AuroraPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Aurora</h3>
           <p className="my-4">Aurora residents can book <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> for single items. For bigger jobs, we offer <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>. Backyards are covered by <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link>, where we take apart old sheds, decks, fences and pergolas.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Pricing depends on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">Pricing depends on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">contact form</Link>. Our phones are answered 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Aurora is between <Link href="/service-areas/newmarket" className="font-semibold underline">Newmarket</Link> to the north and <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> to the south, with <Link href="/service-areas/barrie" className="font-semibold underline">Barrie</Link> further north along Highway 400. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

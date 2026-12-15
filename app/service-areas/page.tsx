@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { PhoneLink, SmsLink } from '../components/PhoneLink'
+import QuoteSection from '../components/QuoteSection'
+import { CallTextButtons } from '../components/seo'
 import { SERVICE_AREA } from '../lib/site'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Junk Removal Service Areas in the GTA | DuraJunk' },
+  title: { absolute: 'Junk Removal across Toronto & the GTA | DuraJunk' },
   description:
     'Same-day junk removal from Hamilton to Ajax and north to Barrie. Call or text 905-782-6332 for a quote.',
   alternates: { canonical: '/service-areas' },
@@ -70,16 +71,18 @@ const GROUPS: { region: string; cities: [string, string][] }[] = [
 
 export default function ServiceAreasPage() {
   return (
-    <main className="min-h-screen bg-white px-6 py-20 text-gray-900">
+    <main className="min-h-screen px-6 py-16 text-[#17120F]">
       <div className="max-w-5xl mx-auto">
-        <p className="text-yellow-600 font-bold mb-4">SERVICE AREAS</p>
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">
-          Junk Removal Service Areas in the GTA
+        <p className="eyebrow">Service areas</p>
+        <h1 className="page-h1">
+          Junk Removal across Toronto &amp; the GTA
         </h1>
-        <p className="text-lg text-gray-600 mb-4">
-          We offer same-day junk removal from Hamilton to Ajax and north to Barrie.
+        <p className="text-lg text-[#5E5650] mb-4 max-w-3xl">
+          Same-day junk removal in Toronto, Mississauga, Brampton, Vaughan, Oakville, Milton, Etobicoke, North York and the rest of the GTA. {SERVICE_AREA}
         </p>
-        <p className="text-gray-700 mb-10">{SERVICE_AREA}</p>
+        <div className="mb-10">
+          <CallTextButtons />
+        </div>
 
         <div className="space-y-10 mb-12">
           {GROUPS.map((group) => (
@@ -100,13 +103,11 @@ export default function ServiceAreasPage() {
           ))}
         </div>
 
-        <div className="bg-gray-100 rounded-xl p-8">
-          <h2 className="text-2xl font-bold mb-4">Call or text for a quote</h2>
-          <p>
-            Need junk removed today? Call <PhoneLink className="font-bold underline">905-782-6332</PhoneLink> or <SmsLink className="font-bold underline">text photos for a quote</SmsLink>.
-          </p>
-        </div>
       </div>
+      <QuoteSection
+        heading="Call or text for a quote"
+        subheading="Text a photo of your junk for an upfront quote. Tell us your name, phone, city and what needs removing."
+      />
     </main>
   )
 }

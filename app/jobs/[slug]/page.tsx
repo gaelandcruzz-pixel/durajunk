@@ -49,7 +49,7 @@ export default async function JobPage({
   const cityHref = `/service-areas/${v.city.toLowerCase().replace(/\s+/g, '-')}`
 
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema(v, BASE)) }}
@@ -90,9 +90,9 @@ export default async function JobPage({
               </ul>
             </div>
 
-            <div className="bg-black text-white rounded-2xl p-7">
+            <div className="final">
               <h2 className="text-xl font-bold mb-2">Got a job like this in {v.city}?</h2>
-              <p className="text-gray-400 text-sm mb-5">Text us photos and get a free quote — same-day service available.</p>
+              <p className="text-gray-400 text-sm mb-5">Text us photos and get a quote — same-day service available.</p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
                   href={`tel:${phone.replace(/-/g, '')}`}
@@ -101,14 +101,14 @@ export default async function JobPage({
                   <Phone className="w-4 h-4" />
                   Call {phone}
                 </a>
-                <SmsLink className="inline-flex items-center justify-center bg-[#f76a00] text-black px-6 py-3.5 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors">
+                <SmsLink className="inline-flex items-center justify-center bg-[#F64028] text-black px-6 py-3.5 rounded-xl font-bold hover:bg-[#B81500] transition-colors">
                   Text photos for a quote
                 </SmsLink>
                 <a
                   href="#quote"
                   className="inline-flex items-center justify-center border border-white/20 px-6 py-3.5 rounded-xl font-bold hover:bg-white/10 transition-colors"
                 >
-                  Get a Free Quote
+                  Call or text for a quote
                 </a>
               </div>
             </div>

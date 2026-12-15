@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: MetadataRoute.Sitemap = [
     { url: BASE,                                      priority: 1,   changeFrequency: 'weekly'  },
     { url: `${BASE}/services`,                        priority: 0.8, changeFrequency: 'monthly' },
-    { url: `${BASE}/pricing`,                         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/furniture-removal`,      priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/appliance-removal`,      priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/mattress-removal`,       priority: 0.8, changeFrequency: 'monthly' },
@@ -19,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/services/estate-hoarder-cleanouts`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/demolition`,             priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/services/dump-trailer-rental`,    priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/videos`,                          priority: 0.7, changeFrequency: 'monthly' },
     { url: `${BASE}/contact`,                         priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/privacy`,                         priority: 0.3, changeFrequency: 'yearly' },
     { url: `${BASE}/about`,                           priority: 0.5, changeFrequency: 'monthly' },

@@ -1,7 +1,9 @@
 'use client'
 
 import { useId, useState } from 'react'
-import { PhoneLink, PriceAnchor, SmsLink } from './PhoneLink'
+import { Camera } from 'lucide-react'
+import { PHONE_PARENS } from '../lib/site'
+import { PhoneLink, SmsLink } from './PhoneLink'
 import { track } from '../lib/analytics'
 
 type Status = 'idle' | 'pending' | 'success' | 'error'
@@ -51,7 +53,7 @@ async function compressImage(file: File): Promise<File> {
   }
 }
 
-export default function QuoteForm() {
+export default function QuoteForm({ variant = 'stack' }: { variant?: 'stack' | 'strip' }) {
   const baseId = useId()
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
@@ -123,110 +125,68 @@ export default function QuoteForm() {
     )
   }
 
+  const strip = variant === 'strip'
+
   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
-      <PriceAnchor className="text-sm text-gray-700 text-center" />
-
-      <div>
-        <label htmlFor={`${baseId}-name`} className="block text-sm font-semibold mb-1">
-          Name
-        </label>
-        <input
-          id={`${baseId}-name`}
-          name="name"
-          autoComplete="name"
-          className="w-full border p-3 rounded-lg"
-          required
-        />
-      </div>
-
-      <div>
-        <label htmlFor={`${baseId}-phone`} className="block text-sm font-semibold mb-1">
-          Phone
-        </label>
-        <input
-          id={`${baseId}-phone`}
-          name="phone"
-          type="tel"
-          inputMode="tel"
-          autoComplete="tel"
-          className="w-full border p-3 rounded-lg"
-          required
-        />
-      </div>
-
-      <div>
-        <label htmlFor={`${baseId}-email`} className="block text-sm font-semibold mb-1">
-          Email <span className="font-normal text-gray-500">(optional)</span>
-        </label>
-        <input
-          id={`${baseId}-email`}
-          name="email"
-          type="email"
-          autoComplete="email"
-          className="w-full border p-3 rounded-lg"
-        />
-      </div>
-
-      <div>
-        <label htmlFor={`${baseId}-city`} className="block text-sm font-semibold mb-1">
-          City
-        </label>
-        <input
-          id={`${baseId}-city`}
-          name="city"
-          autoComplete="address-level2"
-          className="w-full border p-3 rounded-lg"
-          required
-        />
-      </div>
-
-      <div>
-        <label htmlFor={`${baseId}-message`} className="block text-sm font-semibold mb-1">
-          What needs to be removed?
-        </label>
-        <textarea
-          id={`${baseId}-message`}
-          name="message"
-          className="w-full border p-3 rounded-lg"
-          rows={4}
-          required
-        />
-      </div>
-
-      <div>
-        <label htmlFor={`${baseId}-photos`} className="block text-sm font-semibold mb-1">
-          Photos <span className="font-normal text-gray-500">(optional, up to 3)</span>
-        </label>
-        <input
-          id={`${baseId}-photos`}
-          name="photos"
-          type="file"
-          accept="image/*"
-          multiple
-          className="block w-full text-sm text-gray-700 file:mr-3 file:rounded-lg file:border-0 file:bg-gray-100 file:px-3 file:py-2"
-        />
-        <p className="text-xs text-gray-500 mt-1">
-          Photos are emailed with your request. They are not stored on the site.
-        </p>
-      </div>
-
+    <form onSubmit={handleSubmit} className={strip ? 'qform strip' : 'qform'}>
+      <input
+        id={`${baseId}-name`}
+        name="name"
+        autoComplete="name"
+        className="field"
+        placeholder="Your name"
+        aria-label="Your name"
+        required
+      />
+      <input
+        id={`${baseId}-phone`}
+        name="phone"
+        type="tel"
+        inputMode="tel"
+        autoComplete="tel"
+        className="field"
+        placeholder="Phone number"
+        aria-label="Phone number"
+        required
+      />
+      <input
+        id={`${baseId}-city`}
+        name="city"
+        autoComplete="address-level2"
+        className="field"
+        placeholder="City"
+        aria-label="City"
+        required
+      />
+      <textarea
+        id={`${baseId}-message`}
+        name="message"
+        className="field wide"
+        placeholder="What needs removing?"
+        aria-label="What needs removing?"
+        rows={strip ? 2 : 4}
+        required
+      />
+      <label className="file wide">
+        <Camera className="w-5 h-5 text-[#F64028]" aria-hidden="true" />
+        <span>Add photos</span>
+        <input id={`${baseId}-photos`} name="photos" type="file" accept="image/*" multiple />
+      </label>
       {status === 'error' && error && (
-        <p className="text-red-600 text-sm">
+        <p className="form-note wide">
           {error}{' '}
           <PhoneLink className="underline font-semibold">Call</PhoneLink>
           {' or '}
-          <SmsLink className="underline font-semibold">text photos for a quote</SmsLink>.
+          <SmsLink className="underline font-semibold">text a photo</SmsLink>.
         </p>
       )}
-
-      <button
-        type="submit"
-        disabled={status === 'pending'}
-        className="w-full bg-black text-white p-3 rounded-lg font-bold disabled:opacity-60"
-      >
-        {status === 'pending' ? 'Sending...' : 'Submit Quote Request'}
+      <button type="submit" disabled={status === 'pending'} className="btn btn-red wide">
+        {status === 'pending' ? 'Sending...' : 'Get my quote'}
       </button>
+      <p className="form-note wide">
+        Call or text for a quote at {PHONE_PARENS}. Text a photo of your junk for an upfront quote.
+        Photos are emailed with your request and are not stored on the site.
+      </p>
     </form>
   )
 }

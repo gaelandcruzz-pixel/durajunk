@@ -1,8 +1,8 @@
 import Link from 'next/link'
-import { Phone } from 'lucide-react'
+import { MessageSquare, Phone } from 'lucide-react'
 import QuoteSection from './QuoteSection'
-import { EmailLink, PhoneLink, SmsLink } from './PhoneLink'
-import { HOURS_LABEL, PHONE_DISPLAY, PHONE_E164, SERVICE_AREA, TEL_HREF } from '../lib/site'
+import { PhoneLink, SmsLink } from './PhoneLink'
+import { PHONE_E164, PHONE_PARENS, SERVICE_AREA, SMS_HREF, TEL_HREF } from '../lib/site'
 
 export const CITIES: { name: string; href: string }[] = [
   { name: 'Toronto', href: '/service-areas/toronto' },
@@ -31,43 +31,33 @@ export function CityLinks({ skip }: { skip?: string }) {
   )
 }
 
-export function ContactLine({ className = 'text-gray-700' }: { className?: string }) {
+export function CallTextButtons() {
   return (
-    <p className={className}>
-      Call or text <PhoneLink className="font-bold underline underline-offset-2">{PHONE_DISPLAY}</PhoneLink>
-      {' · '}
-      Email <EmailLink className="font-bold underline underline-offset-2" />
-      {' · '}
-      {HOURS_LABEL}
-    </p>
-  )
-}
-
-export function CallTextButtons({ quoteHref = '#quote' }: { quoteHref?: string }) {
-  return (
-    <div className="flex flex-col sm:flex-row gap-3">
-      <a href={TEL_HREF} className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-6 py-4 rounded-xl font-bold hover:bg-yellow-300">
-        <Phone className="w-5 h-5" />
-        Call {PHONE_DISPLAY}
-      </a>
-      <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-6 py-4 rounded-xl font-bold hover:bg-[#ff8c3a]">
-        Text photos for a fast quote
-      </SmsLink>
-      <a href={quoteHref} className="inline-flex items-center justify-center border border-white/30 px-6 py-4 rounded-xl font-bold hover:bg-white/10">
-        Get a Free Quote
-      </a>
+    <div className="flex flex-col gap-3 items-start">
+      <p className="font-semibold">Call or text for a quote</p>
+      <p className="text-[#5E5650]">Text a photo of your junk for an upfront quote</p>
+      <div className="flex flex-wrap gap-3">
+        <a href={TEL_HREF} className="btn btn-red">
+          <Phone className="w-5 h-5" aria-hidden="true" />
+          Call {PHONE_PARENS}
+        </a>
+        <a href={SMS_HREF} className="btn btn-white">
+          <MessageSquare className="w-5 h-5" aria-hidden="true" />
+          Text us a photo
+        </a>
+      </div>
     </div>
   )
 }
 
 export function FaqList({ items }: { items: { q: string; a: string }[] }) {
   return (
-    <div className="space-y-4">
+    <div className="qas">
       {items.map(({ q, a }) => (
-        <div key={q} className="bg-white border border-gray-100 rounded-2xl p-6">
-          <h3 className="font-bold mb-2">{q}</h3>
-          <p className="text-gray-600 text-sm leading-relaxed">{a}</p>
-        </div>
+        <details key={q} open>
+          <summary><h3>{q}</h3></summary>
+          <p>{a}</p>
+        </details>
       ))}
     </div>
   )
@@ -170,14 +160,15 @@ export function PageEnd({
 }) {
   return (
     <>
-      <section className="bg-gray-50 px-4 sm:px-6 py-16">
+      <section className="px-4 sm:px-6 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8">{faqHeading}</h2>
+          <span className="eyebrow">Questions</span>
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-8">{faqHeading}</h2>
           <FaqList items={faqs} />
-          <p className="text-gray-600 text-sm mt-8">
-            Call or text for a quote. <PhoneLink className="font-semibold underline">{PHONE_DISPLAY}</PhoneLink>
+          <p className="text-[#5E5650] text-sm mt-8">
+            Call or text for a quote. <PhoneLink className="font-semibold underline">{PHONE_PARENS}</PhoneLink>
             {' or '}
-            <SmsLink className="font-semibold underline">text photos for a fast quote</SmsLink>.
+            <SmsLink className="font-semibold underline">text a photo of your junk for an upfront quote</SmsLink>.
           </p>
         </div>
       </section>

@@ -11,10 +11,10 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <main className="min-h-screen bg-white px-6 py-20 text-gray-900">
+    <main className="min-h-screen px-6 py-16 text-[#17120F]">
       <div className="max-w-7xl mx-auto">
         <p className="text-yellow-600 font-bold mb-4">OUR SERVICES</p>
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">
+        <h1 className="page-h1">
           Junk Removal Services in Brampton & the GTA
         </h1>
         <p className="text-lg text-gray-600 mb-6 max-w-3xl">
@@ -22,11 +22,11 @@ export default function ServicesPage() {
           condos, apartments, garages, storage units, estates, and businesses.
         </p>
         <p className="text-gray-700 mb-8 max-w-3xl">
-          <Link href="/pricing" className="font-bold underline underline-offset-4">How quotes work</Link>
+          <Link href="/contact" className="font-bold underline underline-offset-4">How quotes work</Link>
           {' · Call or text for a quote.'}
         </p>
-        <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
-          Text photos for a quote
+        <SmsLink className="btn btn-red mb-12">
+          Text a photo of your junk for an upfront quote
         </SmsLink>
 
         <div className="grid md:grid-cols-3 gap-6">
@@ -59,7 +59,7 @@ export default function ServicesPage() {
           ))}
         </div>
       </div>
-      <QuoteSection heading="Get a Free Quote for Any of These Jobs" />
+      <QuoteSection heading="Call or text for a quote for Any of These Jobs" />
     </main>
   );
 }

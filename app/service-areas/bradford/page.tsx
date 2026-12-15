@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Bradford | Furniture & Appliances | DuraJunk" },
   description:
-    "Bradford junk removal for downtown homes, newer subdivisions and Bond Head. Furniture, appliances and cleanouts. Call or text for a free quote.",
+    "Bradford junk removal for downtown homes, newer subdivisions and Bond Head. Furniture, appliances and cleanouts. Call or text for a quote.",
   alternates: { canonical: '/service-areas/bradford' },
 }
 
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function BradfordPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/bradford#service',
         name: "Junk Removal in Bradford, Ontario",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/bradford',
-        description: "Bradford junk removal for downtown homes, newer subdivisions and Bond Head. Furniture, appliances and cleanouts. Call or text for a free quote.",
+        description: "Bradford junk removal for downtown homes, newer subdivisions and Bond Head. Furniture, appliances and cleanouts. Call or text for a quote.",
         area: { '@type': 'City', name: "Bradford" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,16 +49,15 @@ export default function BradfordPage() {
         { name: "Junk Removal in Bradford, Ontario", url: 'https://durajunk.ca/service-areas/bradford' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">bradford</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Bradford, Ontario</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">bradford</p>
+          <h1 className="page-h1">Junk Removal Bradford</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-          <p className="my-4">Bradford, in the Town of Bradford West Gwillimbury, sits on Highway 400 between Newmarket and Barrie, with an older downtown along Holland Street, newer family subdivisions and rural areas such as Bond Head. DuraJunk serves Bradford as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Bradford, in the Town of Bradford West Gwillimbury, sits on Highway 400 between Newmarket and Barrie, with an older downtown along Holland Street, newer family subdivisions and rural areas such as Bond Head. DuraJunk serves Bradford as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Bradford neighbourhoods and communities</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Downtown Bradford</strong>, around Holland Street, with older homes, shops and Bradford GO on the Barrie line</li><li><strong>Henderson</strong>, an established area with larger lots and mature trees</li><li><strong>Summerlyn</strong>, a newer family subdivision in the northwest</li><li><strong>Bond Head</strong>, a historic hamlet west of Highway 400 with country-style and estate homes</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Older homes, new subdivisions and rural properties</h3>
@@ -72,7 +71,7 @@ export default function BradfordPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Bradford</h3>
           <p className="my-4">Bradford residents can book <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> for single items. For projects, we offer <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, plus <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Our prices are based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">Our prices are based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">For a quote, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or complete the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Bradford is north of <Link href="/service-areas/newmarket" className="font-semibold underline">Newmarket</Link> and south of <Link href="/service-areas/barrie" className="font-semibold underline">Barrie</Link> along Highway 400. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

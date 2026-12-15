@@ -1,6 +1,8 @@
 export const SITE_URL = 'https://durajunk.ca'
 
 export const PHONE_DISPLAY = '905-782-6332'
+/** Parentheses form used on calls to action. Same number, plain text. */
+export const PHONE_PARENS = '(905) 782-6332'
 export const PHONE_TEL = '9057826332'
 /** E.164 form for JSON-LD telephone. Swap this with PHONE_DISPLAY when the number changes. */
 export const PHONE_E164 = '+19057826332'
@@ -16,7 +18,8 @@ export const HOURS_LABEL = 'Mon – Sun · 8am – 10pm'
 const SMS_BODY = "Hi DuraJunk, I'd like a junk removal quote. Photos:"
 export const SMS_HREF = `sms:${PHONE_TEL}?&body=${encodeURIComponent(SMS_BODY)}`
 
-export const PRICING_GUIDE_HREF = '/pricing'
+/** Old pricing URL redirects here. No prices are published. */
+export const PRICING_GUIDE_HREF = '/contact'
 
 /** Service area. No distance charge is published. */
 export const SERVICE_AREA =
@@ -47,8 +50,46 @@ export const GOOGLE_REVIEWS_URL = 'https://g.page/r/CXPZMdz-Js5HEBM/review'
 export const LOGO_WIDTH = 600
 export const LOGO_HEIGHT = 209
 
-/**
- * Black text on #f76a00 is about 7:1. White text on #f76a00 is about 3:1
- * and fails WCAG AA, so orange buttons use black text.
- */
-export const ORANGE_BUTTON = 'bg-[#f76a00] text-black hover:bg-[#ff8c3a]'
+/** Primary button. Matches the Bright & Local red, #F64028. */
+export const ORANGE_BUTTON = 'bg-[#F64028] text-white hover:bg-[#B81500]'
+
+export const INSTAGRAM_URL = 'https://instagram.com/durajunk.ca'
+export const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61597131009094'
+
+export const AREAS: { name: string; href: string; highlight?: boolean }[] = [
+  { name: 'Toronto', href: '/service-areas/toronto', highlight: true },
+  { name: 'Brampton', href: '/service-areas/brampton', highlight: true },
+  { name: 'Mississauga', href: '/service-areas/mississauga', highlight: true },
+  { name: 'Vaughan', href: '/service-areas/vaughan', highlight: true },
+  { name: 'Markham', href: '/service-areas/markham', highlight: true },
+  { name: 'Oakville', href: '/service-areas/oakville', highlight: true },
+  { name: 'Scarborough', href: '/service-areas/scarborough' },
+  { name: 'North York', href: '/service-areas/north-york' },
+  { name: 'Etobicoke', href: '/service-areas/etobicoke' },
+  { name: 'Richmond Hill', href: '/service-areas/richmond-hill' },
+  { name: 'Aurora', href: '/service-areas/aurora' },
+  { name: 'Newmarket', href: '/service-areas/newmarket' },
+  { name: 'Stouffville', href: '/service-areas/stouffville' },
+  { name: 'Pickering', href: '/service-areas/pickering' },
+  { name: 'Ajax', href: '/service-areas/ajax' },
+  { name: 'Whitby', href: '/service-areas/whitby' },
+  { name: 'Burlington', href: '/service-areas/burlington' },
+  { name: 'Milton', href: '/service-areas/milton' },
+  { name: 'Hamilton', href: '/service-areas/hamilton' },
+  { name: 'Barrie', href: '/service-areas/barrie' },
+  { name: 'Bradford', href: '/service-areas/bradford' },
+  { name: 'Bolton', href: '/service-areas/bolton' },
+]
+
+export const SERVICES: { name: string; href: string }[] = [
+  { name: 'All services', href: '/services' },
+  { name: 'Furniture removal', href: '/services/furniture-removal' },
+  { name: 'Appliance removal', href: '/services/appliance-removal' },
+  { name: 'Mattress removal', href: '/services/mattress-removal' },
+  { name: 'Garage & basement cleanouts', href: '/services/garage-basement-cleanout' },
+  { name: 'Estate & hoarder cleanouts', href: '/services/estate-hoarder-cleanouts' },
+  { name: 'Hot tub removal', href: '/services/hot-tub-removal' },
+  { name: 'Construction debris', href: '/services/construction-debris-removal' },
+  { name: 'Demolition', href: '/services/demolition' },
+  { name: 'Dump trailer rental', href: '/services/dump-trailer-rental' },
+]

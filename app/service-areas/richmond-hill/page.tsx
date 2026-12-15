@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION =
-  'Richmond Hill junk removal from Bayview Hill to Oak Ridges and Langstaff condos. Furniture, appliances, cleanouts. Same-day service. Free quote.'
+  'Richmond Hill junk removal from Bayview Hill to Oak Ridges and Langstaff condos. Furniture, appliances, cleanouts. Same-day service. Call or text for a quote.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Richmond Hill | Same-Day Pickup | DuraJunk' },
@@ -36,13 +36,13 @@ const faqs = [
   },
   {
     q: 'Can you take away a hot tub, concrete or old appliances from my property?',
-    a: 'Yes. We take hot tubs, appliances, concrete, brick and soil. Send photos for a free quote.',
+    a: 'Yes. We take hot tubs, appliances, concrete, brick and soil. Send photos for a quote.',
   },
 ]
 
 export default function RichmondHillPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/richmond-hill#service',
         name: 'Junk Removal in Richmond Hill',
@@ -57,16 +57,15 @@ export default function RichmondHillPage() {
         { name: 'Junk Removal in Richmond Hill', url: 'https://durajunk.ca/service-areas/richmond-hill' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">richmond hill</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Richmond Hill</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">richmond hill</p>
+          <h1 className="page-h1">Junk Removal Richmond Hill</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">From the large homes of Bayview Hill to the condos along Yonge Street in Langstaff, DuraJunk helps Richmond Hill residents clear out furniture, appliances, mattresses, garages, basements and renovation debris. We do the lifting, loading and hauling. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote. Same-day service is available anywhere within 100 km of Toronto, and Richmond Hill is well inside that area.</p>
+        <p className="my-4">From the large homes of Bayview Hill to the condos along Yonge Street in Langstaff, DuraJunk helps Richmond Hill residents clear out furniture, appliances, mattresses, garages, basements and renovation debris. We do the lifting, loading and hauling. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a quote. Same-day service is available anywhere within 100 km of Toronto, and Richmond Hill is well inside that area.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Richmond Hill neighbourhoods we serve</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li><strong>Oak Ridges:</strong> the northern area around Lake Wilcox and the Oak Ridges Moraine</li>
@@ -98,7 +97,7 @@ export default function RichmondHillPage() {
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Junk removal services in Richmond Hill</h2>
         <p className="my-4"><Link href="/services/furniture-removal" className="font-semibold underline">Furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link>, <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>, <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. We also remove carpet and clear storage units, and we donate and recycle salvageable items.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How booking works</h2>
-        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or fill out the <Link href="/contact" className="font-semibold underline">quote form</Link>. We reply with a free quote and pickup times. We&apos;re available from 8am to 10pm, 7 days a week, and we accept cash, credit, debit and e-transfer.</p>
+        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or fill out the <Link href="/contact" className="font-semibold underline">quote form</Link>. We reply with a quote and pickup times. We&apos;re available from 8am to 10pm, 7 days a week, and we accept cash, credit, debit and e-transfer.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Nearby service areas</h2>
         <p className="my-4">Richmond Hill sits between <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link> to the west and <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link> to the east, with <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link> to the south, <Link href="/service-areas/aurora" className="font-semibold underline">Aurora</Link> to the north and <Link href="/service-areas/stouffville" className="font-semibold underline">Stouffville</Link> to the northeast. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
       </article>

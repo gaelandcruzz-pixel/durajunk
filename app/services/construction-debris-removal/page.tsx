@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION =
-  'Construction and renovation debris removed across Toronto and the GTA: drywall, lumber, tile, concrete and brick. We do the loading. Free quote.'
+  'Construction and renovation debris removed across Toronto and the GTA: drywall, lumber, tile, concrete and brick. We do the loading. Call or text for a quote.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Construction Debris Removal Toronto & GTA | DuraJunk' },
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: 'Do you remove asbestos?',
-    a: 'No. If you suspect asbestos, a licensed contractor needs to test and remove it before we haul debris from that area.',
+    a: 'No. If you suspect asbestos, a qualified abatement contractor needs to test and remove it before we haul debris from that area.',
   },
   {
     q: 'Do I need to load anything myself?',
@@ -42,7 +42,7 @@ const faqs = [
 
 export default function ConstructionDebrisRemovalPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/services/construction-debris-removal#service',
         name: 'Construction and Renovation Debris Removal in Toronto and the GTA',
@@ -56,16 +56,15 @@ export default function ConstructionDebrisRemovalPage() {
         { name: 'Construction and Renovation Debris Removal in Toronto and the GTA', url: 'https://durajunk.ca/services/construction-debris-removal' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Service</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Construction and Renovation Debris Removal in Toronto and the GTA</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">Service</p>
+          <h1 className="page-h1">Construction and Renovation Debris Removal in Toronto and the GTA</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">The reno is done, but the drywall offcuts, torn-out tile and old cabinets are still in the garage. DuraJunk removes construction and renovation debris from homes, condos and job sites across Toronto and the GTA. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote. We carry it out, load it and haul it away, and we can often do it the same day.</p>
+        <p className="my-4">The reno is done, but the drywall offcuts, torn-out tile and old cabinets are still in the garage. DuraJunk removes construction and renovation debris from homes, condos and job sites across Toronto and the GTA. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a quote. We carry it out, load it and haul it away, and we can often do it the same day.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What counts as construction and renovation debris</h2>
         <p className="my-4">Anything left behind when a space is gutted, renovated or finished:</p>
         <ul className="list-disc pl-5 space-y-2 my-4">
@@ -96,14 +95,14 @@ export default function ConstructionDebrisRemovalPage() {
         </ul>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What we can&apos;t take</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
-          <li><strong>Asbestos-containing materials.</strong> Homes built before 1990 can have asbestos in floor tiles, ceiling tiles, insulation or pipe wrap. If you suspect it, have it tested and removed by a licensed abatement contractor first.</li>
+          <li><strong>Asbestos-containing materials.</strong> Homes built before 1990 can have asbestos in floor tiles, ceiling tiles, insulation or pipe wrap. If you suspect it, have it tested and removed by an abatement contractor first.</li>
           <li><strong>Lead paint debris</strong> that hasn&apos;t been properly contained.</li>
           <li><strong>Hazardous waste</strong> such as paint, solvents and chemicals. Toronto residents can take these to a City Drop-Off Depot.</li>
         </ul>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How it works</h2>
         <ol className="list-decimal pl-5 space-y-2 my-4">
           <li><strong>Send photos.</strong> Text <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us what the material is and where it sits.</li>
-          <li><strong>Get a free quote.</strong> We quote before any work starts.</li>
+          <li><strong>Get a quote.</strong> We quote before any work starts.</li>
           <li><strong>Pick a time.</strong> Same-day service is available anywhere within 100 km of Toronto. We take calls and texts from 8am to 10pm, 7 days a week.</li>
           <li><strong>We load and haul.</strong> We accept cash, credit, debit and e-transfer.</li>
         </ol>

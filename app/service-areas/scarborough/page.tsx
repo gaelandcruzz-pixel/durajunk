@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Scarborough | Houses & Condos | DuraJunk" },
   description:
-    "Junk removal across Scarborough, from Agincourt to West Hill. Furniture, appliances, mattresses and cleanouts. Call or text for a free quote.",
+    "Junk removal across Scarborough, from Agincourt to West Hill. Furniture, appliances, mattresses and cleanouts. Call or text for a quote.",
   alternates: { canonical: '/service-areas/scarborough' },
 }
 
@@ -28,19 +28,19 @@ const faqs = [
   },
   {
     "q": "How is junk removal priced in Scarborough?",
-    "a": "By volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "By volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   }
 ]
 
 export default function ScarboroughPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/scarborough#service',
         name: "Junk Removal in Scarborough",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/scarborough',
-        description: "Junk removal across Scarborough, from Agincourt to West Hill. Furniture, appliances, mattresses and cleanouts. Call or text for a free quote.",
+        description: "Junk removal across Scarborough, from Agincourt to West Hill. Furniture, appliances, mattresses and cleanouts. Call or text for a quote.",
         area: { '@type': 'City', name: "Scarborough" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,11 +49,10 @@ export default function ScarboroughPage() {
         { name: "Junk Removal in Scarborough", url: 'https://durajunk.ca/service-areas/scarborough' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">scarborough</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Scarborough</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">scarborough</p>
+          <h1 className="page-h1">Junk Removal Scarborough</h1>
           <CallTextButtons />
         </div>
       </section>
@@ -74,7 +73,7 @@ export default function ScarboroughPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Scarborough</h3>
           <p className="my-4">Scarborough customers can book us for single items or whole-property cleanouts. Our service pages explain <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link>, <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>, <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> in more detail. Yard cleanouts, carpet removal and storage unit cleanouts are also available.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">We charge by volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">We charge by volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">online quote form</Link>. You can call or text us between 8am and 10pm, seven days a week. Same-day service is available in Scarborough, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Scarborough borders <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link> to the north and <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link> to the west. We also serve <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> and <Link href="/service-areas/pickering" className="font-semibold underline">Pickering</Link>, just east across the Rouge Valley. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

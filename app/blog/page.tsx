@@ -39,7 +39,7 @@ const POSTS = [
     date: 'June 2026',
     excerpt:
       'We don\'t just dump everything in a landfill. Here\'s how we sort, donate, recycle, and responsibly dispose of items we remove across the GTA.',
-    tag: 'Eco-Friendly',
+    tag: 'Disposal',
   },
   {
     slug: 'garage-cleanout-tips-brampton',
@@ -87,12 +87,12 @@ export default function BlogPage() {
   const phone = '905-782-6332'
 
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       {/* Hero */}
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">DuraJunk Blog</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">Junk Removal Tips & Guides</h1>
+          <p className="eyebrow">DuraJunk Blog</p>
+          <h1 className="page-h1">Junk Removal Tips & Guides</h1>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Pricing guides, cleanout tips, and local junk removal advice for Brampton, Mississauga, and the GTA.
           </p>
@@ -123,7 +123,7 @@ export default function BlogPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-black text-white px-4 sm:px-6 py-16">
+      <section className="page-band">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Need Junk Removed Today?</h2>
           <p className="text-gray-400 mb-8">Same-day junk removal across Brampton, Mississauga, Toronto & the GTA.</p>

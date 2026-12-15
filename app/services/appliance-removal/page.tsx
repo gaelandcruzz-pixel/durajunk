@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 const DESCRIPTION =
-  'Old fridge, stove, washer or dryer? We carry appliances out of homes and condos across Toronto and the GTA. Same-day service. Free quote.'
+  'Old fridge, stove, washer or dryer? We carry appliances out of homes and condos across Toronto and the GTA. Same-day service. Call or text for a quote.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Appliance Removal Toronto | Fridge & Stove Pickup | DuraJunk' },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How does appliance removal work?',
-    a: 'Send us a photo, we give you a free quote before any work starts, and we carry the appliance out, load it and haul it away. Same-day service is available within 100 km of Toronto.',
+    a: 'Send us a photo, we give you a quote before any work starts, and we carry the appliance out, load it and haul it away. Same-day service is available within 100 km of Toronto.',
   },
   {
     q: 'Can you take an old fridge?',
@@ -23,11 +23,11 @@ const faqs = [
   },
   {
     q: 'Do I need to remove the Freon first?',
-    a: "No. Fridges and freezers go to a licensed appliance recycler that recovers the refrigerant. If you only need refrigerant drained from a system, that's work for a certified technician.",
+    a: "No. Fridges and freezers go to an appliance recycler that recovers the refrigerant. If you only need refrigerant drained from a system, that's work for a certified technician.",
   },
   {
     q: 'Do I have to disconnect the appliance?',
-    a: 'For most, yes: unplug it and disconnect water hoses. A licensed technician should disconnect gas lines first.',
+    a: 'For most, yes: unplug it and disconnect water hoses. A qualified technician should disconnect gas lines first.',
   },
   {
     q: 'Does the City of Toronto pick up appliances?',
@@ -41,7 +41,7 @@ const faqs = [
 
 export default function ApplianceRemovalPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/services/appliance-removal#service',
         name: 'Appliance Removal in Toronto and the GTA',
@@ -55,16 +55,15 @@ export default function ApplianceRemovalPage() {
         { name: 'Appliance Removal in Toronto and the GTA', url: 'https://durajunk.ca/services/appliance-removal' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Service</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Appliance Removal in Toronto and the GTA</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">Service</p>
+          <h1 className="page-h1">Appliance Removal in Toronto and the GTA</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">A dead fridge in the kitchen, a freezer in the basement, a washer that&apos;s been replaced. Appliances are heavy, awkward and hard to dispose of. DuraJunk removes old appliances from homes, condos and businesses across Toronto and the GTA. Text a photo to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote. We handle the lifting, loading and hauling, and same-day service is available anywhere within 100 km of Toronto.</p>
+        <p className="my-4">A dead fridge in the kitchen, a freezer in the basement, a washer that&apos;s been replaced. Appliances are heavy, awkward and hard to dispose of. DuraJunk removes old appliances from homes, condos and businesses across Toronto and the GTA. Text a photo to <PhoneLink className="font-bold underline underline-offset-2" /> for a quote. We handle the lifting, loading and hauling, and same-day service is available anywhere within 100 km of Toronto.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Appliances we remove</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li>Refrigerators and freezers, upright and chest</li>
@@ -80,7 +79,7 @@ export default function ApplianceRemovalPage() {
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Fridge and freezer removal</h2>
         <p className="my-4">Fridges are the appliance people call us about most. They&apos;re heavy, they leak, and they often have to come out through a tight kitchen, a basement staircase or a condo elevator. Tell us the floor, the stairs and whether there&apos;s an elevator booking, and we&apos;ll plan the carry. If you&apos;re replacing a fridge, we can take the old one the day the new one arrives.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Fridges, freezers and refrigerant</h2>
-        <p className="my-4">Fridges, freezers and air conditioners contain refrigerant, often still called Freon. It can&apos;t be vented, so these appliances go to a licensed appliance recycler that recovers it. You don&apos;t need to do anything first. If you only need refrigerant drained from a system, that&apos;s a job for a certified technician. If you want the whole fridge, freezer or A/C unit gone, that&apos;s what we do.</p>
+        <p className="my-4">Fridges, freezers and air conditioners contain refrigerant, often still called Freon. It can&apos;t be vented, so these appliances go to an appliance recycler that recovers it. You don&apos;t need to do anything first. If you only need refrigerant drained from a system, that&apos;s a job for a certified technician. If you want the whole fridge, freezer or A/C unit gone, that&apos;s what we do.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Getting appliances out of basements and condos</h2>
         <p className="my-4">Older Toronto houses often have steep basement stairs, and many condos require a booked service elevator. Clear the path to the door, keep the elevator window handy, and send photos of the route. We carry the appliance out from wherever it is.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Before we arrive</h2>
@@ -88,7 +87,7 @@ export default function ApplianceRemovalPage() {
           <li><strong>Fridge or freezer:</strong> unplug it, empty it and, if you can, defrost it.</li>
           <li><strong>Washer:</strong> disconnect the water hoses and keep a towel handy.</li>
           <li><strong>Electric dryer or stove:</strong> unplug it.</li>
-          <li><strong>Gas dryer or gas stove:</strong> have a licensed technician disconnect the gas line first.</li>
+          <li><strong>Gas dryer or gas stove:</strong> have a qualified technician disconnect the gas line first.</li>
           <li><strong>Dishwasher:</strong> turn off the water supply and disconnect the drain hose.</li>
         </ul>
         <p className="my-4">Not sure how to disconnect something? Tell us when you book.</p>
@@ -101,11 +100,11 @@ export default function ApplianceRemovalPage() {
         </ul>
         <p className="my-4">City pickup works when you can get the appliance to the curb and wait for the date. We&apos;re the better option when it&apos;s in a basement, upstairs or in a condo, or you need it gone on a set day.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Where old appliances go</h2>
-        <p className="my-4">We take appliances to licensed recyclers, where steel, copper and aluminum are recovered and refrigerant is captured. We donate and recycle salvageable items, so a working appliance doesn&apos;t have to be scrapped.</p>
+        <p className="my-4">We take appliances to recyclers, where steel, copper and aluminum are recovered and refrigerant is captured. We donate and recycle salvageable items, so a working appliance doesn&apos;t have to be scrapped.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How it works</h2>
         <ol className="list-decimal pl-5 space-y-2 my-4">
           <li><strong>Send a photo.</strong> Text <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Mention the floor and any stairs.</li>
-          <li><strong>Get a free quote.</strong> We quote before any work starts.</li>
+          <li><strong>Get a quote.</strong> We quote before any work starts.</li>
           <li><strong>Pick a time.</strong> Same-day and next-day pickup are available. We&apos;re open 8am to 10pm, 7 days a week.</li>
           <li><strong>We carry it out.</strong> We accept cash, credit, debit and e-transfer.</li>
         </ol>

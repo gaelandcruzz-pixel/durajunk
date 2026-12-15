@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Ajax | Same-Day Service & Cleanouts | DuraJunk" },
   description:
-    "Ajax junk removal from Pickering Village to Nottingham. Furniture, appliances, garage cleanouts and renovation debris. Call or text for a free quote.",
+    "Ajax junk removal from Pickering Village to Nottingham. Furniture, appliances, garage cleanouts and renovation debris. Call or text for a quote.",
   alternates: { canonical: '/service-areas/ajax' },
 }
 
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function AjaxPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/ajax#service',
         name: "Junk Removal in Ajax, Ontario",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/ajax',
-        description: "Ajax junk removal from Pickering Village to Nottingham. Furniture, appliances, garage cleanouts and renovation debris. Call or text for a free quote.",
+        description: "Ajax junk removal from Pickering Village to Nottingham. Furniture, appliances, garage cleanouts and renovation debris. Call or text for a quote.",
         area: { '@type': 'City', name: "Ajax" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,16 @@ export default function AjaxPage() {
         { name: "Junk Removal in Ajax, Ontario", url: 'https://durajunk.ca/service-areas/ajax' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">ajax</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Ajax, Ontario</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">ajax</p>
+          <h1 className="page-h1">Junk Removal Ajax</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Ajax is the eastern edge of DuraJunk's service area, which runs from Hamilton to Ajax and north to Barrie. The town mixes the historic streets of Pickering Village, the downtown core near the GO station and lakeside neighbourhoods such as Duffins Bay, with newer subdivisions further north. We remove furniture, appliances, mattresses, garage and basement clutter and renovation debris across Ajax, and we offer same-day service. Text photos to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Ajax is the eastern edge of DuraJunk's service area, which runs from Hamilton to Ajax and north to Barrie. The town mixes the historic streets of Pickering Village, the downtown core near the GO station and lakeside neighbourhoods such as Duffins Bay, with newer subdivisions further north. We remove furniture, appliances, mattresses, garage and basement clutter and renovation debris across Ajax, and we offer same-day service. Text photos to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Ajax neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Pickering Village</strong>, the older village area in west Ajax with heritage homes</li><li><strong>Downtown Ajax</strong>, the central area near Ajax GO station</li><li><strong>Duffins Bay</strong>, a waterfront neighbourhood in the southwest</li><li><strong>Applecroft and Southwood</strong>, established residential neighbourhoods</li><li><strong>Nottingham and Carruthers Creek</strong>, newer neighbourhoods in east Ajax</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Heritage homes, established streets and newer builds</h3>
@@ -73,7 +72,7 @@ export default function AjaxPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Ajax</h3>
           <p className="my-4">For Ajax homes we offer <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link> for couches, dressers and dining sets, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> for fridges, stoves, washers and dryers, and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>. Larger projects are covered by <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>. For backyards, we offer <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. Carpet removal and storage unit cleanouts are also available.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">We charge by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">We charge by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">online quote form</Link>. Our hours are 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Ajax borders <Link href="/service-areas/pickering" className="font-semibold underline">Pickering</Link> to the west. We also serve <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link> and <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link> further west, and <Link href="/service-areas/whitby" className="font-semibold underline">Whitby</Link> to the east. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

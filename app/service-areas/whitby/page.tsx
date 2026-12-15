@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Whitby | Furniture & Appliances | DuraJunk" },
   description:
-    "Whitby junk removal from downtown and Port Whitby to Brooklin. Furniture, appliances and cleanouts. Call or text for a free quote.",
+    "Whitby junk removal from downtown and Port Whitby to Brooklin. Furniture, appliances and cleanouts. Call or text for a quote.",
   alternates: { canonical: '/service-areas/whitby' },
 }
 
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function WhitbyPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/whitby#service',
         name: "Junk Removal in Whitby",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/whitby',
-        description: "Whitby junk removal from downtown and Port Whitby to Brooklin. Furniture, appliances and cleanouts. Call or text for a free quote.",
+        description: "Whitby junk removal from downtown and Port Whitby to Brooklin. Furniture, appliances and cleanouts. Call or text for a quote.",
         area: { '@type': 'City', name: "Whitby" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,16 @@ export default function WhitbyPage() {
         { name: "Junk Removal in Whitby", url: 'https://durajunk.ca/service-areas/whitby' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">whitby</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Whitby</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">whitby</p>
+          <h1 className="page-h1">Junk Removal Whitby</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Whitby lies on Lake Ontario just east of Ajax, with a historic downtown, the harbour area of Port Whitby and the growing community of Brooklin in the north. DuraJunk serves Whitby as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Whitby lies on Lake Ontario just east of Ajax, with a historic downtown, the harbour area of Port Whitby and the growing community of Brooklin in the north. DuraJunk serves Whitby as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Whitby neighbourhoods and communities</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Downtown Whitby</strong>, the historic centre with older homes and shops</li><li><strong>Port Whitby</strong>, near the harbour on the lake</li><li><strong>Pringle Creek and Lynde Creek</strong>, established residential areas</li><li><strong>Williamsburg and Taunton North</strong>, newer subdivisions with many family homes</li><li><strong>Brooklin</strong>, a growing community in north Whitby with its own village centre</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Older downtown homes and newer subdivisions</h3>
@@ -73,7 +72,7 @@ export default function WhitbyPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Whitby</h3>
           <p className="my-4">Whitby residents can book <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link> for sofas, dressers and dining sets, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> for fridges, stoves, washers and dryers, and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>. Renovation leftovers are covered by <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>. For backyards, we offer <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link>, where we take apart old sheds, decks, fences and pergolas.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">We price by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">We price by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">Booking is easy: text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Whitby is just east of <Link href="/service-areas/ajax" className="font-semibold underline">Ajax</Link>, with <Link href="/service-areas/pickering" className="font-semibold underline">Pickering</Link> further west. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
