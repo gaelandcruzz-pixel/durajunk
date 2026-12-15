@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { Menu, MessageSquare, Phone, X } from 'lucide-react'
-import { PHONE_PARENS, SMS_HREF, TEL_HREF } from '../lib/site'
+import { PHONE_DISPLAY, PHONE_PARENS, SMS_HREF, TEL_HREF } from '../lib/site'
 
 const LINKS = [
   { label: 'Services', href: '/services' },
@@ -31,7 +31,7 @@ export default function Header() {
             alt="DuraJunk"
             width={600}
             height={209}
-            className="h-11 w-auto"
+            className="logo-img"
           />
         </Link>
         <nav className="desk" aria-label="Primary">
@@ -46,9 +46,9 @@ export default function Header() {
             <MessageSquare className="w-4 h-4" aria-hidden="true" />
             Text us
           </a>
-          <a className="btn btn-red" href={TEL_HREF}>
+          <a className="btn btn-red header-phone" href={TEL_HREF} aria-label={`Call ${PHONE_PARENS}`}>
             <Phone className="w-4 h-4" aria-hidden="true" />
-            {PHONE_PARENS}
+            {PHONE_DISPLAY}
           </a>
           <button
             type="button"

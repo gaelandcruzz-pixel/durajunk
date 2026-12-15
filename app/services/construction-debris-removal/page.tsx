@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION =
@@ -60,7 +60,6 @@ export default function ConstructionDebrisRemovalPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
           <h1 className="page-h1">Construction and Renovation Debris Removal in Toronto and the GTA</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

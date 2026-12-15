@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: 'Demolition Toronto & GTA | DuraJunk' },
@@ -56,15 +56,12 @@ export default function DemolitionPage() {
       <section className="page-hero">
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
-          <h1 className="page-h1">Shed, Deck, Fence, Pergola and Gazebo Demolition in Toronto and the GTA</h1>
-          <ContactLine className="mb-6" />
+          <h1 className="page-h1 tight">Shed, Deck, Fence, Pergola &amp; Gazebo Demolition in Toronto &amp; the GTA</h1>
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">An old shed that's leaning, a deck with soft boards, a fence that's lost a few panels. DuraJunk handles demolition and removal of backyard structures across Toronto and the GTA. We take the structure down on site, carry the pieces out and haul everything away, so you're left with a clear space.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email <EmailLink className="font-bold underline underline-offset-2" /></strong> · Open 8am–10pm, 7 days a week</p>
-          <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Call or text for a quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in Our Demolition Service</h2>
           <ul className="list-disc pl-5 space-y-2 my-4"><li>Taking the structure apart on site, board by board or section by section</li><li>Pulling panels, posts and framing away from houses, fences and garden beds</li><li>Carrying the pieces out to the truck through gates, side passages or the house</li><li>Loading and hauling all of the material away</li><li>Leaving the spot clear</li></ul>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Structures We Demolish and Remove</h2>

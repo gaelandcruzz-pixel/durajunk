@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: 'Garage & Basement Cleanouts Toronto & GTA | DuraJunk' },
@@ -53,14 +53,11 @@ export default function GarageBasementCleanoutPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
           <h1 className="page-h1">Garage and Basement Cleanouts in Toronto and the GTA</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">Garages and basements are where things go when there's no better place for them: old furniture, boxes, broken tools, bikes, paint-splattered shelves, and bags of "we'll deal with it later." When later finally comes, DuraJunk clears it out. We handle garage and basement cleanouts across Toronto and the GTA, from a single corner to a fully packed space. Text us photos for a quote, and we do the lifting, loading and hauling.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email <EmailLink className="font-bold underline underline-offset-2" /></strong> · Open 8am–10pm, 7 days a week</p>
-          <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Call or text for a quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in a Garage or Basement Cleanout</h2>
           <ul className="list-disc pl-5 space-y-2 my-4"><li>Sorting through the space with you to confirm what goes and what stays</li><li>Carrying items out of the garage or up from the basement</li><li>Loading and hauling everything away</li><li>Donating and recycling salvageable items</li><li>Leaving the space clear</li></ul>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What We Remove from Garages and Basements</h2>

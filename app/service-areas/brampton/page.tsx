@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Brampton | Same-Day & Next-Day | DuraJunk" },
@@ -53,7 +53,6 @@ export default function BramptonPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">brampton</p>
           <h1 className="page-h1">Junk Removal Brampton</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

@@ -142,7 +142,7 @@ export default function RootLayout({
 
   return (
     <html lang="en-CA" className={`${bricolage.variable} ${dmSans.variable}`}>
-      <body className="pb-24 md:pb-0">
+      <body>
         <ClickTracker />
         {gaId && (
           <>

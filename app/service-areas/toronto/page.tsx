@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION = `Junk removal across Toronto, from downtown condos to Scarborough and Etobicoke homes. Same-day pickup, a quote. Text photos to ${PHONE_DISPLAY}.`
@@ -64,7 +64,6 @@ export default function TorontoPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">toronto</p>
           <h1 className="page-h1">Junk Removal Toronto</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink, SmsLink } from '../../components/PhoneLink'
 import JobFootageCards from '../../components/JobFootageCards'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { DUMP_TRAILER_FOOTAGE } from '../../data/job-footage'
 
 const PAGE_PATH = '/services/dump-trailer-rental'
@@ -75,7 +75,6 @@ export default function DumpTrailerRentalPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
           <h1 className="page-h1">{PAGE_TITLE}</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

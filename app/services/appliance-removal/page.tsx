@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 const DESCRIPTION =
   'Old fridge, stove, washer or dryer? We carry appliances out of homes and condos across Toronto and the GTA. Same-day service. Call or text for a quote.'
@@ -59,7 +59,6 @@ export default function ApplianceRemovalPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
           <h1 className="page-h1">Appliance Removal in Toronto and the GTA</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

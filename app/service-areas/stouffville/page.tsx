@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION = `Junk removal and estate cleanouts in Stouffville, from Main Street to Ballantrae and Musselman's Lake. Same-day service. Call or text for a quote: ${PHONE_DISPLAY}.`
@@ -60,7 +60,6 @@ export default function StouffvillePage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">stouffville</p>
           <h1 className="page-h1">Junk Removal Stouffville</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

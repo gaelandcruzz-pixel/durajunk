@@ -1,8 +1,8 @@
 import Link from 'next/link'
 import { MessageSquare, Phone } from 'lucide-react'
 import QuoteSection from './QuoteSection'
-import { EmailLink, PhoneLink, SmsLink } from './PhoneLink'
-import { HOURS_LABEL, PHONE_E164, PHONE_PARENS, SERVICE_AREA, SMS_HREF, TEL_HREF } from '../lib/site'
+import { PhoneLink, SmsLink } from './PhoneLink'
+import { PHONE_E164, PHONE_PARENS, SERVICE_AREA, SMS_HREF, TEL_HREF } from '../lib/site'
 
 export const CITIES: { name: string; href: string }[] = [
   { name: 'Toronto', href: '/service-areas/toronto' },
@@ -31,42 +31,21 @@ export function CityLinks({ skip }: { skip?: string }) {
   )
 }
 
-export function ContactLine({ className = 'text-[#5E5650]' }: { className?: string }) {
+export function CallTextButtons() {
   return (
-    <p className={className}>
-      Call or text for a quote:{' '}
-      <PhoneLink className="font-bold underline underline-offset-2">{PHONE_PARENS}</PhoneLink>
-      {' · '}
-      <SmsLink className="font-bold underline underline-offset-2">Text {PHONE_PARENS}</SmsLink>
-      {' · '}
-      Email <EmailLink className="font-bold underline underline-offset-2" />
-      {' · '}
-      {HOURS_LABEL}
-    </p>
-  )
-}
-
-export function CallTextButtons({ quoteHref = '#quote' }: { quoteHref?: string }) {
-  return (
-    <div className="flex flex-col gap-3 max-w-xl">
+    <div className="flex flex-col gap-3 items-start">
       <p className="font-semibold">Call or text for a quote</p>
-      <div className="flex flex-col sm:flex-row gap-3">
+      <p className="text-[#5E5650]">Text a photo of your junk for an upfront quote</p>
+      <div className="flex flex-wrap gap-3">
         <a href={TEL_HREF} className="btn btn-red">
           <Phone className="w-5 h-5" aria-hidden="true" />
           Call {PHONE_PARENS}
         </a>
         <a href={SMS_HREF} className="btn btn-white">
           <MessageSquare className="w-5 h-5" aria-hidden="true" />
-          Text a photo of your junk for an upfront quote
+          Text us a photo
         </a>
       </div>
-      <p className="text-sm text-[#5E5650]">
-        <a href={quoteHref} className="font-semibold underline underline-offset-2">Get a quote</a>
-        {' · '}
-        {PHONE_PARENS}
-        {' · '}
-        {HOURS_LABEL}
-      </p>
     </div>
   )
 }

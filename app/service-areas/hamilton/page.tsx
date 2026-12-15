@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION = `Hamilton junk removal from the lower city and Mountain to Dundas, Ancaster and Stoney Creek. Same-day service, a quote. Text ${PHONE_DISPLAY}.`
@@ -60,7 +60,6 @@ export default function HamiltonPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">hamilton</p>
           <h1 className="page-h1">Junk Removal Hamilton</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>

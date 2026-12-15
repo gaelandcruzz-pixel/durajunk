@@ -75,7 +75,7 @@ export default function Page() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Mattress Pickup in Brampton — Same Day</h2>
           <p className="text-gray-400 mb-8">Text photos or call for a fast quote. We handle the heavy lifting.</p>
-          <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#F64028] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#B81500] transition-colors">
+          <a href={`tel:${phone.replace(/-/g, '')}`} className="btn btn-red">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>
         </div>

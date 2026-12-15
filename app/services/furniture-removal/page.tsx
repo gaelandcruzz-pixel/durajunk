@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink } from '../../components/PhoneLink'
-import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { CallTextButtons, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 
 export const metadata: Metadata = {
   title: { absolute: 'Furniture & Appliance Removal Toronto & GTA | DuraJunk' },
@@ -53,15 +53,12 @@ export default function FurnitureRemovalPage() {
         <div className="max-w-3xl mx-auto">
           <p className="eyebrow">Service</p>
           <h1 className="page-h1">Furniture & Appliance Removal in Toronto & the GTA</h1>
-          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">An old couch in the basement, a sectional that won&apos;t fit through the door, a fridge in the kitchen, a washer that has quit. DuraJunk removes furniture and appliances from homes, condos and apartments across Toronto and the GTA. That includes couches, sofas, mattresses, fridges, freezers, washers, dryers and hot tubs. Text a photo of your junk for an upfront quote, and we handle the lifting, loading and hauling.</p>
           <p className="my-4">Single items are welcome. See <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link>, <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> and <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> for the details on each.</p>
-          <p className="my-4"><strong>Call or text (905) 782-6332</strong> · <strong>Email <EmailLink className="font-bold underline underline-offset-2" /></strong> · Open 8am–10pm, 7 days a week</p>
-          <p className="my-4"><a href="tel:9057826332" className="underline">Call (905) 782-6332</a> · <Link href="/contact" className="font-semibold underline">Call or text for a quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What's Included in Furniture Removal</h2>
           <p className="my-4">You point to what's going, and we do the rest:</p>
           <ul className="list-disc pl-5 space-y-2 my-4"><li>Carrying furniture out from the room it's in, whether that's a main floor, basement, upper floor or condo unit</li><li>Taking apart pieces that won't fit through a doorway, stairwell or elevator where needed</li><li>Loading and hauling everything away</li><li>Donating and recycling salvageable pieces</li></ul>
