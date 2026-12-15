@@ -45,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/service-areas/stouffville`,       priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/service-areas/bradford`,          priority: 0.8, changeFrequency: 'monthly' },
     { url: `${BASE}/service-areas/bolton`,            priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${BASE}/videos`,                          priority: 0.8, changeFrequency: 'weekly'  },
     { url: `${BASE}/jobs`,                            priority: 0.8, changeFrequency: 'weekly'  },
     ...JOB_VIDEOS.map((v) => ({ url: `${BASE}/jobs/${v.slug}`, priority: 0.7, changeFrequency: 'monthly' as const })),
     { url: `${BASE}/blog`,                                                          priority: 0.7, changeFrequency: 'weekly'  },
