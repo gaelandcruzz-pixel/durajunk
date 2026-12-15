@@ -19,11 +19,42 @@ const MORE = [
   { label: 'Contact', href: '/contact' },
 ]
 
+const FAMILY = [
+  { label: 'Pest Control & Wildlife Removal', href: 'https://www.durapest.ca' },
+  { label: 'Powerwashing', href: 'https://www.durawash.ca' },
+  { label: 'Snow Removal', href: 'https://www.durasnow.ca' },
+  { label: 'Junk Removal', href: '/' },
+]
+
 export default function Header() {
   const [open, setOpen] = useState(false)
 
   return (
     <header className="site-header">
+      <div className="family-bar">
+        <div className="wrap family-in">
+          <span className="family-label">Part of the Dura Group Family</span>
+          <nav className="family-links" aria-label="Dura Group family">
+            {FAMILY.map(({ label, href }, i) => {
+              const external = href.startsWith('http')
+              return (
+                <span key={label} className="family-item">
+                  {i > 0 && <span className="family-dot" aria-hidden="true">·</span>}
+                  <a
+                    href={href}
+                    target={external ? '_blank' : undefined}
+                    rel={external ? 'noopener noreferrer' : undefined}
+                    className={label === 'Junk Removal' ? 'is-current' : undefined}
+                    aria-current={label === 'Junk Removal' ? 'page' : undefined}
+                  >
+                    {label}
+                  </a>
+                </span>
+              )
+            })}
+          </nav>
+        </div>
+      </div>
       <div className="wrap in">
         <Link href="/" aria-label="DuraJunk home">
           <img
