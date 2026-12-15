@@ -1,7 +1,7 @@
 'use client'
 
 import { MessageSquare, Phone } from 'lucide-react'
-import { ORANGE_BUTTON, PHONE_DISPLAY, SMS_HREF, TEL_HREF } from '../lib/site'
+import { RED_BUTTON, PHONE_DISPLAY, SMS_HREF, TEL_HREF } from '../lib/site'
 
 export default function FloatingCTA() {
   return (
@@ -16,7 +16,7 @@ export default function FloatingCTA() {
       </a>
       <a
         href={SMS_HREF}
-        className={`flex items-center justify-center gap-2 px-4 py-3.5 rounded-full font-bold shadow-lg shadow-black/30 active:scale-95 transition-all ${ORANGE_BUTTON}`}
+        className={`flex items-center justify-center gap-2 px-4 py-3.5 rounded-full font-bold shadow-lg shadow-black/30 active:scale-95 transition-all ${RED_BUTTON}`}
         aria-label={`Text ${PHONE_DISPLAY}`}
       >
         <MessageSquare className="w-4 h-4" />

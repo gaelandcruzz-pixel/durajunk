@@ -50,7 +50,7 @@ export function CallTextButtons({ quoteHref = '#quote' }: { quoteHref?: string }
         <Phone className="w-5 h-5" />
         Call {PHONE_DISPLAY}
       </a>
-      <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-6 py-4 rounded-xl font-bold hover:bg-[#ff8c3a]">
+      <SmsLink className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-6 py-4 rounded-xl font-bold hover:bg-yellow-300">
         Text photos for a fast quote
       </SmsLink>
       <a href={quoteHref} className="inline-flex items-center justify-center border border-white/30 px-6 py-4 rounded-xl font-bold hover:bg-white/10">

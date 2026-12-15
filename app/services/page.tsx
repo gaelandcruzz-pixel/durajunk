@@ -25,7 +25,7 @@ export default function ServicesPage() {
           <Link href="/pricing" className="font-bold underline underline-offset-4">How quotes work</Link>
           {' · Call or text for a quote.'}
         </p>
-        <SmsLink className="inline-flex mb-12 bg-[#f76a00] text-black px-6 py-3 rounded-xl font-bold hover:bg-[#ff8c3a]">
+        <SmsLink className="inline-flex mb-12 bg-yellow-400 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-300">
           Text photos for a quote
         </SmsLink>
 

@@ -202,7 +202,7 @@ export default function Home() {
                 <Phone className="w-5 h-5" />
                 Call {phone}
               </a>
-              <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-7 py-4 rounded-xl font-bold text-base hover:bg-[#ff8c3a] active:scale-[0.98] transition-all">
+              <SmsLink className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-7 py-4 rounded-xl font-bold text-base hover:bg-yellow-300 active:scale-[0.98] transition-all">
                 <MessageSquare className="w-5 h-5" />
                 Text photos for a quote
               </SmsLink>
@@ -729,7 +729,7 @@ export default function Home() {
 
       {/* ── Final CTA ────────────────────────────────────────── */}
       <section className="relative bg-black text-white overflow-hidden px-4 sm:px-6 py-24">
-        {/* Yellow accent */}
+        {/* Red accent */}
         <div className="absolute -top-32 -right-32 w-96 h-96 bg-yellow-400/5 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-32 -left-32 w-96 h-96 bg-yellow-400/5 rounded-full blur-3xl pointer-events-none" />
 
@@ -753,7 +753,7 @@ export default function Home() {
               <Phone className="w-5 h-5" />
               Call {phone}
             </a>
-            <SmsLink className="inline-flex items-center justify-center gap-3 bg-[#f76a00] text-black px-10 py-5 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] active:scale-[0.98] transition-all w-full md:w-auto">
+            <SmsLink className="inline-flex items-center justify-center gap-3 bg-yellow-400 text-black px-10 py-5 rounded-xl font-bold text-lg hover:bg-yellow-300 active:scale-[0.98] transition-all w-full md:w-auto">
               <MessageSquare className="w-5 h-5" />
               Text photos for a quote
             </SmsLink>

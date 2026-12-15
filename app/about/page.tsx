@@ -67,7 +67,7 @@ export default function AboutPage() {
             >
               Call {phone}
             </a>
-            <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+            <SmsLink className="bg-yellow-400 text-black px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-yellow-300">
               Text photos for a quote
             </SmsLink>
           </div>

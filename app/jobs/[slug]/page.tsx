@@ -101,7 +101,7 @@ export default async function JobPage({
                   <Phone className="w-4 h-4" />
                   Call {phone}
                 </a>
-                <SmsLink className="inline-flex items-center justify-center bg-[#f76a00] text-black px-6 py-3.5 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors">
+                <SmsLink className="inline-flex items-center justify-center bg-yellow-400 text-black px-6 py-3.5 rounded-xl font-bold hover:bg-yellow-300 transition-colors">
                   Text photos for a quote
                 </SmsLink>
                 <a

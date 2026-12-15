@@ -70,7 +70,7 @@ export default function JobsPage() {
             <Phone className="w-5 h-5" />
             Call {phone}
           </a>
-          <SmsLink className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#ff8c3a] transition-colors w-full sm:w-auto">
+          <SmsLink className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold hover:bg-yellow-300 transition-colors w-full sm:w-auto">
             Text photos for a quote
           </SmsLink>
           <a

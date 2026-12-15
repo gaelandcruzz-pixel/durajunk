@@ -28,7 +28,7 @@ export default function CallForPricing({
         </a>
         <a
           href={SMS_HREF}
-          className="inline-flex items-center justify-center gap-2 bg-[#f76a00] text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a]"
+          className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300"
         >
           Text photos for a fast quote
         </a>

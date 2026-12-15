@@ -1,7 +1,7 @@
 import { Phone } from 'lucide-react'
 import QuoteSection from '../components/QuoteSection'
 import { SmsLink } from '../components/PhoneLink'
-import { ORANGE_BUTTON, PHONE_DISPLAY, TEL_HREF } from '../lib/site'
+import { RED_BUTTON, PHONE_DISPLAY, TEL_HREF } from '../lib/site'
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -16,7 +16,7 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
           <div className="flex items-center gap-3">
             <a
               href={TEL_HREF}
-              className={`inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-colors ${ORANGE_BUTTON}`}
+              className={`inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-colors ${RED_BUTTON}`}
             >
               <Phone className="w-4 h-4" /> Call {PHONE_DISPLAY}
             </a>
