@@ -11,15 +11,16 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
-  /* DuraJunk brand orange — true orange matching the logo */
-  --color-yellow-50: #fff8f0;
-  --color-yellow-100: #ffe8cc;
-  --color-yellow-200: #ffc896;
-  --color-yellow-300: #ff8c3a;
-  --color-yellow-400: #f76a00;
-  --color-yellow-500: #dc6000;
-  --color-yellow-600: #b85000;
-  --color-yellow-700: #8f4000;
+  /* DuraJunk brand red. Primary #F64028 matches public/images/logo.png.
+     The yellow scale is this red, so existing yellow-* utilities stay in sync. */
+  --color-yellow-50: #fef4f3;
+  --color-yellow-100: #fedcd7;
+  --color-yellow-200: #ffaea3;
+  --color-yellow-300: #ff7866;
+  --color-yellow-400: #f64028;
+  --color-yellow-500: #e61b00;
+  --color-yellow-600: #b81500;
+  --color-yellow-700: #8f1100;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -39,7 +40,7 @@ body {
   width: 40px;
   height: 40px;
   border: 3px solid rgba(255, 255, 255, 0.15);
-  border-top-color: #f76a00;
+  border-top-color: var(--color-yellow-400);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }

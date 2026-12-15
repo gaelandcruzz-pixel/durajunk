@@ -31,7 +31,7 @@ export default function ContactPage() {
           >
             Call 905-782-6332
           </a>
-          <SmsLink className="bg-[#f76a00] text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+          <SmsLink className="bg-yellow-400 text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-yellow-300">
             Text photos for a quote
           </SmsLink>
           <EmailLink className="border border-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-gray-50">

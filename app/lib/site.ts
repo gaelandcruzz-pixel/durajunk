@@ -48,7 +48,8 @@ export const LOGO_WIDTH = 600
 export const LOGO_HEIGHT = 209
 
 /**
- * Black text on #f76a00 is about 7:1. White text on #f76a00 is about 3:1
- * and fails WCAG AA, so orange buttons use black text.
+ * Black text on #F64028 is about 5.7:1. White text on #F64028 is about 3.7:1
+ * and fails WCAG AA, so brand-red buttons use black text.
+ * yellow-400 / yellow-300 are the brand red scale in app/globals.css.
  */
-export const ORANGE_BUTTON = 'bg-[#f76a00] text-black hover:bg-[#ff8c3a]'
+export const RED_BUTTON = 'bg-yellow-400 text-black hover:bg-yellow-300'
