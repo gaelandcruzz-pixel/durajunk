@@ -5,6 +5,7 @@ import QuoteForm from './components/QuoteForm'
 import { EmailLink, PhoneLink, PriceAnchor, SmsLink } from './components/PhoneLink'
 import { GOOGLE_REVIEWS_URL, HOURS_LABEL, LOGO_HEIGHT, LOGO_WIDTH } from './lib/site'
 import YouTubeShort from './components/YouTubeShort'
+import SeeUsInAction from './components/SeeUsInAction'
 import { JOB_VIDEOS, YOUTUBE_CHANNEL } from './data/videos'
 import {
   Sofa, Refrigerator, Warehouse, Home as HomeIcon, Package,
@@ -267,6 +268,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <SeeUsInAction />
 
       {/* ── Services ─────────────────────────────────────────── */}
       <section id="services" className="px-4 sm:px-6 py-24">

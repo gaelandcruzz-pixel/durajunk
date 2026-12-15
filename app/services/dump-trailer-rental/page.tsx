@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EmailLink, PhoneLink, SmsLink } from '../../components/PhoneLink'
+import JobFootageCards from '../../components/JobFootageCards'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
+import { DUMP_TRAILER_FOOTAGE } from '../../data/job-footage'
 
 const PAGE_PATH = '/services/dump-trailer-rental'
 const PAGE_URL = 'https://durajunk.ca/services/dump-trailer-rental'
@@ -75,6 +77,15 @@ export default function DumpTrailerRentalPage() {
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">{PAGE_TITLE}</h1>
           <ContactLine className="text-gray-300 mb-6" />
           <CallTextButtons />
+        </div>
+      </section>
+      <section className="bg-gray-50 px-4 sm:px-6 py-16">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold mb-3">See the dump trailer in action</h2>
+          <p className="text-gray-600 mb-8 max-w-2xl">
+            A real drop-off and the hydraulic dump, filmed on the job. Call or text for a quote.
+          </p>
+          <JobFootageCards videos={DUMP_TRAILER_FOOTAGE} />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">

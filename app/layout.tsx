@@ -205,6 +205,12 @@ export default function RootLayout({
                 Privacy
               </a>
               <a
+                href="/videos"
+                className="block text-gray-300 text-sm mt-3 hover:text-white underline underline-offset-4 w-fit"
+              >
+                See us in action
+              </a>
+              <a
                 href="https://www.youtube.com/@gaelandcruz"
                 target="_blank"
                 rel="noopener noreferrer"
