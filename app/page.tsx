@@ -4,7 +4,6 @@ import Link from 'next/link'
 import {
   Box, Camera, Check, Home, Layers, Leaf, MapPin, MessageSquare, Phone, Trash2, Truck, Wrench,
 } from 'lucide-react'
-import BeforeAfter from './components/BeforeAfter'
 import QuoteForm from './components/QuoteForm'
 import SeeUsInAction from './components/SeeUsInAction'
 import { JsonLd, faqSchema } from './components/seo'
@@ -91,7 +90,16 @@ export default function HomePage() {
                 <span><span className="tick-ic"><Check className="w-3.5 h-3.5" aria-hidden="true" /></span>{HOLIDAY_OFFER_COPY}</span>
               </div>
             </div>
-            <BeforeAfter />
+            <figure className="hero-art">
+              <Image
+                src="/images/hero/durajunk-hero.jpg"
+                alt="Dump trailer filled with junk beside household items"
+                width={1280}
+                height={720}
+                priority
+                sizes="(min-width: 900px) 560px, 100vw"
+              />
+            </figure>
           </div>
 
           <div className="qstrip" id="quote">

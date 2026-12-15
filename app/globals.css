@@ -367,91 +367,19 @@ summary:focus-visible {
   margin-top: 1px;
 }
 
-.ba {
-  --pos: 50%;
-  position: relative;
-  aspect-ratio: 4 / 5;
+.hero-art {
+  margin: 8px 0 0;
   border-radius: 28px;
   overflow: hidden;
-  background: #ddd;
+  background: #efe8e2;
   box-shadow: 0 30px 60px -30px rgba(23, 18, 15, 0.45);
-  user-select: none;
-  touch-action: pan-y;
 }
 
-.ba img {
-  position: absolute;
-  inset: 0;
+.hero-art img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.ba .aft {
-  clip-path: inset(0 0 0 var(--pos));
-}
-
-.ba .bar {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: var(--pos);
-  width: 3px;
-  margin-left: -1.5px;
-  background: #fff;
-  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
-  pointer-events: none;
-}
-
-.ba .knob {
-  position: absolute;
-  top: 50%;
-  left: var(--pos);
-  width: 48px;
-  height: 48px;
-  margin: -24px 0 0 -24px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-  display: grid;
-  place-items: center;
-  color: var(--red);
-  font-weight: 800;
-  font-size: 16px;
-  letter-spacing: -2px;
-  pointer-events: none;
-}
-
-.ba input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: ew-resize;
-  margin: 0;
-}
-
-.ba .tag {
-  position: absolute;
-  top: 14px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(23, 18, 15, 0.8);
-  color: #fff;
-  font-weight: 700;
-  font-size: 13px;
-  pointer-events: none;
-}
-
-.ba .tag.l { left: 14px; }
-.ba .tag.r { right: 14px; background: var(--red); }
-
-.ba-cap {
-  margin-top: 12px;
-  font-size: 14px;
-  color: var(--mut);
-  text-align: center;
+  height: auto;
+  object-fit: contain;
 }
 
 .qstrip {
@@ -803,7 +731,7 @@ textarea.field {
   .hero h1 { font-size: 66px; margin: 20px 0 18px; }
   .lead { font-size: 19px; }
   .hero-cta { flex-direction: row; }
-  .ba { max-width: 480px; margin-left: auto; width: 100%; }
+  .hero-art { max-width: 560px; margin: 0 0 0 auto; align-self: center; width: 100%; }
   .qstrip {
     margin-top: 44px;
     padding: 30px 34px;
@@ -850,4 +778,6 @@ textarea.field {
   .phrase { margin-bottom: 6px; font-size: 14px; line-height: 1.35; }
   .ticks { gap: 4px; font-size: 14px; line-height: 1.3; }
   .page-hero + article { padding-top: 12px; }
+  .hero-grid { display: flex; flex-direction: column; }
+  .hero-art { order: -1; margin: 4px 0 16px; }
 }
