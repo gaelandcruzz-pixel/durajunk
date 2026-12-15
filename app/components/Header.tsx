@@ -1,113 +1,74 @@
 'use client'
 
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
-import { LOGO_HEIGHT, LOGO_WIDTH } from '../lib/site'
+import Link from 'next/link'
+import { Menu, MessageSquare, Phone, X } from 'lucide-react'
+import { PHONE_PARENS, SMS_HREF, TEL_HREF } from '../lib/site'
 
 const LINKS = [
-  { label: 'Home',         href: '/' },
-  { label: 'Services',     href: '/services' },
-  { label: 'Pricing',      href: '/pricing' },
-  { label: 'Gallery',      href: '/#gallery' },
-  { label: 'Videos',       href: '/jobs' },
-  { label: 'Testimonials', href: '/#testimonials' },
-  { label: 'Blog',         href: '/blog' },
-  { label: 'Areas',        href: '/service-areas' },
-  { label: 'About',        href: '/about' },
-  { label: 'Contact',      href: '/contact' },
+  { label: 'Services', href: '/services' },
+  { label: 'Our work', href: '/jobs' },
+  { label: 'Service areas', href: '/service-areas' },
+  { label: 'FAQ', href: '/#faq' },
 ]
 
-const FAMILY = [
-  { label: 'Pest Control & Wildlife Removal', href: 'https://www.durapest.ca' },
-  { label: 'Powerwashing',                    href: 'https://www.durawash.ca' },
-  { label: 'Snow Removal',                    href: 'https://www.durasnow.ca' },
-  { label: 'Junk Removal',                    href: '/' },
+const MORE = [
+  { label: 'Videos', href: '/videos' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
 ]
 
-export default function Header({ phone }: { phone: string }) {
+export default function Header() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 bg-white border-b">
-      {/* Dura Group family bar */}
-      <div className="bg-zinc-900 text-white">
-        <div className="max-w-7xl mx-auto px-6 py-1.5 flex flex-wrap items-center gap-x-4 gap-y-1">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-yellow-400 shrink-0">
-            Part of the Dura Group Family
-          </span>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            {FAMILY.map(({ label, href }, i) => (
-              <span key={label} className="flex items-center gap-3">
-                {i > 0 && <span className="text-white/50 text-xs hidden sm:inline">·</span>}
-                <a
-                  href={href}
-                  target={href.startsWith('http') ? '_blank' : undefined}
-                  rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className={`text-[11px] transition-colors ${label === 'Junk Removal' ? 'text-[#f76a00] font-bold hover:text-[#ff8c3a]' : 'text-white/70 hover:text-white'}`}
-                >
-                  {label}
-                </a>
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        {/* Logo */}
-        <a href="/" aria-label="DuraJunk home">
+    <header className="site-header">
+      <div className="wrap in">
+        <Link href="/" aria-label="DuraJunk home">
           <img
-            src="/logos/durajunk.png"
+            src="/logos/durajunk-red-transparent.png"
             alt="DuraJunk"
-            width={LOGO_WIDTH}
-            height={LOGO_HEIGHT}
-            fetchPriority="low"
-            className="h-12 w-auto"
+            width={600}
+            height={209}
+            className="h-11 w-auto"
           />
-        </a>
-
-        {/* Desktop nav */}
-        <nav className="hidden lg:flex gap-5 font-medium text-sm">
-          {LINKS.map(({ label, href }) => (
-            <a key={label} href={href} className="hover:text-yellow-600 transition-colors">
-              {label}
-            </a>
+        </Link>
+        <nav className="desk" aria-label="Primary">
+          {LINKS.map((link) => (
+            <Link key={link.href} href={link.href}>
+              {link.label}
+            </Link>
           ))}
         </nav>
-
-        {/* Right: CTA + hamburger */}
-        <div className="flex items-center gap-3">
-          <a
-            href={`tel:${phone.replace(/-/g, '')}`}
-            className="bg-black text-white px-4 py-2 rounded-lg font-bold text-sm"
-          >
-            Call {phone}
+        <div className="acts">
+          <a className="btn btn-white" href={SMS_HREF}>
+            <MessageSquare className="w-4 h-4" aria-hidden="true" />
+            Text us
+          </a>
+          <a className="btn btn-red" href={TEL_HREF}>
+            <Phone className="w-4 h-4" aria-hidden="true" />
+            {PHONE_PARENS}
           </a>
           <button
-            onClick={() => setOpen(!open)}
-            className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
-            aria-label="Toggle menu"
+            type="button"
+            className="menu-btn"
+            aria-expanded={open}
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            onClick={() => setOpen((value) => !value)}
           >
             {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
         </div>
       </div>
-
-      {/* Mobile menu */}
       {open && (
-        <div className="lg:hidden border-t bg-white">
-          <nav className="flex flex-col px-6 py-4 gap-1">
-            {LINKS.map(({ label, href }) => (
-              <a
-                key={label}
-                href={href}
-                onClick={() => setOpen(false)}
-                className="py-3 font-medium text-gray-700 hover:text-yellow-600 border-b border-gray-100 last:border-0 transition-colors"
-              >
-                {label}
-              </a>
-            ))}
-          </nav>
-        </div>
+        <nav className="mobile-nav" aria-label="Mobile">
+          {[...LINKS, ...MORE].map((link) => (
+            <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>
+              {link.label}
+            </Link>
+          ))}
+        </nav>
       )}
     </header>
   )

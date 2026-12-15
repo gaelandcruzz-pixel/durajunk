@@ -4,7 +4,7 @@ import { EmailLink, PhoneLink } from '../../components/PhoneLink'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
-const DESCRIPTION = `Junk removal across Toronto, from downtown condos to Scarborough and Etobicoke homes. Same-day pickup, free quote. Text photos to ${PHONE_DISPLAY}.`
+const DESCRIPTION = `Junk removal across Toronto, from downtown condos to Scarborough and Etobicoke homes. Same-day pickup, a quote. Text photos to ${PHONE_DISPLAY}.`
 
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Toronto | Same-Day Pickup | DuraJunk' },
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: 'How do I get a quote?',
-    a: `Text photos to ${PHONE_DISPLAY} or use the quote form. We give a free quote before any work starts. We accept cash, credit, debit and e-transfer.`,
+    a: `Text photos to ${PHONE_DISPLAY} or use the quote form. We give a quote before any work starts. We accept cash, credit, debit and e-transfer.`,
   },
   {
     q: "What can't you take?",
@@ -45,10 +45,10 @@ const faqs = [
 
 export default function TorontoPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/toronto#service',
-        name: 'Junk Removal in Toronto for Condos, Houses and Cleanouts',
+        name: 'Junk Removal Toronto',
         serviceType: 'Junk Removal',
         url: 'https://durajunk.ca/service-areas/toronto',
         description: DESCRIPTION,
@@ -57,19 +57,19 @@ export default function TorontoPage() {
       <JsonLd data={breadcrumbSchema([
         { name: 'Home', url: 'https://durajunk.ca/' },
         { name: 'Service Areas', url: 'https://durajunk.ca/service-areas' },
-        { name: 'Junk Removal in Toronto for Condos, Houses and Cleanouts', url: 'https://durajunk.ca/service-areas/toronto' },
+        { name: 'Junk Removal Toronto', url: 'https://durajunk.ca/service-areas/toronto' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">toronto</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Toronto for Condos, Houses and Cleanouts</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">toronto</p>
+          <h1 className="page-h1">Junk Removal Toronto</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">Need a couch carried out of a CityPlace condo, a fridge hauled up a basement staircase in East York, or a whole house cleared before it hits the market? DuraJunk removes junk across Toronto, from the waterfront towers to Scarborough, North York and Etobicoke. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> and we&apos;ll send a free quote before any work starts. We do the lifting, loading and hauling, and we donate or recycle what we can.</p>
+        <p className="my-4">Need a couch carried out of a CityPlace condo, a fridge hauled up a basement staircase in East York, or a whole house cleared before it hits the market? DuraJunk removes junk across Toronto, from the waterfront towers to Scarborough, North York and Etobicoke. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> and we&apos;ll send a quote before any work starts. We do the lifting, loading and hauling, and we donate or recycle what we can.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Junk removal services in Toronto</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li><Link href="/services/furniture-removal" className="font-semibold underline">Furniture removal</Link>: sofas, sectionals, dressers, dining sets</li>
@@ -107,18 +107,18 @@ export default function TorontoPage() {
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li><strong>Donated:</strong> usable furniture, household goods, clothing and working electronics.</li>
           <li><strong>Recycled:</strong> appliances, electronics, scrap metal and mattresses where recyclers are available.</li>
-          <li><strong>Disposed of properly:</strong> what can&apos;t be donated or recycled goes to licensed facilities.</li>
+          <li><strong>Disposed of properly:</strong> what can&apos;t be donated or recycled goes to disposal facilities.</li>
         </ul>
         <p className="my-4">Read more in <Link href="/blog/what-happens-to-your-junk" className="font-semibold underline">what happens to your junk</Link>. We can&apos;t take hazardous waste (paint, solvents, chemicals, pesticides), propane tanks, asbestos-containing materials, or medical waste.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How booking works</h2>
         <ol className="list-decimal pl-5 space-y-2 my-4">
           <li><strong>Send photos.</strong> Text <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Mention your floor, stairs, elevator and building rules.</li>
-          <li><strong>Get a free quote.</strong> We quote before any work starts.</li>
+          <li><strong>Get a quote.</strong> We quote before any work starts.</li>
           <li><strong>Pick a time.</strong> Same-day or next-day, depending on the schedule.</li>
           <li><strong>We carry it out.</strong> We accept cash, credit, debit and e-transfer.</li>
         </ol>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Why Toronto customers call DuraJunk</h2>
-        <p className="my-4">We&apos;ve been removing junk since 2017. We&apos;re licensed and $2M insured, and we can provide certificates of insurance for condos. We&apos;re based in Brampton and work across the GTA every day. See real work on our <Link href="/jobs" className="font-semibold underline">jobs page</Link>, including a <Link href="/jobs/backyard-cleanout-toronto" className="font-semibold underline">backyard cleanout in Toronto</Link>.</p>
+        <p className="my-4">We&apos;ve been removing junk since 2017. We&apos;re $2M insured, and we can provide certificates of insurance for condos. We&apos;re based in Brampton and work across the GTA every day. See real work on our <Link href="/jobs" className="font-semibold underline">jobs page</Link>, including a <Link href="/jobs/backyard-cleanout-toronto" className="font-semibold underline">backyard cleanout in Toronto</Link>.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} faqHeading="Questions about junk removal in Toronto" />
     </main>

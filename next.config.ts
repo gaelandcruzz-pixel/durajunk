@@ -35,6 +35,11 @@ const nextConfig: NextConfig = {
         destination: "/services/demolition",
         permanent: true,
       },
+      {
+        source: "/pricing",
+        destination: "/contact",
+        permanent: true,
+      },
     ];
   },
 };

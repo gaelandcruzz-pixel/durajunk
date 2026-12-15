@@ -14,17 +14,17 @@ const phone = '905-782-6332'
 
 export default function Page() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+    <main className="min-h-screen text-[#17120F]">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Appliance Removal · June 2026</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">Appliance Removal in Brampton & GTA</h1>
+          <p className="eyebrow">Appliance Removal · June 2026</p>
+          <h1 className="page-h1">Appliance Removal in Brampton & GTA</h1>
           <p className="text-gray-400 text-lg">Old fridge, washer, stove? We pick it up same day — no truck needed on your end.</p>
         </div>
       </section>
 
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto prose prose-lg prose-gray">
-        <p>Appliances are heavy, awkward, and can&apos;t go in the regular garbage. Getting an old fridge or washer out of your home requires a dolly, someone strong enough to help, a truck to haul it, and a licensed facility to drop it off. Or — you call us and we handle all of it.</p>
+        <p>Appliances are heavy, awkward, and can&apos;t go in the regular garbage. Getting an old fridge or washer out of your home requires a dolly, someone strong enough to help, a truck to haul it, and a recycling facility to drop it off. Or — you call us and we handle all of it.</p>
 
         <h2>What Appliances We Remove</h2>
         <p>We remove all major household appliances:</p>
@@ -39,7 +39,7 @@ export default function Page() {
         </ul>
 
         <h2>What Happens to Old Appliances</h2>
-        <p>Appliances can&apos;t legally go to a regular landfill in Ontario. They contain refrigerants, heavy metals, and other materials that require proper processing. When we remove an appliance, it goes to a licensed appliance recycler — not a dump.</p>
+        <p>Appliances can&apos;t legally go to a regular landfill in Ontario. They contain refrigerants, heavy metals, and other materials that require proper processing. When we remove an appliance, it goes to an appliance recycler — not a dump.</p>
         <p>Steel, copper wiring, aluminum, and other metals are extracted and recycled. Refrigerants are captured and safely processed. This is how it&apos;s supposed to work — and it&apos;s what responsible junk removal companies do.</p>
 
         <h2>Do I Need to Disconnect the Appliance First?</h2>
@@ -48,7 +48,7 @@ export default function Page() {
           <li><strong>Fridge / Freezer:</strong> Unplug, empty the contents, and defrost 24 hours before pickup if possible</li>
           <li><strong>Washer:</strong> Disconnect the water hoses from the wall (have a towel ready — there&apos;s usually residual water)</li>
           <li><strong>Dryer (electric):</strong> Unplug from the wall</li>
-          <li><strong>Dryer (gas):</strong> Gas disconnection should be done by a licensed technician — we can still remove it once it&apos;s disconnected</li>
+          <li><strong>Dryer (gas):</strong> Gas disconnection should be done by a qualified technician — we can still remove it once it&apos;s disconnected</li>
           <li><strong>Stove (gas):</strong> Same — have a technician disconnect the gas line first</li>
           <li><strong>Dishwasher:</strong> Turn off the water supply and disconnect the drain hose</li>
         </ul>
@@ -72,11 +72,11 @@ export default function Page() {
         />
       </article>
 
-      <section className="bg-black text-white px-4 sm:px-6 py-16">
+      <section className="page-band">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Same-Day Appliance Removal in Brampton</h2>
-          <p className="text-gray-400 mb-8">Text photos for a free quote. We handle the disconnection check, heavy lifting, and disposal.</p>
-          <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#f76a00] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] transition-colors">
+          <p className="text-gray-400 mb-8">Text photos for a quote. We handle the disconnection check, heavy lifting, and disposal.</p>
+          <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#F64028] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#B81500] transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>
         </div>

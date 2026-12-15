@@ -4,19 +4,19 @@ import { SmsLink } from '../components/PhoneLink'
 export const metadata: Metadata = {
   title: 'About Us | Local Brampton Junk Removal Team',
   description:
-    'DuraJunk is a local Brampton crew serving the GTA. Free quotes and same-day availability. Call 905-782-6332.',
+    'DuraJunk is a local Brampton crew serving the GTA. Call or text for a quote and same-day availability. Call 905-782-6332.',
 }
 
 export default function AboutPage() {
   const phone = '905-782-6332'
 
   return (
-    <main className="min-h-screen bg-white px-6 py-20 text-gray-900">
+    <main className="min-h-screen px-6 py-16 text-[#17120F]">
       <div className="max-w-4xl mx-auto">
         <p className="text-yellow-600 font-bold mb-4">ABOUT US</p>
 
         {/* Owner TODO: "Brampton's Trusted Junk Removal Team" was removed until it can be verified. */}
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">
+        <h1 className="page-h1">
           A Local Junk Removal Crew in Brampton
         </h1>
 
@@ -42,7 +42,7 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold mb-4">Why Choose Us</h2>
             <ul className="space-y-2 text-gray-700">
               <li>✓ Same-day and next-day availability</li>
-              <li>✓ Free quotes — no surprises</li>
+              <li>✓ Call or text for a quote — no surprises</li>
               <li>✓ We handle the heavy lifting</li>
               <li>✓ Responsible disposal and recycling</li>
               <li>✓ Serving Brampton, Mississauga, and the GTA</li>
@@ -57,9 +57,9 @@ export default function AboutPage() {
           <a href="https://www.youtube.com/@gaelandcruz" target="_blank" rel="noopener noreferrer" className="font-bold text-yellow-600 hover:text-yellow-700">YouTube</a>.
         </p>
 
-        <div className="bg-black text-white rounded-2xl p-8 text-center">
+        <div className="final">
           <h2 className="text-2xl font-bold mb-3">Ready to Clear It Out?</h2>
-          <p className="text-gray-300 mb-6">Call or text us for a fast, free quote.</p>
+          <p className="text-gray-300 mb-6">Call or text us for a fast, a quote.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={`tel:${phone.replace(/-/g, '')}`}
@@ -67,7 +67,7 @@ export default function AboutPage() {
             >
               Call {phone}
             </a>
-            <SmsLink className="bg-[#f76a00] text-black px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+            <SmsLink className="bg-[#F64028] text-black px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#B81500]">
               Text photos for a quote
             </SmsLink>
           </div>

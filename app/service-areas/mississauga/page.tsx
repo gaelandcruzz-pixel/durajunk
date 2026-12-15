@@ -5,14 +5,14 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Mississauga | Furniture & Cleanouts | DuraJunk" },
   description:
-    "Junk removal across Mississauga, from Port Credit condos to Meadowvale homes. Call (905) 782-6332 for a free quote.",
+    "Junk removal across Mississauga, from Port Credit condos to Meadowvale homes. Call (905) 782-6332 for a quote.",
   alternates: { canonical: '/service-areas/mississauga' },
 }
 
 const faqs = [
   {
     "q": "How much does junk removal cost in Mississauga?",
-    "a": "Cost depends on how much of our truck your items fill. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "Cost depends on how much of our truck your items fill. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   },
   {
     "q": "Can I put a fridge at the curb in Mississauga?",
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function MississaugaPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/mississauga#service',
         name: "Junk Removal in Mississauga",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/mississauga',
-        description: "Junk removal across Mississauga, from Port Credit condos to Meadowvale homes. Call (905) 782-6332 for a free quote.",
+        description: "Junk removal across Mississauga, from Port Credit condos to Meadowvale homes. Call (905) 782-6332 for a quote.",
         area: { '@type': 'City', name: "Mississauga" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,17 @@ export default function MississaugaPage() {
         { name: "Junk Removal in Mississauga", url: 'https://durajunk.ca/service-areas/mississauga' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">mississauga</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Mississauga</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">mississauga</p>
+          <h1 className="page-h1">Junk Removal Mississauga</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">DuraJunk removes furniture, appliances, renovation debris and whole-house clutter for homeowners, condo residents and businesses across Mississauga. Send a few photos by text to (905) 782-6332 and we'll reply with a free quote. We do the lifting, loading and hauling, and we offer same-day and next-day junk removal throughout Mississauga and the GTA.</p>
+          <p className="my-4">DuraJunk removes furniture, appliances, renovation debris and whole-house clutter for homeowners, condo residents and businesses across Mississauga. Send a few photos by text to (905) 782-6332 and we'll reply with a quote. We do the lifting, loading and hauling, and we offer same-day and next-day junk removal throughout Mississauga and the GTA.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Mississauga neighbourhoods we cover</h3>
           <p className="my-4">We serve all of Mississauga, including:</p>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Port Credit and Lakeview</strong>, with a mix of lakeside condos, low-rise apartments and older detached homes</li><li><strong>Clarkson and Lorne Park</strong>, mostly established detached houses</li><li><strong>Streetsville</strong>, the historic village core with older homes and newer infill</li><li><strong>Erin Mills and Meadowvale</strong>, planned communities of detached homes and townhouses</li><li><strong>City Centre</strong>, the condo towers around Square One</li><li><strong>Cooksville, Mississauga Valleys, Rathwood and Hurontario</strong>, a blend of apartments, townhouses and post-war houses</li><li><strong>Malton</strong>, close to Pearson airport, with many bungalows and semis</li></ul>
@@ -75,8 +75,8 @@ export default function MississaugaPage() {
           <ul className="list-disc pl-5 space-y-2 my-4"><li><Link href="/services/furniture-removal" className="font-semibold underline">Furniture removal</Link>: sofas, sectionals, bed frames, dressers and desks</li><li><Link href="/services/appliance-removal" className="font-semibold underline">Appliance removal</Link>: fridges, stoves, washers, dryers, dishwashers and freezers</li><li><Link href="/services/mattress-removal" className="font-semibold underline">Mattress removal</Link>: single mattresses through to full bedroom sets</li><li><Link href="/services/garage-basement-cleanout" className="font-semibold underline">Garage and basement cleanouts</Link></li><li><Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">Estate and hoarder cleanouts</Link>: whole-home cleanouts handled with care</li><li><Link href="/services/construction-debris-removal" className="font-semibold underline">Construction debris removal</Link>: drywall, lumber, tiles and old flooring</li><li><Link href="/services/hot-tub-removal" className="font-semibold underline">Hot tub removal</Link></li><li><Link href="/services/demolition" className="font-semibold underline">Demolition</Link>: sheds, decks, fences and pergolas</li></ul>
           <p className="my-4">We also remove carpets, empty storage units and clear office junk.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and how booking works</h3>
-          <p className="my-4">Junk removal is priced by volume, meaning how much space your items take up in the truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <ol className="list-decimal pl-5 space-y-2 my-4"><li><strong>Send photos.</strong> Text photos of what needs to go to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>, or use the <Link href="/contact" className="font-semibold underline">quote form</Link>.</li><li><strong>Get a free quote.</strong> We reply with an free quote and available pickup times.</li><li><strong>We remove it.</strong> Our crew loads everything and disposes of it responsibly.</li></ol>
+          <p className="my-4">Junk removal is priced by volume, meaning how much space your items take up in the truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
+          <ol className="list-decimal pl-5 space-y-2 my-4"><li><strong>Send photos.</strong> Text photos of what needs to go to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>, or use the <Link href="/contact" className="font-semibold underline">quote form</Link>.</li><li><strong>Get a quote.</strong> We reply with an a quote and available pickup times.</li><li><strong>We remove it.</strong> Our crew loads everything and disposes of it responsibly.</li></ol>
           <p className="my-4">We donate and recycle salvageable items. Our hours are 8am–10pm, seven days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">We also serve <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link>, <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link>, <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link>, <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Vaughan | Woodbridge, Maple & More | DuraJunk" },
   description:
-    "Junk removal in Vaughan for homes, condos and renovations. Call or text (905) 782-6332 for a free quote.",
+    "Junk removal in Vaughan for homes, condos and renovations. Call or text (905) 782-6332 for a quote.",
   alternates: { canonical: '/service-areas/vaughan' },
 }
 
@@ -34,13 +34,13 @@ const faqs = [
 
 export default function VaughanPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/vaughan#service',
         name: "Junk Removal in Vaughan",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/vaughan',
-        description: "Junk removal in Vaughan for homes, condos and renovations. Call or text (905) 782-6332 for a free quote.",
+        description: "Junk removal in Vaughan for homes, condos and renovations. Call or text (905) 782-6332 for a quote.",
         area: { '@type': 'City', name: "Vaughan" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,17 +49,17 @@ export default function VaughanPage() {
         { name: "Junk Removal in Vaughan", url: 'https://durajunk.ca/service-areas/vaughan' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">vaughan</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Vaughan</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">vaughan</p>
+          <h1 className="page-h1">Junk Removal Vaughan</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Vaughan stretches from the high-rise towers of the Vaughan Metropolitan Centre to the large lots of Kleinburg, and DuraJunk works across all of it. We remove furniture, appliances, garage and basement clutter, renovation debris and more, with same-day and next-day junk removal available across Vaughan and the GTA. Send photos by text to (905) 782-6332 for free quote.</p>
+          <p className="my-4">Vaughan stretches from the high-rise towers of the Vaughan Metropolitan Centre to the large lots of Kleinburg, and DuraJunk works across all of it. We remove furniture, appliances, garage and basement clutter, renovation debris and more, with same-day and next-day junk removal available across Vaughan and the GTA. Send photos by text to (905) 782-6332 for a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Communities and neighbourhoods in Vaughan</h3>
           <p className="my-4">Vaughan is made up of five communities: <strong>Woodbridge, Maple, Kleinburg, Thornhill and Concord</strong>. Within them are neighbourhoods such as:</p>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Vaughan Metropolitan Centre (VMC)</strong> in Concord, the city's new downtown of condo towers around the subway station</li><li><strong>Vellore Village and Patterson</strong>, newer family communities</li><li><strong>Beverley Glen</strong>, an established southeast area with houses, townhomes and condos close to the Toronto boundary</li><li><strong>Maple</strong>, a mix of older and newer homes near the GO station</li><li><strong>Kleinburg</strong>, known for larger lots and bigger homes</li></ul>
@@ -74,7 +74,7 @@ export default function VaughanPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Vaughan</h3>
           <p className="my-4">Vaughan jobs often mix furniture, appliances and renovation debris in one load. Each service has its own page: <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> (including fridges, stoves, washers, dryers and dishwashers), <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>, <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. Storage unit cleanouts, carpet removal and office junk removal round out the list.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Price and booking</h3>
-          <p className="my-4">Your price depends on volume: how much room your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">Your price depends on volume: how much room your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use our <Link href="/contact" className="font-semibold underline">quote form</Link>. You can reach us 8am–10pm, 7 days a week. DuraJunk is $2M insured, and we donate and recycle salvageable items.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Vaughan borders <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link> to the south, <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> to the east and <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> to the west. We also serve <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and <Link href="/service-areas/bolton" className="font-semibold underline">Bolton</Link> to the northwest. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>

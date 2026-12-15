@@ -4,7 +4,7 @@ import { EmailLink, PhoneLink } from '../../components/PhoneLink'
 import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSchema, serviceSchema } from '../../components/seo'
 import { PHONE_DISPLAY } from '../../lib/site'
 
-const DESCRIPTION = `Hamilton junk removal from the lower city and Mountain to Dundas, Ancaster and Stoney Creek. Same-day service, free quote. Text ${PHONE_DISPLAY}.`
+const DESCRIPTION = `Hamilton junk removal from the lower city and Mountain to Dundas, Ancaster and Stoney Creek. Same-day service, a quote. Text ${PHONE_DISPLAY}.`
 
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Hamilton & Dundas | Same-Day | DuraJunk' },
@@ -35,13 +35,13 @@ const faqs = [
   },
   {
     q: 'Can you remove a mattress or hot tub in Hamilton?',
-    a: 'Yes. We take mattresses, box springs and hot tubs. Send photos for a free quote.',
+    a: 'Yes. We take mattresses, box springs and hot tubs. Send photos for a quote.',
   },
 ]
 
 export default function HamiltonPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/hamilton#service',
         name: 'Junk Removal in Hamilton',
@@ -56,16 +56,16 @@ export default function HamiltonPage() {
         { name: 'Junk Removal in Hamilton', url: 'https://durajunk.ca/service-areas/hamilton' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">hamilton</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Hamilton</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">hamilton</p>
+          <h1 className="page-h1">Junk Removal Hamilton</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">Hamilton stretches from the harbour and the lower city up the Escarpment to the Mountain, and out to Dundas, Ancaster, Stoney Creek and Waterdown. DuraJunk serves all of it, as part of a service area that reaches 100 km from Toronto. We haul away furniture, appliances, mattresses, renovation debris and household clutter, and same-day service is available. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote.</p>
+        <p className="my-4">Hamilton stretches from the harbour and the lower city up the Escarpment to the Mountain, and out to Dundas, Ancaster, Stoney Creek and Waterdown. DuraJunk serves all of it, as part of a service area that reaches 100 km from Toronto. We haul away furniture, appliances, mattresses, renovation debris and household clutter, and same-day service is available. Text photos to <PhoneLink className="font-bold underline underline-offset-2" /> for a quote.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Hamilton neighbourhoods and communities we serve</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li><strong>Downtown and Central Hamilton:</strong> older brick homes, apartment buildings and converted lofts, near James Street North and the Hamilton GO Centre</li>
@@ -100,7 +100,7 @@ export default function HamiltonPage() {
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Junk removal services in Hamilton</h2>
         <p className="my-4">Furniture, mattresses, appliances, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris</Link>, garage and basement cleanouts, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, hot tubs and demolition. We also remove carpet and clear storage units. We donate and recycle salvageable items.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How booking works</h2>
-        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We give a free quote before any work starts and answer 8am to 10pm, 7 days a week. We accept cash, credit, debit and e-transfer. We&apos;re licensed and $2M insured.</p>
+        <p className="my-4">Text photos to <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We give a quote before any work starts and answer 8am to 10pm, 7 days a week. We accept cash, credit, debit and e-transfer. We&apos;re $2M insured.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Nearby service areas</h2>
         <p className="my-4">Hamilton is west of <Link href="/service-areas/burlington" className="font-semibold underline">Burlington</Link>, with <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link> further along the QEW and Highway 403. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
       </article>

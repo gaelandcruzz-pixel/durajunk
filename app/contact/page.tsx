@@ -4,19 +4,19 @@ import { EmailLink, SmsLink } from '../components/PhoneLink'
 import { HOURS_LABEL } from '../lib/site'
 
 export const metadata: Metadata = {
-  title: 'Get a Free Junk Removal Quote | Brampton & GTA',
+  title: 'Call or text for a quote | Brampton & GTA',
   description:
-    'Request a free junk removal quote in Brampton and the GTA. Call or text 905-782-6332. Same-day service available for furniture, appliances, cleanouts and more.',
+    'Call or text for a junk removal quote in Brampton and the GTA. Call or text 905-782-6332. Same-day service available for furniture, appliances, cleanouts and more.',
 }
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-white px-6 py-20 text-gray-900">
+    <main className="min-h-screen px-6 py-16 text-[#17120F]">
       <div className="max-w-4xl mx-auto">
         <p className="text-yellow-600 font-bold mb-4">CONTACT US</p>
 
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">
-          Get a Free Junk Removal Quote
+        <h1 className="page-h1">
+          Call or text for a quote
         </h1>
 
         <p className="text-lg text-gray-600 mb-8">
@@ -31,7 +31,7 @@ export default function ContactPage() {
           >
             Call 905-782-6332
           </a>
-          <SmsLink className="bg-[#f76a00] text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
+          <SmsLink className="bg-[#F64028] text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#B81500]">
             Text photos for a quote
           </SmsLink>
           <EmailLink className="border border-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-gray-50">

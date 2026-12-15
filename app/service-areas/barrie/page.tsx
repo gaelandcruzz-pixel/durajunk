@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Barrie | Furniture & Appliances | DuraJunk" },
   description:
-    "Barrie junk removal for furniture, appliances and renovation debris the city won't collect at the curb. Same-day service. Call or text for a free quote.",
+    "Barrie junk removal for furniture, appliances and renovation debris the city won't collect at the curb. Same-day service. Call or text for a quote.",
   alternates: { canonical: '/service-areas/barrie' },
 }
 
@@ -28,19 +28,19 @@ const faqs = [
   },
   {
     "q": "Do you remove hot tubs in Barrie?",
-    "a": "We offer hot tub removal. Text us photos of the tub and the way out of your yard and we'll send you a free quote."
+    "a": "We offer hot tub removal. Text us photos of the tub and the way out of your yard and we'll send you a quote."
   }
 ]
 
 export default function BarriePage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/service-areas/barrie#service',
         name: "Junk Removal in Barrie, Ontario",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/barrie',
-        description: "Barrie junk removal for furniture, appliances and renovation debris the city won't collect at the curb. Same-day service. Call or text for a free quote.",
+        description: "Barrie junk removal for furniture, appliances and renovation debris the city won't collect at the curb. Same-day service. Call or text for a quote.",
         area: { '@type': 'City', name: "Barrie" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -49,16 +49,16 @@ export default function BarriePage() {
         { name: "Junk Removal in Barrie, Ontario", url: 'https://durajunk.ca/service-areas/barrie' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">barrie</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Junk Removal in Barrie, Ontario</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">barrie</p>
+          <h1 className="page-h1">Junk Removal Barrie</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-          <p className="my-4">Barrie sits on the western shore of Kempenfelt Bay and is the northern end of DuraJunk's service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter from homes across the city, from the historic streets of Allandale to the newer neighbourhoods in the south end. Text photos of your items to (905) 782-6332 and we'll send a free quote.</p>
+          <p className="my-4">Barrie sits on the western shore of Kempenfelt Bay and is the northern end of DuraJunk's service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter from homes across the city, from the historic streets of Allandale to the newer neighbourhoods in the south end. Text photos of your items to (905) 782-6332 and we'll send a quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Barrie neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Downtown Barrie</strong>, near the waterfront, with shops, condos and older homes</li><li><strong>Allandale</strong>, a historic neighbourhood close to the waterfront and downtown</li><li><strong>Letitia Heights and Sunnidale</strong>, established central areas with mature trees</li><li><strong>Holly</strong>, a family-oriented area with parks and a community centre</li><li><strong>Ardagh Bluffs</strong>, newer homes near nature trails in the west end</li><li><strong>Painswick and Hewitt's</strong>, newer south-end neighbourhoods near Barrie South GO</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">No curbside pickup for bulky items in Barrie</h3>
@@ -72,7 +72,7 @@ export default function BarriePage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Barrie</h3>
           <p className="my-4">Our services for Barrie homes include <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link> for couches, dressers and bed frames, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> for fridges, freezers, stoves and washers, and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>. For backyards, we offer <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link>, where we take apart old sheds, decks, fences and pergolas. Carpet removal and storage unit cleanouts are also available.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing, service area and booking</h3>
-          <p className="my-4">We price by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">We price by volume, based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a quote. We accept cash, credit, debit and e-transfer.</p>
           <p className="my-4"><strong>Service area:</strong> We serve up to 100 km from Toronto, with same-day service available anywhere in that area. Barrie is within that area, and same-day service is available here.</p>
           <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">quote form</Link>. Our hours are 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>

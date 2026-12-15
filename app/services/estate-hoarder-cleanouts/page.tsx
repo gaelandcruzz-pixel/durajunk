@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 import { PHONE_DISPLAY } from '../../lib/site'
 
 const DESCRIPTION =
-  'Respectful estate and hoarder cleanouts across Toronto and the GTA. We clear the home room by room, at your pace. Same-day service. Free quote.'
+  'Respectful estate and hoarder cleanouts across Toronto and the GTA. We clear the home room by room, at your pace. Same-day service. Call or text for a quote.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Estate & Hoarder Cleanouts Toronto & GTA | DuraJunk' },
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: 'Do you handle hoarding situations?',
-    a: 'Yes, with discretion and without judgement. We work room by room at a pace that suits you, including homes with bed bugs.',
+    a: 'Yes, with discretion and without judgement. We work room by room at a pace that suits you.',
   },
   {
     q: 'Can you work to a listing or closing date?',
@@ -36,36 +36,36 @@ const faqs = [
   },
   {
     q: 'How is an estate cleanout quoted?',
-    a: 'We give a free quote before any work starts, from photos or an in-person look. We accept cash, credit, debit and e-transfer. Sorting and sweeping are available for an extra fee.',
+    a: 'We give a quote before any work starts, from photos or an in-person look. We accept cash, credit, debit and e-transfer. Sorting and sweeping are available for an extra fee.',
   },
 ]
 
 export default function EstateHoarderCleanoutsPage() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
+    <main className="min-h-screen text-[#17120F]">
       <JsonLd data={serviceSchema({
         id: 'https://durajunk.ca/services/estate-hoarder-cleanouts#service',
-        name: 'Estate and Hoarder Cleanouts in Toronto and the GTA',
-        serviceType: 'Estate and Hoarder Cleanouts in Toronto and the GTA',
+        name: 'Estate & Hoarder Cleanouts in Toronto & the GTA',
+        serviceType: 'Estate & Hoarder Cleanouts in Toronto & the GTA',
         url: 'https://durajunk.ca/services/estate-hoarder-cleanouts',
         description: DESCRIPTION,
       })} />
       <JsonLd data={breadcrumbSchema([
         { name: 'Home', url: 'https://durajunk.ca/' },
         { name: 'Services', url: 'https://durajunk.ca/services' },
-        { name: 'Estate and Hoarder Cleanouts in Toronto and the GTA', url: 'https://durajunk.ca/services/estate-hoarder-cleanouts' },
+        { name: 'Estate & Hoarder Cleanouts in Toronto & the GTA', url: 'https://durajunk.ca/services/estate-hoarder-cleanouts' },
       ])} />
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Service</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">Estate and Hoarder Cleanouts in Toronto and the GTA</h1>
-          <ContactLine className="text-gray-300 mb-6" />
+          <p className="eyebrow">Service</p>
+          <h1 className="page-h1">Estate & Hoarder Cleanouts in Toronto & the GTA</h1>
+          <ContactLine className="mb-6" />
           <CallTextButtons />
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-        <p className="my-4">Clearing a home after a loss, before a move into care, or ahead of a sale is hard enough without the physical work of emptying every room. When belongings have built up over many years, it can feel overwhelming. DuraJunk handles estate cleanouts and hoarder cleanouts across Toronto and the GTA with patience and discretion. We work at your pace, room by room, and take care of the lifting, loading and hauling. Call or text <PhoneLink className="font-bold underline underline-offset-2" /> for a free quote.</p>
+        <p className="my-4">Clearing a home after a loss, before a move into care, or ahead of a sale is hard enough without the physical work of emptying every room. When belongings have built up over many years, it can feel overwhelming. DuraJunk handles estate cleanouts and hoarder cleanouts across Toronto and the GTA with patience and discretion. We work at your pace, room by room, and take care of the lifting, loading and hauling. Call or text <PhoneLink className="font-bold underline underline-offset-2" /> for a quote.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">A respectful, discreet approach</h2>
         <ul className="list-disc pl-5 space-y-2 my-4">
           <li>We follow your instructions about what stays and what goes.</li>
@@ -96,11 +96,11 @@ export default function EstateHoarderCleanoutsPage() {
           <li>Sorting and sweeping are available for an extra fee</li>
         </ul>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Hoarder cleanouts</h2>
-        <p className="my-4">Hoarding is about more than clutter. We don&apos;t judge, and we don&apos;t rush. We work room by room, at a pace that suits you, and we can handle homes with narrow paths, blocked doors or pests, including bed bugs. If you&apos;re worried about what we&apos;ll find, tell us when you call. It won&apos;t surprise us.</p>
+        <p className="my-4">Hoarding is about more than clutter. We don&apos;t judge, and we don&apos;t rush. We work room by room, at a pace that suits you, and we can handle homes with narrow paths or blocked doors. If you&apos;re worried about what we&apos;ll find, tell us when you call. It won&apos;t surprise us.</p>
         <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How the cleanout works</h2>
         <ol className="list-decimal pl-5 space-y-2 my-4">
           <li><strong>Get in touch.</strong> Call or text <PhoneLink className="font-bold underline underline-offset-2" />, email <EmailLink className="font-bold underline underline-offset-2" /> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Photos help us understand the size of the job.</li>
-          <li><strong>Get a free quote.</strong> We quote before any work starts. In-person inspections are also available, and same-day service is available within 100 km of Toronto.</li>
+          <li><strong>Get a quote.</strong> We quote before any work starts. In-person inspections are also available, and same-day service is available within 100 km of Toronto.</li>
           <li><strong>Sort what matters.</strong> Family members can go through the home first and set aside keepsakes, documents and valuables.</li>
           <li><strong>We clear the home.</strong> We work room by room and leave the space broom-clean. We accept cash, credit, debit and e-transfer.</li>
         </ol>

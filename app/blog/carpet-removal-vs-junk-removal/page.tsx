@@ -14,11 +14,11 @@ const phone = '905-782-6332'
 
 export default function Page() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+    <main className="min-h-screen text-[#17120F]">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Carpet Removal · June 2026</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">Carpet Removal vs. Junk Removal: What&apos;s the Difference?</h1>
+          <p className="eyebrow">Carpet Removal · June 2026</p>
+          <h1 className="page-h1">Carpet Removal vs. Junk Removal: What&apos;s the Difference?</h1>
           <p className="text-gray-400 text-lg">You don&apos;t need two separate crews. Here&apos;s how it all works together.</p>
         </div>
       </section>
@@ -72,10 +72,10 @@ export default function Page() {
         />
       </article>
 
-      <section className="bg-black text-white px-4 sm:px-6 py-16">
+      <section className="page-band">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Carpet Removal &amp; Junk Removal in Brampton</h2>
-          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for a free quote — same-day availability.</p>
+          <p className="text-gray-400 mb-8">One crew handles everything. Text photos for a quote — same-day availability.</p>
           <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300 transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>

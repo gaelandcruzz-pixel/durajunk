@@ -14,11 +14,11 @@ const phone = '905-782-6332'
 
 export default function Page() {
   return (
-    <main className="min-h-screen bg-white text-gray-900">
-      <section className="bg-black text-white px-4 sm:px-6 py-20">
+    <main className="min-h-screen text-[#17120F]">
+      <section className="page-hero">
         <div className="max-w-3xl mx-auto">
-          <p className="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-4">Mattress Removal · June 2026</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">Mattress Disposal in Brampton: What You Need to Know</h1>
+          <p className="eyebrow">Mattress Removal · June 2026</p>
+          <h1 className="page-h1">Mattress Disposal in Brampton: What You Need to Know</h1>
           <p className="text-gray-400 text-lg">You can&apos;t put it in the garbage. Here&apos;s what to do instead.</p>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function Page() {
         <p>Most mattresses being disposed of don&apos;t meet this bar. If yours is being replaced because it&apos;s worn out, stained, or old, donation isn&apos;t the right path.</p>
 
         <h2>Mattress Recycling in Ontario</h2>
-        <p>Mattresses are actually highly recyclable — up to 90% of materials (steel springs, foam, fabric) can be recovered. Ontario has a mattress recycling program, and licensed junk removal companies use registered facilities to ensure mattresses are processed properly rather than dumped.</p>
+        <p>Mattresses are actually highly recyclable — up to 90% of materials (steel springs, foam, fabric) can be recovered. Ontario has a mattress recycling program, and junk removal companies use registered facilities to ensure mattresses are processed properly rather than dumped.</p>
         <p>When you hire DuraJunk, your mattress goes to a recycling facility, not a landfill — which is both better for the environment and required by Ontario waste disposal regulations.</p>
 
         <h2>The Fastest Option: Same-Day Pickup</h2>
@@ -71,11 +71,11 @@ export default function Page() {
         />
       </article>
 
-      <section className="bg-black text-white px-4 sm:px-6 py-16">
+      <section className="page-band">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-4">Mattress Pickup in Brampton — Same Day</h2>
           <p className="text-gray-400 mb-8">Text photos or call for a fast quote. We handle the heavy lifting.</p>
-          <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#f76a00] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#ff8c3a] transition-colors">
+          <a href={`tel:${phone.replace(/-/g, '')}`} className="inline-flex items-center gap-3 bg-[#F64028] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#B81500] transition-colors">
             <Phone className="w-5 h-5" /> Call {phone}
           </a>
         </div>
