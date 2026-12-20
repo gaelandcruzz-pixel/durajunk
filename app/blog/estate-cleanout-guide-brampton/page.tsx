@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Dealing with an estate cleanout in Brampton? This guide covers what to expect, what to keep vs. donate vs. remove, how long it takes, and how to make the process easier.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

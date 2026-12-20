@@ -6,7 +6,7 @@ import { SERVICE_AREA } from '../lib/site'
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Service Areas in the GTA | DuraJunk' },
   description:
-    'Same-day junk removal from Hamilton to Ajax and north to Barrie. Call or text 905-782-6332 for a quote.',
+    'Same-day junk removal from Hamilton to Ajax and north to Barrie. Call or text 416-848-5846 for a quote.',
   alternates: { canonical: '/service-areas' },
 }
 
@@ -103,7 +103,7 @@ export default function ServiceAreasPage() {
         <div className="bg-gray-100 rounded-xl p-8">
           <h2 className="text-2xl font-bold mb-4">Call or text for a quote</h2>
           <p>
-            Need junk removed today? Call <PhoneLink className="font-bold underline">905-782-6332</PhoneLink> or <SmsLink className="font-bold underline">text photos for a quote</SmsLink>.
+            Need junk removed today? Call <PhoneLink className="font-bold underline">416-848-5846</PhoneLink> or <SmsLink className="font-bold underline">text photos for a quote</SmsLink>.
           </p>
         </div>
       </div>

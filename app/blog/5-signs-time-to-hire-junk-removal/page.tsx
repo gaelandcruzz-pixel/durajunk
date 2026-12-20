@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Overflowing garage? Just finished a renovation? Moving? Here are the 5 signs it\'s time to stop putting it off and hire a junk removal service in Brampton.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

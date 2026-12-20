@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Ripping out old carpet is heavy, awkward work. Here\'s how carpet removal fits into a junk removal job — and why most Brampton homeowners hire one crew to handle both.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

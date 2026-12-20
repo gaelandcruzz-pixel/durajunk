@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Markham | Unionville to Cornell | DuraJunk" },
   description:
-    "Junk removal in Markham for furniture, appliances, estate cleanouts and renovation debris. Call or text (905) 782-6332 for a free quote.",
+    "Junk removal in Markham for furniture, appliances, estate cleanouts and renovation debris. Call or text (416) 848-5846 for a free quote.",
   alternates: { canonical: '/service-areas/markham' },
 }
 
@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     "q": "How much does junk removal cost in Markham?",
-    "a": "The cost depends on volume: how much of the truck your items fill. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "The cost depends on volume: how much of the truck your items fill. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   },
   {
     "q": "Which Markham neighbourhoods do you serve?",
@@ -40,7 +40,7 @@ export default function MarkhamPage() {
         name: "Junk Removal in Markham, ON",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/markham',
-        description: "Junk removal in Markham for furniture, appliances, estate cleanouts and renovation debris. Call or text (905) 782-6332 for a free quote.",
+        description: "Junk removal in Markham for furniture, appliances, estate cleanouts and renovation debris. Call or text (416) 848-5846 for a free quote.",
         area: { '@type': 'City', name: "Markham" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -59,7 +59,7 @@ export default function MarkhamPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">DuraJunk removes furniture, appliances, mattresses, garage and basement clutter, estate contents and renovation debris across Markham. We offer same-day and next-day junk removal throughout the GTA, and we handle all the heavy lifting. Text photos to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">DuraJunk removes furniture, appliances, mattresses, garage and basement clutter, estate contents and renovation debris across Markham. We offer same-day and next-day junk removal throughout the GTA, and we handle all the heavy lifting. Text photos to (416) 848-5846 for a free quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Markham communities we serve</h3>
           <p className="my-4">Markham's communities range from heritage main streets to brand-new subdivisions:</p>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Unionville and Markham Village</strong>, historic areas with older homes along their main streets</li><li><strong>Thornhill (Markham side) and Milliken Mills</strong>, established neighbourhoods in south Markham with mature detached homes</li><li><strong>Berczy Village, Wismer and Cathedraltown</strong>, newer family subdivisions</li><li><strong>Cornell</strong>, a planned community with a mix of townhouses and detached homes</li><li><strong>Angus Glen</strong>, known for larger estate-style homes</li></ul>
@@ -74,12 +74,12 @@ export default function MarkhamPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Services available in Markham</h3>
           <p className="my-4">Markham jobs range from swapping out one old couch to clearing a whole estate. Individual pickups are covered on our <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> pages. Whole-property jobs fall under <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>. Renovation leftovers are handled through <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, and we also offer <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. On top of that, we tear out and haul away carpet, empty storage units and clear office junk.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing, hours and booking</h3>
-          <p className="my-4">We price junk removal by volume, based on how much space your items take up in the truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <ol className="list-decimal pl-5 space-y-2 my-4"><li>Text photos of the items to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>.</li><li>We send you an free quote and available pickup times.</li><li>We show up, load everything and dispose of it responsibly.</li></ol>
+          <p className="my-4">We price junk removal by volume, based on how much space your items take up in the truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <ol className="list-decimal pl-5 space-y-2 my-4"><li>Text photos of the items to (416) 848-5846, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>.</li><li>We send you an free quote and available pickup times.</li><li>We show up, load everything and dispose of it responsibly.</li></ol>
           <p className="my-4">You can reach us from 8am to 10pm any day of the week, and DuraJunk carries $2M in insurance. We donate and recycle salvageable furniture, household items and materials.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Markham is next to <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> to the west and <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link> to the south, with <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link> and <Link href="/service-areas/north-york" className="font-semibold underline">North York</Link> nearby and <Link href="/service-areas/stouffville" className="font-semibold underline">Stouffville</Link> to the north. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Got junk in Markham?</strong> Call or text photos to (905) 782-6332 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Got junk in Markham?</strong> Call or text photos to (416) 848-5846 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
     </main>

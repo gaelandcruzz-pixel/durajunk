@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     "q": "Do you offer same-day junk removal in Newmarket?",
-    "a": "Yes. We offer same-day service. For a same-day pickup in Newmarket, call or text (905) 782-6332 early in the day."
+    "a": "Yes. We offer same-day service. For a same-day pickup in Newmarket, call or text (416) 848-5846 early in the day."
   },
   {
     "q": "Can you remove large mirrors or glass furniture in Newmarket?",
@@ -59,7 +59,7 @@ export default function NewmarketPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Newmarket is a northern York Region town on the Holland River, with a historic Main Street downtown and newer subdivisions spreading out to the east, west and south. DuraJunk serves Newmarket as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (905) 782-6332 and we'll reply with a free quote.</p>
+          <p className="my-4">Newmarket is a northern York Region town on the Holland River, with a historic Main Street downtown and newer subdivisions spreading out to the east, west and south. DuraJunk serves Newmarket as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We remove furniture, appliances, renovation debris and household clutter, and we offer same-day service. Text photos to (416) 848-5846 and we'll reply with a free quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Newmarket neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Central Newmarket</strong>, the historic downtown around Main Street, Riverwalk Commons and Fairy Lake</li><li><strong>Glenway Estates</strong>, a west-central neighbourhood near Upper Canada Mall</li><li><strong>Stonehaven-Wyndham</strong>, a southeast area with larger executive homes</li><li><strong>Summerhill Estates</strong>, in the southwest between Yonge Street and Bathurst Street</li><li><strong>Armitage</strong>, south-central Newmarket</li><li><strong>Gorham-College Manor</strong>, central-east Newmarket near Southlake Regional Health Centre</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Heritage homes and newer subdivisions</h3>
@@ -73,11 +73,11 @@ export default function NewmarketPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Newmarket</h3>
           <p className="my-4">Newmarket customers can book <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> for individual items. For projects, we offer <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link> and <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, as well as <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Our prices are based on volume, meaning how much space your items take up in the truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
+          <p className="my-4">Our prices are based on volume, meaning how much space your items take up in the truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">To book, text photos to (416) 848-5846, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Newmarket is just north of <Link href="/service-areas/aurora" className="font-semibold underline">Aurora</Link>, with <Link href="/service-areas/bradford" className="font-semibold underline">Bradford</Link> and <Link href="/service-areas/barrie" className="font-semibold underline">Barrie</Link> further north and <Link href="/service-areas/richmond-hill" className="font-semibold underline">Richmond Hill</Link> to the south. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Clearing out in Newmarket?</strong> Call or text photos to (905) 782-6332 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Clearing out in Newmarket?</strong> Call or text photos to (416) 848-5846 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
           <p className="my-4">Emergency appointments have an extra fee, disclosed after an in-person inspection.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />

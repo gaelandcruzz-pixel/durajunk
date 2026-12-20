@@ -6,7 +6,7 @@ import { HOURS_LABEL } from '../lib/site'
 export const metadata: Metadata = {
   title: 'Get a Free Junk Removal Quote | Brampton & GTA',
   description:
-    'Request a free junk removal quote in Brampton and the GTA. Call or text 905-782-6332. Same-day service available for furniture, appliances, cleanouts and more.',
+    'Request a free junk removal quote in Brampton and the GTA. Call or text 416-848-5846. Same-day service available for furniture, appliances, cleanouts and more.',
 }
 
 export default function ContactPage() {
@@ -26,10 +26,10 @@ export default function ContactPage() {
 
         <div className="flex flex-col sm:flex-row gap-3 mb-4">
           <a
-            href="tel:9057826332"
+            href="tel:4168485846"
             className="bg-black text-white px-6 py-4 rounded-lg font-bold inline-block text-center"
           >
-            Call 905-782-6332
+            Call 416-848-5846
           </a>
           <SmsLink className="bg-[#f76a00] text-black px-6 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-[#ff8c3a]">
             Text photos for a quote

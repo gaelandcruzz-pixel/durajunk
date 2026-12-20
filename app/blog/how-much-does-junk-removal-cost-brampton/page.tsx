@@ -8,10 +8,10 @@ import RelatedLinks from '../../components/RelatedLinks'
 export const metadata: Metadata = {
   title: 'How Much Does Junk Removal Cost in Brampton? | 2026 Pricing Guide',
   description:
-    'What affects a junk removal quote in Brampton: volume, heavy materials, and access. Call or text 905-782-6332. No published prices.',
+    'What affects a junk removal quote in Brampton: volume, heavy materials, and access. Call or text 416-848-5846. No published prices.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

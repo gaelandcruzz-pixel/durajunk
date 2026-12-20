@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 }
 
 export default function NotFound() {
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
   return (
     <main className="min-h-screen bg-black text-white flex items-center justify-center px-6">
       <div className="text-center max-w-lg">

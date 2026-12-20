@@ -7,7 +7,7 @@ const PAGE_PATH = '/services/dump-trailer-rental'
 const PAGE_URL = 'https://durajunk.ca/services/dump-trailer-rental'
 const PAGE_TITLE = 'Dump Trailer Rental in Toronto and the GTA'
 const PAGE_DESCRIPTION =
-  'DuraJunk drops off and picks up a 6x12 dump trailer in Toronto and the GTA. You don\'t tow it. Call or text 905-782-6332 for a quote.'
+  'DuraJunk drops off and picks up a 6x12 dump trailer in Toronto and the GTA. You don\'t tow it. Call or text 416-848-5846 for a quote.'
 
 export const metadata: Metadata = {
   title: 'Dump Trailer Rental Toronto & GTA',
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: 'How long can I rent the trailer?',
-    a: 'Rental length is flexible. Call or text 905-782-6332 and tell us the dates you need.',
+    a: 'Rental length is flexible. Call or text 416-848-5846 and tell us the dates you need.',
   },
   {
     q: 'Can I put concrete, soil or shingles in the trailer?',
@@ -79,11 +79,11 @@ export default function DumpTrailerRentalPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">DuraJunk drops off a dump trailer and picks it up when you are done. You don&apos;t tow anything. The trailer is 6x12 ft with 6 ft walls, about 16 cubic yards, and carries up to 14,000 lbs. Rental length is flexible. Limited availability, book early.</p>
-          <p className="my-4"><strong>Call or text <PhoneLink className="underline">905-782-6332</PhoneLink></strong> · <strong>Email <EmailLink className="underline" /></strong> · 8am–10pm, 7 days</p>
-          <p className="my-4"><PhoneLink className="underline">Call 905-782-6332</PhoneLink> · <SmsLink className="font-semibold underline">Text 905-782-6332</SmsLink> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
+          <p className="my-4"><strong>Call or text <PhoneLink className="underline">416-848-5846</PhoneLink></strong> · <strong>Email <EmailLink className="underline" /></strong> · 8am–10pm, 7 days</p>
+          <p className="my-4"><PhoneLink className="underline">Call 416-848-5846</PhoneLink> · <SmsLink className="font-semibold underline">Text 416-848-5846</SmsLink> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">How Dump Trailer Rental Works</h2>
           <ol className="list-decimal pl-5 space-y-2 my-4">
-            <li><strong>Call, text, or send the form.</strong> Call or text <PhoneLink className="underline">905-782-6332</PhoneLink>, or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us where the trailer should go.</li>
+            <li><strong>Call, text, or send the form.</strong> Call or text <PhoneLink className="underline">416-848-5846</PhoneLink>, or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Tell us where the trailer should go.</li>
             <li><strong>We drop it off.</strong> DuraJunk drops off the trailer. You don&apos;t tow anything.</li>
             <li><strong>You load it.</strong> Rental length is flexible. Heavy materials (concrete, soil, shingles) are at extra cost.</li>
             <li><strong>We pick it up.</strong> DuraJunk picks the trailer up when you&apos;re done.</li>
@@ -100,7 +100,7 @@ export default function DumpTrailerRentalPage() {
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Service Area and Hours</h2>
           <p className="my-4">DuraJunk drops off and picks up the trailer anywhere within 100 km of Toronto, including <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and the GTA. Same-day service where available. Hours are 8am–10pm, 7 days. There&apos;s currently one trailer. Limited availability, book early.</p>
           <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">Book a Dump Trailer</h2>
-          <p className="my-4">Call or text for a quote. <PhoneLink className="underline">Call 905-782-6332</PhoneLink> · <SmsLink className="font-semibold underline">Text 905-782-6332</SmsLink> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
+          <p className="my-4">Call or text for a quote. <PhoneLink className="underline">Call 416-848-5846</PhoneLink> · <SmsLink className="font-semibold underline">Text 416-848-5846</SmsLink> · <Link href="/contact" className="font-semibold underline">Get a Free Quote</Link></p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Limited availability, book early." faqs={faqs} />
     </main>

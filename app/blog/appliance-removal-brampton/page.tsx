@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Old fridge, stove, washer, or dryer? Here\'s how appliance removal and disposal works in Brampton — what it costs, what to expect, and how to book same-day pickup.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

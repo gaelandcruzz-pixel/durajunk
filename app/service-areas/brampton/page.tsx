@@ -5,14 +5,14 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Brampton | Same-Day & Next-Day | DuraJunk" },
   description:
-    "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (905) 782-6332 for a free quote.",
+    "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (416) 848-5846 for a free quote.",
   alternates: { canonical: '/service-areas/brampton' },
 }
 
 const faqs = [
   {
     "q": "How much does junk removal cost in Brampton?",
-    "a": "Pricing is based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "Pricing is based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   },
   {
     "q": "Will the city pick up my old fridge in Brampton?",
@@ -40,7 +40,7 @@ export default function BramptonPage() {
         name: "Junk Removal in Brampton, ON",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/brampton',
-        description: "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (905) 782-6332 for a free quote.",
+        description: "Brampton junk removal for garages, basements, furniture and appliances. Text photos to (416) 848-5846 for a free quote.",
         area: { '@type': 'City', name: "Brampton" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -59,7 +59,7 @@ export default function BramptonPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Brampton is home base for DuraJunk, and it's where we've filmed jobs like our <Link href="/jobs/trellis-removal-brampton" className="font-semibold underline">garden trellis teardown</Link>, <Link href="/jobs/pergola-removal-brampton" className="font-semibold underline">pergola removal</Link> and <Link href="/jobs/sunroom-cleanout-brampton" className="font-semibold underline">sunroom cleanout</Link>. Whether it's a packed garage in Springdale, a basement in Bramalea or renovation debris from a kitchen redo, we handle the lifting, loading and disposal. Text photos to (905) 782-6332 and we'll send you free quote.</p>
+          <p className="my-4">Brampton is home base for DuraJunk, and it's where we've filmed jobs like our <Link href="/jobs/trellis-removal-brampton" className="font-semibold underline">garden trellis teardown</Link>, <Link href="/jobs/pergola-removal-brampton" className="font-semibold underline">pergola removal</Link> and <Link href="/jobs/sunroom-cleanout-brampton" className="font-semibold underline">sunroom cleanout</Link>. Whether it's a packed garage in Springdale, a basement in Bramalea or renovation debris from a kitchen redo, we handle the lifting, loading and disposal. Text photos to (416) 848-5846 and we'll send you free quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Neighbourhoods across Brampton</h3>
           <p className="my-4">We work in every part of Brampton, including:</p>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Downtown Brampton</strong>, with older homes near the historic core</li><li><strong>Bramalea</strong>, one of the city's older planned communities, with bungalows, semis and townhouses</li><li><strong>Springdale, Castlemore and Gore Meadows</strong>, newer subdivisions with large detached homes</li><li><strong>Mount Pleasant</strong>, with many townhouses and newer detached homes near the GO station</li><li><strong>Heart Lake, Fletcher's Creek, Sandringham, Bram West and Snelgrove</strong></li></ul>
@@ -74,12 +74,12 @@ export default function BramptonPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">What we remove in Brampton</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><Link href="/services/furniture-removal" className="font-semibold underline">Furniture</Link>: sofas, sectionals, mattresses, bed frames, dressers and desks</li><li><Link href="/services/appliance-removal" className="font-semibold underline">Appliances</Link>: fridges, stoves, washers, dryers, dishwashers and freezers</li><li><Link href="/services/mattress-removal" className="font-semibold underline">Mattresses</Link> and box springs</li><li><Link href="/services/garage-basement-cleanout" className="font-semibold underline">Garage and basement cleanouts</Link>, including years of accumulated junk cleared in one visit</li><li><Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">Estate and hoarder cleanouts</Link>, handled respectfully</li><li><Link href="/services/construction-debris-removal" className="font-semibold underline">Construction and renovation debris</Link>: drywall, lumber, tiles and concrete</li><li><Link href="/services/hot-tub-removal" className="font-semibold underline">Hot tubs</Link></li><li><Link href="/services/demolition" className="font-semibold underline">Demolition</Link>: sheds, decks, fences and pergolas taken down and hauled away</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">How pricing and booking work</h3>
-          <p className="my-4">We price by volume, meaning how much space your items take up in the truck, not by weight or by the number of items. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <p className="my-4">The quickest way to get a quote is to text photos to (905) 782-6332. You can also email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">online quote form</Link>. We offer same-day and next-day bookings. Our hours are 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
+          <p className="my-4">We price by volume, meaning how much space your items take up in the truck, not by weight or by the number of items. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">The quickest way to get a quote is to text photos to (416) 848-5846. You can also email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">online quote form</Link>. We offer same-day and next-day bookings. Our hours are 8am–10pm, 7 days a week, and DuraJunk is $2M insured.</p>
           <p className="my-4">We donate and recycle salvageable items. Hazardous waste, propane tanks, asbestos-containing materials and medical or biological waste are items we can't take.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">We're close by in <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, <Link href="/service-areas/vaughan" className="font-semibold underline">Vaughan</Link> and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link>, with <Link href="/service-areas/bolton" className="font-semibold underline">Bolton</Link> to the north, and we serve <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> and the rest of the GTA. Browse <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Need junk removed in Brampton?</strong> Call or text photos to (905) 782-6332, or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Need junk removed in Brampton?</strong> Call or text photos to (416) 848-5846, or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
           <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />

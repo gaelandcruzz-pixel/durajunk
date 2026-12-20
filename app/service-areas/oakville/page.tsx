@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: "Junk Removal Oakville | Cleanouts & Renovation Debris",
   description:
-    "Oakville junk removal for furniture, appliances, estate cleanouts and renovation debris. Call or text (905) 782-6332 for a free quote.",
+    "Oakville junk removal for furniture, appliances, estate cleanouts and renovation debris. Call or text (416) 848-5846 for a free quote.",
   alternates: { canonical: '/service-areas/oakville' },
 }
 
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     "q": "What does junk removal cost in Oakville?",
-    "a": "Cost is based on how much truck space your items take up. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "Cost is based on how much truck space your items take up. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   }
 ]
 
@@ -40,7 +40,7 @@ export default function OakvillePage() {
         name: "Junk Removal in Oakville",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/oakville',
-        description: "Oakville junk removal for furniture, appliances, estate cleanouts and renovation debris. Call or text (905) 782-6332 for a free quote.",
+        description: "Oakville junk removal for furniture, appliances, estate cleanouts and renovation debris. Call or text (416) 848-5846 for a free quote.",
         area: { '@type': 'City', name: "Oakville" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -59,7 +59,7 @@ export default function OakvillePage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">From the older homes near the lake in Old Oakville and Bronte to the newer neighbourhoods north of the QEW, DuraJunk helps Oakville residents and businesses get rid of unwanted furniture, appliances, renovation debris and household clutter. We serve Oakville and surrounding areas, and we offer same-day junk removal. Text photos to (905) 782-6332 and we'll send you a clear price before we arrive.</p>
+          <p className="my-4">From the older homes near the lake in Old Oakville and Bronte to the newer neighbourhoods north of the QEW, DuraJunk helps Oakville residents and businesses get rid of unwanted furniture, appliances, renovation debris and household clutter. We serve Oakville and surrounding areas, and we offer same-day junk removal. Text photos to (416) 848-5846 and we'll send you a clear price before we arrive.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Oakville neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Old Oakville</strong>, the historic lakeside area near downtown with older homes</li><li><strong>Bronte</strong>, a lakeside village around the harbour</li><li><strong>Kerr Village</strong>, a mixed-use corridor along Kerr Street</li><li><strong>Glen Abbey and River Oaks</strong>, mature central neighbourhoods with established family homes</li><li><strong>West Oak Trails</strong>, in west Oakville near the hospital</li><li><strong>Joshua Creek and Iroquois Ridge North</strong>, newer east and northeast Oakville areas with many detached homes</li><li><strong>Palermo</strong>, newer west Oakville near Bronte Creek and Highway 407</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Homes, renovations and estate cleanouts in Oakville</h3>
@@ -73,11 +73,11 @@ export default function OakvillePage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Oakville</h3>
           <p className="my-4">Renovations and family-home sales are two common reasons to need junk hauled away in Oakville. Renovation leftovers are covered by <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, and whole-home jobs by <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>. We also pick up individual items through <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>, clear <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, and offer <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas. Carpet removal and storage unit cleanouts are available too.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">How much it costs and how to book</h3>
-          <p className="my-4">Pricing is based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <p className="my-4">Booking is simple: text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
+          <p className="my-4">Pricing is based on volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">Booking is simple: text photos to (416) 848-5846, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or fill out the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're available 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Oakville sits between <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link> to the east and <Link href="/service-areas/milton" className="font-semibold underline">Milton</Link> to the north, with <Link href="/service-areas/etobicoke" className="font-semibold underline">Etobicoke</Link> and <Link href="/service-areas/toronto" className="font-semibold underline">Toronto</Link> further east and <Link href="/service-areas/burlington" className="font-semibold underline">Burlington</Link> to the west. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Ready to book in Oakville?</strong> Call or text photos to (905) 782-6332 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Ready to book in Oakville?</strong> Call or text photos to (416) 848-5846 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
           <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />

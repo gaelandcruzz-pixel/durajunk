@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     "q": "How much does junk removal cost in Pickering?",
-    "a": "Pricing is based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "Pricing is based on how much space your items take up in our truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   }
 ]
 
@@ -59,7 +59,7 @@ export default function PickeringPage() {
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
           <p className="my-4">We serve up to 100 km from Toronto, with same-day service available anywhere in that area.</p>
-          <p className="my-4">Pickering is the first Durham Region city east of Toronto, with lakeside communities in the south, established subdivisions in the middle and the growing Seaton area in the north. DuraJunk serves Pickering as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We haul away furniture, appliances, garage clutter and renovation debris, and we offer same-day service. Send photos by text to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Pickering is the first Durham Region city east of Toronto, with lakeside communities in the south, established subdivisions in the middle and the growing Seaton area in the north. DuraJunk serves Pickering as part of our service area, which runs from Hamilton to Ajax and north to Barrie. We haul away furniture, appliances, garage clutter and renovation debris, and we offer same-day service. Send photos by text to (416) 848-5846 for a free quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pickering neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Bay Ridges and West Shore</strong>, established waterfront communities south of Highway 401</li><li><strong>Liverpool and Amberlea</strong>, central family neighbourhoods with detached homes and townhomes</li><li><strong>Dunbarton</strong>, an established west-end neighbourhood of larger detached homes</li><li><strong>Rosebank</strong>, a quieter area near the Rouge Valley and the Toronto border</li><li><strong>Duffin Heights and Seaton</strong>, newer communities in north Pickering</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Lakeside homes, family subdivisions and new communities</h3>
@@ -73,11 +73,11 @@ export default function PickeringPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Pickering</h3>
           <p className="my-4">Pickering residents call us for <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link>, <Link href="/services/appliance-removal" className="font-semibold underline">appliance removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link>, as well as <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>. For renovations, we offer <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, and for whole-home jobs we offer <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>. We also remove hot tubs through <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link>, and offer <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas, plus carpet and storage units.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Junk removal is priced by how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're open 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
+          <p className="my-4">Junk removal is priced by how much space your items take up in our truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">To book, text photos to (416) 848-5846, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. We're open 8am–10pm, 7 days a week. DuraJunk is $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Pickering is next to <Link href="/service-areas/ajax" className="font-semibold underline">Ajax</Link> to the east and <Link href="/service-areas/scarborough" className="font-semibold underline">Scarborough</Link> to the west, with <Link href="/service-areas/markham" className="font-semibold underline">Markham</Link> to the north. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Got junk in Pickering?</strong> Call or text photos to (905) 782-6332 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Got junk in Pickering?</strong> Call or text photos to (416) 848-5846 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />
     </main>

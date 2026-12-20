@@ -20,11 +20,11 @@ export default function CallForPricing({
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <a
-          href="tel:9057826332"
+          href="tel:4168485846"
           className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-black px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-300"
         >
           <Phone className="w-5 h-5" />
-          Call (905) 782-6332
+          Call (416) 848-5846
         </a>
         <a
           href={SMS_HREF}

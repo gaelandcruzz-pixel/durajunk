@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'We don\'t just dump everything in a landfill. Here\'s exactly how we sort, donate, recycle, and responsibly dispose of items removed across the GTA.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

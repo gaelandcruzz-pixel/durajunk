@@ -173,7 +173,7 @@ export async function POST(request: Request) {
         html: `
           <h2>Thanks for reaching out, ${name}!</h2>
           <p>We've received your quote request and will get back to you shortly.</p>
-          <p>For the fastest response, you can also call or text us directly at <strong>905-782-6332</strong> or email <a href="mailto:info@durajunk.ca">info@durajunk.ca</a>.</p>
+          <p>For the fastest response, you can also call or text us directly at <strong>416-848-5846</strong> or email <a href="mailto:info@durajunk.ca">info@durajunk.ca</a>.</p>
           <p>— DuraJunk<br/>Brampton & GTA | Mon–Sun 8am–10pm</p>
         `,
       })

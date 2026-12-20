@@ -6,7 +6,7 @@ import { SmsLink } from '../components/PhoneLink'
 export const metadata: Metadata = {
   title: 'Junk Removal Services | Furniture, Appliances, Cleanouts | Brampton & GTA',
   description:
-    'Full-service junk removal in Brampton and the GTA. We remove furniture, appliances, carpet, renovation debris, and more. Same-day pickup available. Call 905-782-6332.',
+    'Full-service junk removal in Brampton and the GTA. We remove furniture, appliances, carpet, renovation debris, and more. Same-day pickup available. Call 416-848-5846.',
 }
 
 export default function ServicesPage() {
@@ -52,8 +52,8 @@ export default function ServicesPage() {
                   ? service.blurb
                   : 'Fast pickup and responsible disposal. Send photos for a quick quote.'}
               </p>
-              <a href="tel:9057826332" className="font-bold text-black">
-                Call 905-782-6332
+              <a href="tel:4168485846" className="font-bold text-black">
+                Call 416-848-5846
               </a>
             </div>
           ))}
