@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!v) return {}
   return {
     title: v.title,
-    description: `${v.summary} Same-day junk removal in ${v.city} — call 905-782-6332.`,
+    description: `${v.summary} Same-day junk removal in ${v.city} — call 416-848-5846.`,
     alternates: { canonical: `/jobs/${v.slug}` },
     openGraph: {
       url: `/jobs/${v.slug}`,
@@ -44,7 +44,7 @@ export default async function JobPage({
   const v = getJobVideo(slug)
   if (!v) notFound()
 
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
   const others = JOB_VIDEOS.filter((o) => o.slug !== v.slug).slice(0, 3)
   const cityHref = `/service-areas/${v.city.toLowerCase().replace(/\s+/g, '-')}`
 

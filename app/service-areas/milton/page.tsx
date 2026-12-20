@@ -5,7 +5,7 @@ import { CallTextButtons, ContactLine, JsonLd, PageEnd, breadcrumbSchema, faqSch
 export const metadata: Metadata = {
   title: { absolute: "Junk Removal Milton | New Builds & Move-Ins | DuraJunk" },
   description:
-    "Junk removal in Milton for new subdivisions, move-ins, garages and renovations. Call or text (905) 782-6332 for a free quote.",
+    "Junk removal in Milton for new subdivisions, move-ins, garages and renovations. Call or text (416) 848-5846 for a free quote.",
   alternates: { canonical: '/service-areas/milton' },
 }
 
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     "q": "How do I get a quote for junk removal in Milton?",
-    "a": "Text photos to (905) 782-6332, email info@durajunk.ca or fill out the quote form. We'll send back a quote along with the pickup times available. Emergency appointments have an extra fee, disclosed after an in-person inspection."
+    "a": "Text photos to (416) 848-5846, email info@durajunk.ca or fill out the quote form. We'll send back a quote along with the pickup times available. Emergency appointments have an extra fee, disclosed after an in-person inspection."
   }
 ]
 
@@ -40,7 +40,7 @@ export default function MiltonPage() {
         name: "Junk Removal in Milton, ON",
         serviceType: "Junk Removal",
         url: 'https://durajunk.ca/service-areas/milton',
-        description: "Junk removal in Milton for new subdivisions, move-ins, garages and renovations. Call or text (905) 782-6332 for a free quote.",
+        description: "Junk removal in Milton for new subdivisions, move-ins, garages and renovations. Call or text (416) 848-5846 for a free quote.",
         area: { '@type': 'City', name: "Milton" },
       })} />
       <JsonLd data={breadcrumbSchema([
@@ -58,7 +58,7 @@ export default function MiltonPage() {
         </div>
       </section>
       <article className="px-4 sm:px-6 py-16 max-w-3xl mx-auto text-gray-700 leading-relaxed">
-          <p className="my-4">Milton has grown quickly, with new subdivisions spreading south and east of the historic downtown, and DuraJunk serves Milton and the surrounding Halton Region. We remove furniture, appliances, garage junk, renovation debris and the leftover packaging that comes with moving into a new build. Same-day junk removal is available. Text photos to (905) 782-6332 for a free quote.</p>
+          <p className="my-4">Milton has grown quickly, with new subdivisions spreading south and east of the historic downtown, and DuraJunk serves Milton and the surrounding Halton Region. We remove furniture, appliances, garage junk, renovation debris and the leftover packaging that comes with moving into a new build. Same-day junk removal is available. Text photos to (416) 848-5846 for a free quote.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Milton neighbourhoods</h3>
           <ul className="list-disc pl-5 space-y-2 my-4"><li><strong>Old Milton</strong>, the historic downtown with older homes</li><li><strong>Willmott, Scott and Harrison</strong>, established neighbourhoods in the Sherwood Survey area</li><li><strong>Coates and Beaty</strong>, established neighbourhoods in the Bristol Survey area</li><li><strong>The Boyne Survey</strong>, Milton's newest subdivisions, including areas such as Ford, Cobban, Walker and Bowes</li><li><strong>Campbellville</strong>, a small rural village in west Milton</li></ul>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">New builds, move-ins and renovations</h3>
@@ -73,11 +73,11 @@ export default function MiltonPage() {
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Junk removal services in Milton</h3>
           <p className="my-4">For Milton homeowners moving into or out of a new build, <Link href="/services/furniture-removal" className="font-semibold underline">furniture removal</Link> and <Link href="/services/mattress-removal" className="font-semibold underline">mattress removal</Link> cover the big pieces that no longer fit. <Link href="/services/appliance-removal" className="font-semibold underline">Appliance removal</Link> takes care of fridges, stoves, washers and dryers, and cardboard from a move can go with the load. We also do <Link href="/services/garage-basement-cleanout" className="font-semibold underline">garage and basement cleanouts</Link>, <Link href="/services/estate-hoarder-cleanouts" className="font-semibold underline">estate and hoarder cleanouts</Link>, <Link href="/services/construction-debris-removal" className="font-semibold underline">construction debris removal</Link>, <Link href="/services/hot-tub-removal" className="font-semibold underline">hot tub removal</Link> and <Link href="/services/demolition" className="font-semibold underline">demolition</Link> of sheds, decks, fences and pergolas, along with carpet removal and storage unit cleanouts.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Pricing and booking</h3>
-          <p className="my-4">Junk removal is priced by volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (905) 782-6332 for a free quote. We accept cash, credit, debit and e-transfer.</p>
-          <p className="my-4">To book, text photos to (905) 782-6332, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Our phones are answered 8am–10pm, 7 days a week. Same-day service is available in Milton, and we're $2M insured.</p>
+          <p className="my-4">Junk removal is priced by volume, meaning how much space your items take up in our truck. We give you a quote before any work starts. Call or text (416) 848-5846 for a free quote. We accept cash, credit, debit and e-transfer.</p>
+          <p className="my-4">To book, text photos to (416) 848-5846, email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a> or use the <Link href="/contact" className="font-semibold underline">quote form</Link>. Our phones are answered 8am–10pm, 7 days a week. Same-day service is available in Milton, and we're $2M insured.</p>
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Nearby service areas</h3>
           <p className="my-4">Milton is north of <Link href="/service-areas/oakville" className="font-semibold underline">Oakville</Link> and west of <Link href="/service-areas/mississauga" className="font-semibold underline">Mississauga</Link>, with <Link href="/service-areas/brampton" className="font-semibold underline">Brampton</Link> to the northeast and <Link href="/service-areas/burlington" className="font-semibold underline">Burlington</Link> to the southeast. See <Link href="/service-areas" className="font-semibold underline">all service areas</Link>.</p>
-          <p className="my-4"><strong>Moving or clearing out in Milton?</strong> Call or text photos to (905) 782-6332 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
+          <p className="my-4"><strong>Moving or clearing out in Milton?</strong> Call or text photos to (416) 848-5846 or email <a href="mailto:info@durajunk.ca" className="underline">info@durajunk.ca</a>.</p>
           <p className="my-4">Hazardous waste is handled with licensed disposal partners.</p>
       </article>
       <PageEnd heading="Call or text for a quote" subheading="Send photos and we confirm the price on-site before we start." faqs={faqs} />

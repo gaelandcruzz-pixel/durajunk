@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: { absolute: 'Junk Removal Toronto & GTA | Same-Day | DuraJunk' },
   description:
-    'Same-day junk removal across Toronto & the GTA: furniture, appliances, mattresses and cleanouts. Call or text 905-782-6332 for a free quote.',
+    'Same-day junk removal across Toronto & the GTA: furniture, appliances, mattresses and cleanouts. Call or text 416-848-5846 for a free quote.',
 }
 
 const faqSchema = {
@@ -35,7 +35,7 @@ const faqSchema = {
       name: 'Do you offer same-day junk removal in Brampton?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. We offer same-day and next-day junk removal throughout Brampton and the GTA. Call or text 905-782-6332 in the morning and we can often be there the same day.',
+        text: 'Yes. We offer same-day and next-day junk removal throughout Brampton and the GTA. Call or text 416-848-5846 in the morning and we can often be there the same day.',
       },
     },
     {
@@ -59,7 +59,7 @@ const faqSchema = {
       name: 'How do I get a junk removal quote?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "The fastest way is to call or text photos to 905-782-6332. You can also fill out the quote form on our website. We'll respond quickly with a clear price.",
+        text: "The fastest way is to call or text photos to 416-848-5846. You can also fill out the quote form on our website. We'll respond quickly with a clear price.",
       },
     },
     {
@@ -155,7 +155,7 @@ const PROJECTS = [
 ]
 
 export default function Home() {
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
 
   return (
     <main className="min-h-screen bg-white text-gray-900">

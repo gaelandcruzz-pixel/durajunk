@@ -9,14 +9,14 @@ import { JOB_VIDEOS, YOUTUBE_CHANNEL, videoSchema } from '../data/videos'
 export const metadata: Metadata = {
   title: 'Recent Junk Removal Jobs | Real Videos from Brampton & Toronto',
   description:
-    'Watch real DuraJunk jobs: backyard cleanouts, pergola and trellis teardowns, and debris removal across Brampton, Toronto and the GTA. Call 905-782-6332.',
+    'Watch real DuraJunk jobs: backyard cleanouts, pergola and trellis teardowns, and debris removal across Brampton, Toronto and the GTA. Call 416-848-5846.',
   alternates: { canonical: '/jobs' },
 }
 
 const BASE = 'https://durajunk.ca'
 
 export default function JobsPage() {
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
 
   return (
     <main className="min-h-screen bg-white text-gray-900">

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'A little preparation before your garage cleanout makes the job faster and cheaper. Here\'s exactly what to do before the junk removal crew arrives in Brampton.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: '%s | DuraJunk',
   },
   description:
-    'Same-day junk removal in Brampton, Mississauga, Toronto & the GTA. Furniture, appliances, garage cleanouts, estate cleanouts and more. Call 905-782-6332 for a free quote.',
+    'Same-day junk removal in Brampton, Mississauga, Toronto & the GTA. Furniture, appliances, garage cleanouts, estate cleanouts and more. Call 416-848-5846 for a free quote.',
   alternates: {
     // Relative "./" resolves against each page's path and metadataBase (apex).
     canonical: './',

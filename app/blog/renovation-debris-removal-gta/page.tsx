@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Drywall, lumber, tiles, old flooring — renovation debris can\'t go in the regular bin. Here\'s how post-renovation cleanup works in Brampton and across the GTA.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

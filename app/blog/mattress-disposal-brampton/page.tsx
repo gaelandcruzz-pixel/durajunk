@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Can\'t put a mattress in the garbage? Here\'s how mattress disposal works in Brampton and the GTA — and the fastest way to get it out of your home.',
 }
 
-const phone = '905-782-6332'
+const phone = '416-848-5846'
 
 export default function Page() {
   return (

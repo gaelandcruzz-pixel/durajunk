@@ -84,7 +84,7 @@ const POSTS = [
 ]
 
 export default function BlogPage() {
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
 
   return (
     <main className="min-h-screen bg-white text-gray-900">

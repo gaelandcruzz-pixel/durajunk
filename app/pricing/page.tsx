@@ -7,7 +7,7 @@ import { EMERGENCY_FEE, PAYMENT_METHODS, SERVICE_AREA } from '../lib/site'
 export const metadata: Metadata = {
   title: { absolute: 'How Junk Removal Quotes Work | DuraJunk' },
   description:
-    'How DuraJunk quotes junk removal in Brampton and the GTA. Call or text 905-782-6332. No published prices. Cash, credit, debit and e-transfer.',
+    'How DuraJunk quotes junk removal in Brampton and the GTA. Call or text 416-848-5846. No published prices. Cash, credit, debit and e-transfer.',
   alternates: { canonical: '/pricing' },
 }
 

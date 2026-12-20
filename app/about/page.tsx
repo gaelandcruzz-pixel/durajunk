@@ -4,11 +4,11 @@ import { SmsLink } from '../components/PhoneLink'
 export const metadata: Metadata = {
   title: 'About Us | Local Brampton Junk Removal Team',
   description:
-    'DuraJunk is a local Brampton crew serving the GTA. Free quotes and same-day availability. Call 905-782-6332.',
+    'DuraJunk is a local Brampton crew serving the GTA. Free quotes and same-day availability. Call 416-848-5846.',
 }
 
 export default function AboutPage() {
-  const phone = '905-782-6332'
+  const phone = '416-848-5846'
 
   return (
     <main className="min-h-screen bg-white px-6 py-20 text-gray-900">
